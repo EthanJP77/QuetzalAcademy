@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es-MX" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Entender. Para crear. Plataforma gratuita de Quetzal AAFI con rutas de Ciencias Básicas para las 15 licenciaturas de la FI-UNAM."
+    />
+    <title>Quetzal Academy · Tu espacio para entender</title>
+    <script>
+      (function () {
+        var pref = "light";
+        try {
+          var raw = localStorage.getItem("quetzal-academy-v5");
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.workspace && ["light", "dark", "system"].indexOf(parsed.workspace.theme) >= 0) {
+              pref = parsed.workspace.theme;
+            }
+            if (parsed && parsed.workspace && parsed.workspace.reducedMotion) {
+              document.documentElement.dataset.motion = "reduce";
+            }
+          }
+        } catch (e) {}
+        var sysDark = false;
+        try {
+          sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        } catch (e) {}
+        var resolved = pref === "dark" ? "dark" : pref === "system" ? (sysDark ? "dark" : "light") : "light";
+        document.documentElement.dataset.theme = resolved;
+        document.documentElement.dataset.themePref = pref;
+        document.documentElement.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", resolved === "dark" ? "#0D1720" : "#FFFFFF");
+      })();
+    </script>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icon-192.png" />
+    <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+    <link rel="stylesheet" href="./crests-v9.css?v=14.0.0" />
+    <link rel="stylesheet" href="./v11.css?v=14.0.0" />
+    <link rel="stylesheet" href="./v12.css?v=14.0.0" />
+    <link rel="stylesheet" href="./v13.css?v=14.0.0" />
+    <link rel="stylesheet" href="./v14.css?v=14.0.0" />
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["\\(", "\\)"]],
+          displayMath: [["\\[", "\\]"]],
+          maxBuffer: 10000,
+        },
+        svg: { fontCache: "local" },
+        options: { enableMenu: false },
+        startup: { typeset: false },
+      };
+    </script>
+    <script defer src="./vendor/mathjax-tex-svg.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <div id="app"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="modal-root"></div>
+    <script type="module" src="./js/app.js?v=14.0.0"></script>
+    <noscript
+      >Quetzal Academy necesita JavaScript para ejecutar ejercicios y guardar tu
+      progreso en este dispositivo.</noscript
+    >
+  </body>
+</html>

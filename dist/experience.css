@@ -1,0 +1,1527 @@
+/* Quetzal V7: original wing geometry, a quiet exercise workspace and ceremonies. */
+:root {
+  --jade: #7cbd9f;
+  --ease-out: cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  gap: 65px;
+  padding-top: 66px;
+}
+.hero-copy,
+.hero-art {
+  position: relative;
+  z-index: 1;
+}
+.hero-wing {
+  position: absolute;
+  left: -120px;
+  top: -10px;
+  width: 600px;
+  opacity: 0.16;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero-wing .wing-field {
+  transform: rotate(-12deg);
+}
+.hero h1 {
+  font-size: clamp(68px, 6.8vw, 94px);
+  line-height: 1.02;
+  letter-spacing: -0.065em;
+}
+.hero .eyebrow {
+  letter-spacing: 0.08em;
+}
+.hero-art {
+  transform: none;
+  border-radius: 0 32px 0 0;
+  box-shadow: none;
+  border: 0;
+  border-bottom: 3px solid #789b80;
+  padding: 24px 26px 0;
+}
+.hero-art .folio-heading {
+  padding-bottom: 14px;
+}
+.folio-heading > img {
+  width: 27px;
+  height: 24px;
+  object-fit: contain;
+}
+.hero-art .hero-equation {
+  padding-top: 23px;
+}
+.hero-art .math-graph {
+  margin-top: -12px;
+  margin-bottom: 0;
+}
+.hero-art .folio-caption {
+  padding: 12px 0 17px;
+  border-top: 1px solid #ccd0c3;
+}
+.folio-caption > small {
+  font-size: 10px;
+  color: #6d7d70;
+}
+.home-interaction {
+  padding: 0 4px 18px;
+}
+.home-interaction label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: #354e3b;
+}
+.home-interaction label span {
+  font-size: 10px;
+  color: #758273;
+}
+.home-interaction input {
+  width: 100%;
+  height: 38px;
+  margin: 6px 0;
+  accent-color: #366c51;
+  cursor: ew-resize;
+}
+.home-readout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  min-height: 30px;
+  color: #2d573f;
+  font-size: 18px;
+}
+.plot-legend {
+  font-size: 10px;
+  color: #677260;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.plot-legend i {
+  width: 18px;
+  border-top: 1.5px dashed #a77d42;
+}
+.wing-field {
+  width: 100%;
+  height: 100%;
+  display: block;
+  color: var(--jade);
+}
+.field-guides {
+  stroke: currentColor;
+  stroke-width: 0.6;
+  opacity: 0.18;
+}
+.field-feathers {
+  stroke: currentColor;
+  stroke-width: 1.1;
+  opacity: 0.55;
+}
+.page-intro {
+  position: relative;
+  isolation: isolate;
+}
+.page-intro:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 48px;
+  width: 72px;
+  height: 100px;
+  border-top: 1px solid #679379;
+  border-right: 1px solid #679379;
+  transform: skewY(-32deg);
+  opacity: 0.35;
+  z-index: -1;
+}
+.btn.primary {
+  background: #b5d3b9;
+  color: #183929;
+  border-color: transparent;
+  box-shadow: none;
+}
+.btn.primary:hover {
+  background: #c5dfc7;
+}
+.btn.primary .icon {
+  transition: transform 0.22s var(--ease-out);
+}
+.btn.primary:hover .icon {
+  transform: translateX(3px);
+}
+.bottom-nav a {
+  position: relative;
+}
+.bottom-nav a.active:before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: calc(50% - 13px);
+  width: 26px;
+  border-top: 2px solid #a3d0b3;
+  transform: skewX(-35deg);
+}
+.nav-link.active:after {
+  left: 0;
+  right: auto;
+  width: 23px;
+  transform: skewX(-35deg);
+  height: 2px;
+}
+/* One focused study surface. No ornamental motion during answer selection. */
+body[data-view="session"] .topbar {
+  display: none;
+}
+.practice-rail {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  max-width: 790px;
+  margin: 0 auto;
+  padding: 18px 0;
+  background: #111d23f5;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.practice-rail > .btn {
+  padding: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #43514f;
+  border-radius: 50%;
+  justify-content: center;
+}
+.practice-rail > div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+.practice-rail > div > span {
+  font-size: 12px;
+  color: #abbfb2;
+}
+.practice-rail strong {
+  font:
+    26px Georgia,
+    serif;
+  white-space: nowrap;
+}
+.practice-rail strong small {
+  font:
+    12px Arial,
+    sans-serif;
+  color: #8ea297;
+}
+.practice-rank {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+}
+.practice-rank .badge {
+  width: 40px;
+  height: 42px;
+}
+.practice-rank > span {
+  display: flex;
+  flex-direction: column;
+}
+.practice-rank small {
+  font-size: 10px;
+  color: #9db1a3;
+}
+.session-progress {
+  max-width: 790px;
+  margin: 0 auto 28px;
+  height: 2px;
+  background: #263c3d;
+}
+.session-progress > i {
+  background: #83ba98;
+  transition: width 0.4s var(--ease-out);
+}
+.exercise-layout {
+  display: block;
+  max-width: 790px;
+  margin: auto;
+}
+.exercise-card {
+  padding: 40px 48px 32px;
+  border-radius: 2px;
+  box-shadow: none;
+}
+.exercise-heading {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #cdd3c4;
+}
+.exercise-heading .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  color: #607563;
+}
+.difficulty {
+  font-size: 9px;
+  color: #6b7d69;
+  letter-spacing: 0.08em;
+}
+.exercise-card h1 {
+  font-size: 31px;
+  line-height: 1.5;
+  max-width: 650px;
+  margin: 25px 0 20px;
+}
+.question-formula {
+  margin-bottom: 26px;
+  font-size: 31px;
+  border: 0;
+  background: transparent;
+}
+.choice {
+  min-height: 65px;
+  padding: 14px 18px;
+  border-radius: 3px;
+  font-size: 14px;
+  line-height: 1.65;
+  background: transparent;
+  border-color: #c5cdbd;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+.choice:hover:not(:disabled) {
+  background: #e1e6d7;
+  border-color: #749379;
+}
+.choice.selected {
+  background: #d8e4d1;
+  border-color: #426d4c;
+  box-shadow: inset 3px 0 #426d4c;
+}
+.choice .option-letter {
+  border: 1px solid #a5b39e;
+  background: transparent;
+  color: #657960;
+  width: 27px;
+  height: 27px;
+  font-size: 10px;
+}
+.choice.selected .option-letter {
+  background: #426d4c;
+  border-color: #426d4c;
+  color: white;
+}
+.choice > .icon {
+  color: #426d4c;
+  margin-left: auto;
+}
+.choices {
+  gap: 11px;
+}
+.exercise-card .input-note {
+  font-size: 12px;
+  line-height: 1.85;
+  color: #63735f;
+}
+.exercise-card .field-label label {
+  font-size: 14px;
+}
+.exercise-card .field-label > span {
+  font-size: 11px;
+}
+.exercise-card .field-tools .text-btn {
+  font-size: 11px;
+  min-height: 44px;
+}
+.exercise-card .math-input {
+  background: #f8f8ee;
+  border-color: #b5c0ac;
+  border-radius: 3px;
+  min-height: 58px;
+  font-size: 19px;
+}
+.exercise-card .answer-preview {
+  border-bottom: 1px solid #ccd4c2;
+  margin-bottom: 5px;
+}
+.confidence {
+  border-top: 1px solid #cdd3c4;
+  padding-top: 18px;
+  gap: 10px;
+  margin: 23px 0 18px;
+}
+.confidence legend {
+  padding: 0 10px 0 0;
+  font-size: 11px;
+  color: #64765e;
+}
+.confidence label {
+  font-size: 11px;
+  min-height: 42px;
+  padding: 7px 10px;
+  border: 1px solid #c6cebc;
+  border-radius: 3px;
+  color: #526c4d;
+  flex: 1;
+  white-space: nowrap;
+}
+.confidence label:has(input:checked) {
+  border-color: #7d9a72;
+  background: #e2e8d7;
+}
+.confidence input {
+  width: 14px;
+  height: 14px;
+}
+.exercise-actions {
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 1px solid #cdd3c4;
+  justify-content: space-between;
+}
+.exercise-actions > .primary {
+  min-width: 210px;
+  min-height: 49px;
+  background: #2e5e43;
+  color: #f1f4e7;
+}
+.exercise-actions > .primary:hover {
+  background: #234e36;
+}
+.exercise-actions > .secondary {
+  font-size: 12px;
+  min-height: 46px;
+  border: 0;
+  background: transparent;
+  color: #486641;
+}
+.feedback {
+  border-radius: 3px;
+  padding: 18px;
+  background: #dde7d4;
+  border: 0;
+  border-left: 2px solid #557b4a;
+}
+.feedback.correct > .icon {
+  animation: confirm-mark 0.35s var(--ease-out);
+}
+.feedback strong {
+  font-size: 14px;
+}
+.feedback p {
+  font-size: 14px;
+  line-height: 1.95;
+}
+.feedback.retry {
+  background: #eee4d0;
+  border-color: #9d814e;
+}
+.xp-earned {
+  background: transparent;
+  font-size: 12px;
+  padding: 8px 0 0;
+  letter-spacing: 0.02em;
+}
+.completion-seal {
+  position: relative;
+  width: min(400px, 100%);
+  height: 260px;
+  margin: 0 auto 12px;
+}
+.completion-seal > .badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 155px;
+  height: 160px;
+}
+.completion-seal > .wing-field {
+  position: absolute;
+  inset: 0;
+}
+.completion h1 {
+  font-size: 55px;
+}
+.completion .eyebrow {
+  letter-spacing: 0.1em;
+}
+.completion .result-stats {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 22px 0;
+}
+/* Five material families, one unmodified official quetzal. */
+.tier-0 {
+  --metal: #d5af8c;
+}
+.tier-1 {
+  --metal: #dce8e9;
+}
+.tier-2 {
+  --metal: #efd692;
+}
+.tier-3 {
+  --metal: #b3e4db;
+}
+.tier-4 {
+  --metal: #c8bcdc;
+}
+.rank-exhibit {
+  scroll-margin-top: 25px;
+  border-top: 1px solid #52685c;
+  border-bottom: 1px solid #52685c;
+  margin-top: 28px;
+}
+.exhibit-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 21px 0;
+  color: #9ab3a2;
+  font-size: 10px;
+}
+.exhibit-heading .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.division-tabs {
+  display: flex;
+  border-bottom: 1px solid #344c43;
+  gap: 8px;
+}
+.division-tabs button {
+  flex: 1;
+  padding: 15px 4px;
+  color: #8ea599;
+  border: 0;
+  background: transparent;
+  position: relative;
+  font-size: 13px;
+  min-height: 48px;
+}
+.division-tabs button[aria-pressed="true"] {
+  color: #e4eee2;
+}
+.division-tabs button[aria-pressed="true"]:after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 20%;
+  width: 60%;
+  border-bottom: 2px solid #9dc9ad;
+}
+.exhibit-body {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 55px;
+  align-items: center;
+  padding: 20px 28px 18px 0;
+  min-height: 385px;
+}
+.emblem-stage {
+  position: relative;
+  aspect-ratio: 600/430;
+  min-width: 0;
+  isolation: isolate;
+  color: var(--metal);
+}
+.emblem-stage .wing-field {
+  position: absolute;
+  inset: 0;
+  color: var(--metal);
+}
+.stage-emblem {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.badge.exhibit-badge {
+  width: 42%;
+  height: auto;
+  filter: drop-shadow(0 13px 13px #0004);
+  animation: emblem-in 0.45s var(--ease-out);
+}
+.stage-coordinate {
+  position: absolute;
+  bottom: 6%;
+  left: 5%;
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  color: #8ba596;
+}
+.exhibit-copy .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+.exhibit-copy h2 {
+  font-size: 54px;
+  margin: 15px 0 18px;
+}
+.exhibit-copy p {
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 330px;
+  color: #b0c1b3;
+}
+.subrank-select {
+  display: flex;
+  gap: 7px;
+  margin: 24px 0;
+}
+.subrank-select button {
+  border: 1px solid #496154;
+  color: #8fa797;
+  background: transparent;
+  min-width: 42px;
+  min-height: 42px;
+  font:
+    15px Georgia,
+    serif;
+  border-radius: 50%;
+}
+.subrank-select button[aria-pressed="true"] {
+  background: #c2d9c0;
+  border-color: #c2d9c0;
+  color: #263e2c;
+}
+.exhibit-threshold {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 22px;
+  flex-wrap: wrap;
+}
+.exhibit-threshold > span:first-child {
+  font-size: 17px;
+  color: #d8e5d3;
+}
+.exhibit-threshold > span:last-child {
+  font-size: 10px;
+  color: #849b8b;
+}
+.preview-ceremony {
+  font-size: 12px;
+  min-height: 45px;
+}
+.preview-note {
+  display: block;
+  font-size: 10px;
+  color: #81998a;
+  margin-top: 11px;
+}
+.exhibit-navigation {
+  border-top: 1px solid #344c43;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 0;
+  gap: 20px;
+}
+.exhibit-navigation .text-btn {
+  font-size: 11px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.exhibit-navigation > span {
+  font-size: 10px;
+  color: #809b89;
+  text-align: center;
+}
+.exhibit-navigation .icon {
+  width: 15px;
+}
+.collection-index {
+  margin-top: 20px;
+}
+.collection-index > summary {
+  cursor: pointer;
+  font-size: 12px;
+  list-style: none;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--border);
+}
+.collection-index > summary:after {
+  content: "+";
+  margin-left: auto;
+  font-size: 21px;
+  color: #9cbaa4;
+}
+.collection-index[open] > summary:after {
+  content: "−";
+}
+.collection-index > summary > span {
+  font-size: 10px;
+  color: #8ea797;
+}
+.rank-item {
+  border-radius: 0;
+}
+.rank-item:hover .badge {
+  transform: translateY(-4px);
+  transition: transform 0.22s var(--ease-out);
+}
+/* The celebration is a single, short choreography. The exit is always usable. */
+.ceremony-backdrop {
+  background: #081619f5;
+  backdrop-filter: blur(10px);
+}
+.modal.ceremony-modal {
+  max-width: 870px;
+  padding: 0 25px 30px;
+  background: #112226;
+  border-color: #46634f;
+  border-radius: 4px;
+  max-height: 94dvh;
+  overflow-y: auto;
+  box-shadow: 0 30px 120px #0006;
+}
+.ceremony-modal .modal-close {
+  top: 15px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #395548;
+  border-radius: 50%;
+  z-index: 4;
+  background: #112226;
+}
+.ceremony {
+  text-align: center;
+  overflow: hidden;
+  padding-top: 28px;
+}
+.ceremony-kicker {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  color: #9bb09e;
+  min-height: 30px;
+  padding: 0 38px;
+}
+.ceremony-stage {
+  position: relative;
+  max-width: 580px;
+  width: 100%;
+  height: 320px;
+  margin: -5px auto 0;
+  color: var(--metal);
+}
+.ceremony-stage > .wing-field {
+  position: absolute;
+  inset: 0;
+  color: var(--metal);
+}
+.ceremony-stage .field-guides {
+  animation: guide-in 1s var(--ease-out) both;
+}
+.ceremony-stage .wing-pair {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wing-unfold 0.8s var(--ease-out) both;
+  animation-delay: calc(var(--order) * 55ms);
+}
+.ceremony-emblem {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  animation: ceremony-reveal 1s var(--ease-out) both;
+}
+.badge.ceremony-badge {
+  width: 185px;
+  height: 190px;
+  filter: drop-shadow(0 15px 15px #0005);
+}
+.ceremony-particles {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  pointer-events: none;
+}
+.ceremony-particles > i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 13px;
+  border: 1px solid var(--metal);
+  transform: rotate(var(--angle));
+  animation: feather-out 1.25s var(--ease-out) both;
+  animation-delay: calc(350ms + var(--delay));
+}
+.ceremony-copy {
+  position: relative;
+  margin-top: -24px;
+  animation: ceremony-copy 0.8s var(--ease-out) 0.25s both;
+}
+.ceremony-copy .eyebrow {
+  color: #b8ccb9;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+.ceremony-copy h2 {
+  font:
+    62px/1.15 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  color: #f1f1e6;
+  margin: 12px 0 16px;
+}
+.ceremony-copy p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #aebfaf;
+  max-width: 350px;
+  margin: 0 auto;
+}
+.ceremony-xp {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--metal);
+  margin: 15px 0 24px;
+}
+.ceremony-copy .btn {
+  margin: 0 auto;
+  min-height: 47px;
+  font-size: 12px;
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+}
+.ceremony-copy > small {
+  display: block;
+  margin-top: 13px;
+  font-size: 10px;
+  color: #88a28f;
+}
+.entering > .hero .hero-copy,
+.entering > .page-intro {
+  animation: page-in 0.45s var(--ease-out) both;
+}
+.entering > .hero .hero-art {
+  animation: page-in 0.6s var(--ease-out) 0.08s both;
+}
+.entering .exercise-card {
+  animation: question-in 0.25s var(--ease-out) both;
+}
+.entering > .completion {
+  animation: page-in 0.5s var(--ease-out) both;
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes question-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes confirm-mark {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes emblem-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes ceremony-reveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) translateY(12px) rotate(-6deg);
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0) rotate(0);
+  }
+}
+@keyframes wing-unfold {
+  from {
+    opacity: 0;
+    transform: scaleX(0.35) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1) translateY(0);
+  }
+}
+@keyframes guide-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+    transform-origin: center;
+  }
+  to {
+    opacity: 0.18;
+    transform: scale(1);
+    transform-origin: center;
+  }
+}
+@keyframes ceremony-copy {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes feather-out {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(-60px) scale(0.6);
+  }
+  20% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(calc(-1 * var(--reach)))
+      scale(0.3);
+  }
+}
+@media (max-width: 900px) {
+  .hero {
+    gap: 30px;
+  }
+  .hero h1 {
+    font-size: 65px;
+  }
+  .hero-art {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .home-interaction label {
+    font-size: 11px;
+  }
+  .home-interaction label span {
+    font-size: 9px;
+  }
+  .hero-wing {
+    left: -150px;
+    width: 530px;
+  }
+  .exhibit-body {
+    gap: 25px;
+    padding-right: 10px;
+  }
+  .exhibit-copy h2 {
+    font-size: 45px;
+  }
+  .exhibit-copy p {
+    font-size: 12px;
+  }
+  .exhibit-threshold {
+    gap: 7px;
+  }
+  .exhibit-navigation > span {
+    max-width: 190px;
+  }
+  .exhibit-copy .preview-note {
+    font-size: 9px;
+  }
+  .exercise-card {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+}
+@media (max-width: 700px) {
+  .hero {
+    padding-top: 31px;
+    gap: 34px;
+    overflow: hidden;
+  }
+  .hero h1 {
+    font-size: 65px;
+    line-height: 1.03;
+  }
+  .hero-wing {
+    width: 490px;
+    left: -180px;
+    top: -65px;
+    opacity: 0.14;
+  }
+  .hero-art {
+    border-top-right-radius: 27px;
+    padding: 20px 20px 0;
+  }
+  .hero-art .hero-equation {
+    padding-top: 21px;
+    font-size: 27px;
+  }
+  .hero-art .math-graph {
+    margin-top: -10px;
+  }
+  .hero-art .folio-caption {
+    padding: 11px 0 14px;
+  }
+  .folio-caption > small {
+    font-size: 9px;
+  }
+  .home-interaction {
+    padding-bottom: 16px;
+  }
+  .home-interaction label {
+    font-size: 12px;
+  }
+  .home-interaction label span {
+    font-size: 9px;
+  }
+  .home-readout {
+    font-size: 18px;
+  }
+  .home-interaction input {
+    height: 40px;
+    margin: 4px 0;
+  }
+  .plot-legend {
+    font-size: 9px;
+  }
+  .page-intro:after {
+    top: 42px;
+    right: 2px;
+    width: 36px;
+    height: 57px;
+    opacity: 0.25;
+  }
+  .practice-rail {
+    gap: 13px;
+    padding: 11px 0;
+  }
+  .practice-rail > .btn {
+    min-width: 38px;
+    min-height: 38px;
+    width: 38px;
+    padding: 8px;
+  }
+  .practice-rail > div {
+    display: block;
+  }
+  .practice-rail > div > span {
+    display: block;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+  .practice-rail strong {
+    font-size: 19px;
+  }
+  .practice-rail strong small {
+    font-size: 10px;
+  }
+  .practice-rank {
+    font-size: 10px;
+    gap: 5px;
+  }
+  .practice-rank .badge {
+    width: 33px;
+    height: 35px;
+  }
+  .practice-rank small {
+    font-size: 9px;
+  }
+  .session-progress {
+    margin-bottom: 20px;
+  }
+  .exercise-card {
+    padding: 24px 20px;
+    border-radius: 2px;
+  }
+  .exercise-heading {
+    padding-bottom: 15px;
+    gap: 12px;
+  }
+  .exercise-heading .eyebrow {
+    font-size: 10px;
+    line-height: 1.7;
+    max-width: none;
+  }
+  .difficulty {
+    font-size: 8px;
+  }
+  .exercise-card h1 {
+    font-size: 27px;
+    line-height: 1.5;
+    margin: 22px 0 18px;
+  }
+  .question-formula {
+    font-size: 27px;
+    margin-bottom: 21px;
+  }
+  .choice {
+    padding: 13px 12px;
+    min-height: 62px;
+    font-size: 13px;
+    gap: 11px;
+  }
+  .choice .math {
+    font-size: 19px;
+  }
+  .choice .option-letter {
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    font-size: 10px;
+  }
+  .exercise-card .input-note {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+  .exercise-card .field-label label {
+    font-size: 13px;
+  }
+  .exercise-card .field-label > span {
+    font-size: 10px;
+    line-height: 1.9;
+  }
+  .exercise-card .field-tools .text-btn {
+    font-size: 10px;
+  }
+  .exercise-card .math-input {
+    font-size: 18px;
+    min-height: 55px;
+  }
+  .exercise-card .answer-preview .math {
+    font-size: 26px;
+  }
+  .confidence {
+    gap: 7px;
+    padding-top: 15px;
+    margin: 23px 0 15px;
+  }
+  .confidence legend {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+  .confidence label {
+    padding: 7px 6px;
+    font-size: 10px;
+    gap: 5px;
+    min-height: 42px;
+    flex: 0 1 auto;
+  }
+  .confidence input {
+    width: 13px;
+    height: 13px;
+  }
+  .exercise-actions {
+    padding: 16px 0 0;
+    margin-top: 15px;
+    gap: 10px;
+    position: sticky;
+    bottom: 80px;
+    background: var(--paper);
+    z-index: 4;
+  }
+  .exercise-actions > .primary {
+    min-width: 0;
+    min-height: 48px;
+    flex: 1;
+    font-size: 12px;
+    padding: 12px 14px;
+  }
+  .exercise-actions > .secondary {
+    font-size: 11px;
+    min-height: 48px;
+    padding: 10px 5px;
+  }
+  .feedback {
+    padding: 16px 12px;
+    margin-top: 18px;
+  }
+  .feedback strong {
+    font-size: 13px;
+  }
+  .feedback p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+  .completion-seal {
+    height: 220px;
+  }
+  .completion h1 {
+    font-size: 43px;
+  }
+  .completion .result-stats {
+    padding: 20px 0;
+  }
+  .exhibit-heading {
+    padding: 18px 0;
+    font-size: 9px;
+  }
+  .exhibit-heading .eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.025em;
+  }
+  .division-tabs {
+    gap: 0;
+  }
+  .division-tabs button {
+    font-size: 11px;
+    padding: 12px 2px;
+    min-height: 45px;
+  }
+  .exhibit-body {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 0 0 25px;
+  }
+  .emblem-stage {
+    width: 100%;
+    max-height: 270px;
+    aspect-ratio: 600/430;
+    margin: 0 auto;
+  }
+  .badge.exhibit-badge {
+    width: 40%;
+    max-width: 150px;
+  }
+  .stage-coordinate {
+    bottom: 7%;
+    font-size: 7px;
+    left: 6%;
+  }
+  .exhibit-copy {
+    text-align: center;
+    padding: 0 12px;
+  }
+  .exhibit-copy h2 {
+    font-size: 43px;
+    margin: 10px 0 14px;
+  }
+  .exhibit-copy .eyebrow {
+    font-size: 9px;
+  }
+  .exhibit-copy p {
+    font-size: 12px;
+    max-width: 290px;
+    margin: auto;
+    line-height: 1.8;
+  }
+  .subrank-select {
+    justify-content: center;
+    margin: 20px 0;
+    gap: 8px;
+  }
+  .subrank-select button {
+    min-width: 42px;
+    min-height: 42px;
+    font-size: 14px;
+  }
+  .exhibit-threshold {
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .exhibit-threshold > span:first-child {
+    font-size: 15px;
+  }
+  .exhibit-threshold > span:last-child {
+    font-size: 9px;
+  }
+  .exhibit-copy .preview-ceremony {
+    min-height: 45px;
+    font-size: 12px;
+  }
+  .preview-note {
+    font-size: 9px;
+  }
+  .exhibit-navigation {
+    padding: 6px 0;
+    gap: 10px;
+  }
+  .exhibit-navigation > span {
+    display: none;
+  }
+  .exhibit-navigation .text-btn {
+    font-size: 11px;
+    gap: 8px;
+  }
+  .collection-index > summary {
+    font-size: 11px;
+  }
+  .collection-index > summary > span {
+    font-size: 9px;
+  }
+  .modal.ceremony-modal {
+    padding: 0 14px 23px;
+    max-height: 94dvh;
+    border-color: #405d4e;
+  }
+  .ceremony-backdrop {
+    padding: 12px;
+  }
+  .ceremony {
+    padding-top: 23px;
+  }
+  .ceremony-kicker {
+    font-size: 8px;
+    line-height: 1.8;
+    padding: 0 35px;
+    min-height: 32px;
+    letter-spacing: 0.06em;
+  }
+  .ceremony-stage {
+    height: 245px;
+    margin-top: 0;
+  }
+  .badge.ceremony-badge {
+    width: 137px;
+    height: 141px;
+  }
+  .ceremony-copy {
+    margin-top: -15px;
+  }
+  .ceremony-copy h2 {
+    font-size: 45px;
+    margin: 10px 0 15px;
+  }
+  .ceremony-copy .eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.1em;
+  }
+  .ceremony-copy p {
+    font-size: 12px;
+    max-width: 260px;
+    line-height: 1.85;
+  }
+  .ceremony-xp {
+    font-size: 10px;
+    margin: 14px 0 22px;
+  }
+  .ceremony-copy .btn {
+    font-size: 11px;
+    min-height: 46px;
+  }
+  .ceremony-copy > small {
+    font-size: 9px;
+    margin-top: 13px;
+  }
+  .ceremony-modal .modal-close {
+    width: 34px;
+    height: 34px;
+    top: 12px;
+    right: 10px;
+  }
+  .ceremony-particles > i {
+    width: 3px;
+    height: 9px;
+  }
+  .profile-rank .badge {
+    filter: drop-shadow(0 8px 10px #0003);
+  }
+}
+@media (max-width: 365px) {
+  .hero h1 {
+    font-size: 59px;
+  }
+  .hero-art {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+  .home-interaction label {
+    font-size: 11px;
+  }
+  .home-interaction label span {
+    font-size: 8px;
+  }
+  .home-readout {
+    font-size: 17px;
+  }
+  .exercise-card {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .exercise-card h1 {
+    font-size: 25px;
+  }
+  .question-formula {
+    font-size: 25px;
+  }
+  .exercise-card .field-tools .text-btn {
+    font-size: 9px;
+  }
+  .confidence {
+    gap: 6px;
+  }
+  .confidence label {
+    font-size: 9px;
+    padding: 7px 5px;
+  }
+  .exercise-actions > .primary {
+    font-size: 11px;
+  }
+  .exercise-actions > .secondary {
+    font-size: 10px;
+  }
+  .choice {
+    font-size: 12px;
+  }
+  .choice .math {
+    font-size: 17px;
+  }
+  .exhibit-copy {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+  .division-tabs button {
+    font-size: 10px;
+  }
+  .ceremony-stage {
+    height: 215px;
+  }
+  .badge.ceremony-badge {
+    width: 123px;
+    height: 127px;
+  }
+  .ceremony-copy h2 {
+    font-size: 41px;
+  }
+  .ceremony-copy p {
+    font-size: 11px;
+  }
+  .ceremony-copy .btn {
+    font-size: 10px;
+  }
+  .ceremony-kicker {
+    font-size: 7px;
+  }
+  .exhibit-threshold > span:last-child {
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .ceremony-particles {
+    display: none;
+  }
+}
+.plot-legend {
+  display: grid;
+  gap: 5px;
+}
+.plot-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.plot-legend .secant {
+  border-top-style: solid;
+  border-color: #607b96;
+}
+body[data-view="exam"] .topbar {
+  display: none;
+}
+.exam-rail .exam-timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font:
+    23px Georgia,
+    serif;
+}
+.exam-rail .exam-timer .icon {
+  width: 16px;
+}
+.exam-rail .exam-timer b {
+  font-weight: 400;
+}
+.exam-dots {
+  max-width: 790px;
+  margin: 24px auto;
+  justify-content: center;
+}
+.exam-dots button {
+  min-width: 36px;
+  min-height: 42px;
+  border-radius: 3px;
+}
+.exam-question {
+  max-width: 790px;
+}
+.exam-question > .muted {
+  margin-top: 18px;
+  font-size: 11px;
+}
+.collection-index > summary:focus-visible {
+  outline: 2px solid #9dc9ad;
+  outline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .exam-rail .exam-timer {
+    font-size: 20px;
+    gap: 5px;
+  }
+  .exam-rail .exam-timer .icon {
+    width: 14px;
+  }
+  .exam-dots {
+    gap: 5px;
+    flex-wrap: nowrap;
+    margin: 17px auto;
+  }
+  .exam-dots button {
+    min-width: 0;
+    min-height: 40px;
+    width: auto;
+    flex: 1;
+    font-size: 10px;
+  }
+  .exam-question {
+    margin: 20px auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn.primary:hover .icon,
+  .rank-item:hover .badge {
+    transform: none;
+  }
+}

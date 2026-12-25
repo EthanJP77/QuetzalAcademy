@@ -1,0 +1,147 @@
+/* Quetzal Academy · sistema Plumaje V9. Sin filtros ni desenfoques. */
+.crest-svg {
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: 18/17;
+  flex-shrink: 0;
+  contain: layout paint;
+  max-width: 100%;
+  height: auto;
+}
+.crest-svg.mini {
+  width: 40px;
+}
+.crest-svg.small {
+  width: 76px;
+}
+.crest-svg.normal {
+  width: 132px;
+}
+.crest-svg.large {
+  width: 196px;
+}
+.crest-svg.hero {
+  width: 270px;
+}
+.crest-svg .crest-feather,
+.crest-svg .crest-tail,
+.crest-svg .crest-crown {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.crest-svg .crest-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: crest-eye-light 7s ease-in-out infinite;
+}
+.crest-svg .crest-crystal {
+  animation: crest-crystal-light 5s ease-in-out infinite;
+  animation-delay: calc(var(--crystal, 0) * 0.7s);
+}
+.crest-svg .crest-zenith {
+  animation: crest-zenith-light 6s ease-in-out infinite;
+}
+/* Opt in only during an actual reveal; idle emblems do not continuously move. */
+.crest-reveal .crest-svg .crest-feather,
+.crest-svg.crest-reveal .crest-feather {
+  animation: crest-open 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--feather, 0) * 35ms);
+}
+.crest-reveal .crest-svg .crest-tail,
+.crest-svg.crest-reveal .crest-tail {
+  animation: crest-tail-unfurl 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(120ms + var(--feather, 0) * 45ms);
+}
+.crest-reveal .crest-svg .crest-bird,
+.crest-svg.crest-reveal .crest-bird {
+  animation: crest-arrive 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.crest-reveal .crest-svg .crest-crown,
+.crest-svg.crest-reveal .crest-crown {
+  animation: crest-arrive 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 0.18s;
+}
+.crest-reveal.division .crest-svg,
+.crest-svg.crest-reveal.division {
+  animation: crest-division 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes crest-open {
+  from {
+    opacity: 0;
+    transform: scale(0.64) rotate(-6deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+@keyframes crest-tail-unfurl {
+  from {
+    opacity: 0;
+    transform: scaleY(0.45) translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1) translateY(0);
+  }
+}
+@keyframes crest-arrive {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes crest-division {
+  from {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.025);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes crest-eye-light {
+  0%,
+  75%,
+  100% {
+    opacity: 0.8;
+  }
+  83%,
+  92% {
+    opacity: 1;
+  }
+}
+@keyframes crest-crystal-light {
+  0%,
+  100% {
+    opacity: 0.62;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes crest-zenith-light {
+  0%,
+  100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .crest-svg,
+  .crest-svg *,
+  .crest-reveal .crest-svg * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

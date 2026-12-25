@@ -1,0 +1,1170 @@
+{
+  "date": "2026-10-23T05:43:18.686Z",
+  "browser": "Chrome, real iframe viewport 320 CSS px",
+  "normal": [
+    {
+      "errors": 0,
+      "math": 23,
+      "overflow": false,
+      "title": "La idea de la derivada",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Las reglas que conectan todo",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 11,
+      "overflow": false,
+      "title": "Regla de la cadena",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 16,
+      "overflow": false,
+      "title": "Derivación implícita",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 13,
+      "overflow": false,
+      "title": "Curvas paramétricas",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 9,
+      "overflow": false,
+      "title": "Segunda derivada y diferenciales",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 9,
+      "overflow": false,
+      "title": "Límites y L’Hôpital",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 9,
+      "overflow": false,
+      "title": "Tangentes y normales",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 28,
+      "overflow": false,
+      "title": "La geometría de una sombra",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 23,
+      "overflow": false,
+      "title": "Un cono que crece",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 25,
+      "overflow": false,
+      "title": "Leer el comportamiento de una curva",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 10,
+      "overflow": false,
+      "title": "Máximos y mínimos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 13,
+      "overflow": false,
+      "title": "Rolle y el valor medio",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 21,
+      "overflow": false,
+      "title": "Diseñar la mejor solución",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 19,
+      "overflow": false,
+      "title": "Números complejos: una longitud y un giro",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 11,
+      "overflow": false,
+      "title": "Raíces, factores y multiplicidad",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Sistemas: transformar sin perder soluciones",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Vectores: dirección, producto escalar y proyección",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Cónicas: reconocer la forma desde la ecuación",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Bases: coordenadas para describir un espacio",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 14,
+      "overflow": false,
+      "title": "Transformaciones lineales: mover una malla",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Valores propios: direcciones que se conservan",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Ortogonalidad: separar información independiente",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 11,
+      "overflow": false,
+      "title": "Integral definida: sumar cambios pequeños",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Sustitución: reconocer una función y su cambio",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Integración por partes: repartir el trabajo",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Series: cuándo una suma infinita tiene valor",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 16,
+      "overflow": false,
+      "title": "Gradiente: la dirección de mayor subida",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Integrales dobles: acumular sobre una región",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Integral de línea: seguir una trayectoria",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Fourier: describir una forma con frecuencias",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Derivada compleja: el mismo límite desde cualquier dirección",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 12,
+      "overflow": false,
+      "title": "Ecuaciones separables: reconstruir un cambio",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 11,
+      "overflow": false,
+      "title": "Ecuación lineal: un factor que convierte en producto",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 23,
+      "overflow": false,
+      "title": "Segundo orden: una ecuación que produce oscilaciones",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Laplace: llevar el dato inicial al dominio de frecuencias",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 13,
+      "overflow": false,
+      "title": "Newton: acercarse a una raíz con tangentes",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Cuadratura: integrar cuando solo tienes muestras",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 10,
+      "overflow": false,
+      "title": "Interpolación: una curva que respeta las mediciones",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Fuerzas: sumar interacciones, no solo números",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 16,
+      "overflow": false,
+      "title": "Momentos: la distancia también produce giro",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Cinemática: posición, velocidad y aceleración",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Trabajo y energía: seguir lo que cambia de rapidez",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 10,
+      "overflow": false,
+      "title": "Probabilidad condicional: cambiar el grupo de referencia",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 23,
+      "overflow": false,
+      "title": "Distribución binomial: contar éxitos repetidos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 10,
+      "overflow": false,
+      "title": "Modelo normal: centrar y medir en desviaciones",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 12,
+      "overflow": false,
+      "title": "Intervalos de confianza: cuantificar una estimación",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Regresión lineal: una tendencia con residuos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Escalas de dibujo: conservar proporciones y unidades",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Transformada de Fourier: un pulso y su espectro",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Las unidades también razonan",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 14,
+      "overflow": false,
+      "title": "Medir es estimar con cuidado",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 20,
+      "overflow": false,
+      "title": "El resorte que vuelve al equilibrio",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 9,
+      "overflow": false,
+      "title": "Un campo antes de poner la carga",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Contar flujo con una superficie cerrada",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Guardar energía en un campo",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Corriente, voltaje y resistencia",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Desviar una carga sin cambiar su rapidez",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 10,
+      "overflow": false,
+      "title": "Cuando el flujo cambia, aparece una fem",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Una perturbación que transporta energía",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "La luz cambia de dirección",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 9,
+      "overflow": false,
+      "title": "Dónde se forma una imagen",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 16,
+      "overflow": false,
+      "title": "Cuando dos ondas se encuentran",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 13,
+      "overflow": false,
+      "title": "Un modelo para presión, volumen y temperatura",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Llevar la cuenta de la energía",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Una dirección para los procesos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Ningún motor convierte todo el calor",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "Contar partículas sin verlas",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 14,
+      "overflow": false,
+      "title": "La receta que conserva átomos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 4,
+      "overflow": false,
+      "title": "La forma también determina propiedades",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Una reacción que sigue ocurriendo",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Qué significa un pH",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Seguir los electrones",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Leer la parte reactiva de una molécula",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 4,
+      "overflow": false,
+      "title": "La misma fórmula, otra conexión",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "La energía llega en cuantos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 16,
+      "overflow": false,
+      "title": "Niveles discretos, líneas discretas",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "El tiempo depende de cómo se mide",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 7,
+      "overflow": false,
+      "title": "Cada mitad tarda lo mismo",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 6,
+      "overflow": false,
+      "title": "De átomos a materiales electrónicos",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 8,
+      "overflow": false,
+      "title": "Difundir no es decidir a dónde ir",
+      "width": 320
+    },
+    {
+      "errors": 0,
+      "math": 5,
+      "overflow": false,
+      "title": "Probabilidad para un modelo de herencia",
+      "width": 320
+    }
+  ],
+  "basic": [
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La idea de la derivada",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Las reglas que conectan todo",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Regla de la cadena",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Derivación implícita",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Curvas paramétricas",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Segunda derivada y diferenciales",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Límites y L’Hôpital",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Tangentes y normales",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La geometría de una sombra",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Un cono que crece",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Leer el comportamiento de una curva",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Máximos y mínimos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Rolle y el valor medio",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Diseñar la mejor solución",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Números complejos: una longitud y un giro",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Raíces, factores y multiplicidad",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Sistemas: transformar sin perder soluciones",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Vectores: dirección, producto escalar y proyección",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Cónicas: reconocer la forma desde la ecuación",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Bases: coordenadas para describir un espacio",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Transformaciones lineales: mover una malla",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Valores propios: direcciones que se conservan",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Ortogonalidad: separar información independiente",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Integral definida: sumar cambios pequeños",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Sustitución: reconocer una función y su cambio",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Integración por partes: repartir el trabajo",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Series: cuándo una suma infinita tiene valor",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Gradiente: la dirección de mayor subida",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Integrales dobles: acumular sobre una región",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Integral de línea: seguir una trayectoria",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Fourier: describir una forma con frecuencias",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Derivada compleja: el mismo límite desde cualquier dirección",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Ecuaciones separables: reconstruir un cambio",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Ecuación lineal: un factor que convierte en producto",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Segundo orden: una ecuación que produce oscilaciones",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Laplace: llevar el dato inicial al dominio de frecuencias",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Newton: acercarse a una raíz con tangentes",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Cuadratura: integrar cuando solo tienes muestras",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Interpolación: una curva que respeta las mediciones",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Fuerzas: sumar interacciones, no solo números",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Momentos: la distancia también produce giro",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Cinemática: posición, velocidad y aceleración",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Trabajo y energía: seguir lo que cambia de rapidez",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Probabilidad condicional: cambiar el grupo de referencia",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Distribución binomial: contar éxitos repetidos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Modelo normal: centrar y medir en desviaciones",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Intervalos de confianza: cuantificar una estimación",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Regresión lineal: una tendencia con residuos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Escalas de dibujo: conservar proporciones y unidades",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Transformada de Fourier: un pulso y su espectro",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Las unidades también razonan",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Medir es estimar con cuidado",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "El resorte que vuelve al equilibrio",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Un campo antes de poner la carga",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Contar flujo con una superficie cerrada",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Guardar energía en un campo",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Corriente, voltaje y resistencia",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Desviar una carga sin cambiar su rapidez",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Cuando el flujo cambia, aparece una fem",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Una perturbación que transporta energía",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La luz cambia de dirección",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Dónde se forma una imagen",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Cuando dos ondas se encuentran",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Un modelo para presión, volumen y temperatura",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Llevar la cuenta de la energía",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Una dirección para los procesos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Ningún motor convierte todo el calor",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Contar partículas sin verlas",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La receta que conserva átomos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La forma también determina propiedades",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Una reacción que sigue ocurriendo",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Qué significa un pH",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Seguir los electrones",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Leer la parte reactiva de una molécula",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La misma fórmula, otra conexión",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "La energía llega en cuantos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Niveles discretos, líneas discretas",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "El tiempo depende de cómo se mide",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Cada mitad tarda lo mismo",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "De átomos a materiales electrónicos",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Difundir no es decidir a dónde ir",
+      "width": 320
+    },
+    {
+      "basic": true,
+      "errors": 0,
+      "overflow": false,
+      "title": "Probabilidad para un modelo de herencia",
+      "width": 320
+    }
+  ]
+}

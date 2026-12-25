@@ -1,0 +1,1676 @@
+{
+  "checkedAt": "2026-10-23",
+  "plans": [
+    {
+      "id": "aeroespacial-2021",
+      "career": "Ingeniería Aeroespacial",
+      "plan": "2021",
+      "title": "Ingeniería Aeroespacial · Plan 2021",
+      "sourceUrl": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Aeroespacial/2021/mapa_curricular_aeroespacial_2021.pdf",
+      "verification": "verified",
+      "semesters": [
+        {
+          "number": 1,
+          "courses": [
+            {
+              "courseId": "algebra",
+              "title": "Álgebra",
+              "credits": 8
+            },
+            {
+              "courseId": "calculo-geometria",
+              "title": "Cálculo y Geometría Analítica",
+              "credits": 12
+            },
+            {
+              "courseId": "quimica",
+              "title": "Química",
+              "credits": 10
+            },
+            {
+              "courseId": "fundamentos-fisica",
+              "title": "Fundamentos de Física",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Introducción a la Ingeniería Aeroespacial",
+              "credits": 4
+            },
+            {
+              "courseId": null,
+              "title": "Redacción y Exposición de Temas de Ingeniería",
+              "credits": 6
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "courses": [
+            {
+              "courseId": "algebra-lineal",
+              "title": "Álgebra Lineal",
+              "credits": 8
+            },
+            {
+              "courseId": "calculo-integral",
+              "title": "Cálculo Integral",
+              "credits": 8
+            },
+            {
+              "courseId": "estatica",
+              "title": "Estática",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Medio Ambiente Aeroespacial",
+              "credits": 4
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Programación",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Dibujo Industrial",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Fundamentos de Probabilidad y Estadística",
+              "credits": 8
+            },
+            {
+              "courseId": "calculo-vectorial",
+              "title": "Cálculo Vectorial",
+              "credits": 8
+            },
+            {
+              "courseId": "ecuaciones-diferenciales",
+              "title": "Ecuaciones Diferenciales",
+              "credits": 8
+            },
+            {
+              "courseId": "cinematica-dinamica",
+              "title": "Cinemática y Dinámica",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Termodinámica",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Cultura y Comunicación",
+              "credits": 2
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Análisis de Sistemas y Señales",
+              "credits": 10
+            },
+            {
+              "courseId": "electricidad-magnetismo",
+              "title": "Electricidad y Magnetismo",
+              "credits": 10
+            },
+            {
+              "courseId": "analisis-numerico",
+              "title": "Análisis Numérico",
+              "credits": 8
+            },
+            {
+              "courseId": "matematicas-avanzadas",
+              "title": "Matemáticas Avanzadas",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Mecánica de Vuelo",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Ciencias Sociales y Humanidades",
+              "credits": 6
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Análisis de Circuitos Eléctricos",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Teoría Electromagnética",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Derecho Aéreo y Espacial",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Fluidos I",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería de Materiales",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Introducción a la Economía",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Dispositivos y Circuitos Electrónicos",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Sistemas de Comunicaciones",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Modelado de Sistemas Físicos",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería Térmica",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Sólidos",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Ética Profesional",
+              "credits": 6
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Diseño Digital",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Sistemas Electrónicos Analógicos",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Control Automático",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Aerodinámica",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Vibraciones",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Evaluación de Proyectos de Inversión",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Fundamentos de Antenas y Sistemas de Radiotranceptores",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Transferencia de Calor",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Aviónica I",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Sistemas de Propulsión",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Estructuras Aeroespaciales",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Desarrollo de Emprendedores",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Modelado Basado en Diseño",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 1)",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 2)",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 3)",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 4)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Recursos y Necesidades de México",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Optativa de Elección del Campo de Profundización (bloque 1)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Elección del Campo de Profundización (bloque 2)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Elección del Campo de Profundización (bloque 3)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Ciencias Económico Administrativas",
+              "credits": 6
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Se transcriben los 10 semestres del mapa curricular oficial; los bloques optativos son requisitos de créditos, no asignaturas individuales ni una selección obligatoria de todas las opciones.",
+        "courseId vincula una materia de mismo nombre con el catálogo de recursos DCB de la aplicación. No acredita equivalencia curricular ni garantiza que todos los recursos de esa página correspondan a esta clave y plan.",
+        "courseId:null identifica materias fuera del catálogo local o correspondencias que no se han confirmado. No significa que estén fuera de la DCB; consultar las notas de cada plan.",
+        "Los semestres son la ubicación curricular recomendada publicada; no sustituyen el historial, la seriación ni las indicaciones de Administración Escolar.",
+        "Los marcadores (L), (L+), (P) y (P+) se omiten del título y se conservan en el documento fuente; no se modifica el número de créditos.",
+        "Las asignaturas de Ciencias Básicas se concentran en semestres 1–4. El mapa indica 128 créditos de Ciencias Básicas y 450 créditos totales.",
+        "Fundamentos de Probabilidad y Estadística no se divide artificialmente en Probabilidad y Estadística. No tiene correspondencia única en el catálogo local de 38 materias.",
+        "Dibujo Industrial no se iguala a Dibujo y Representaciones Gráficas. Modelado de Sistemas Físicos no se iguala a Introducción al Modelado de Fenómenos Físicos.",
+        "Termodinámica permanece sin correspondencia: el recurso del catálogo está rotulado plan 2015 y su programa identifica Ingeniería Mecánica. No se ha verificado equivalencia con Aeroespacial.",
+        "Los cuatro bloques de elección de 9º semestre (8+8+8+6 créditos) y los tres de 10º (6+6+6) se mantienen con los créditos impresos. Los sufijos de bloque solo distinguen posiciones del mapa.",
+        "Se revisó por separado el mapa 2021; no incluye en su primer semestre Igualdad de Género en Ingeniería. No se le atribuyen requisitos añadidos por el mapa 2023."
+      ]
+    },
+    {
+      "id": "aeroespacial-2023",
+      "career": "Ingeniería Aeroespacial",
+      "plan": "2023",
+      "title": "Ingeniería Aeroespacial · Plan 2023",
+      "sourceUrl": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Aeroespacial/2023/mapa_curricular_aeroespacial_2023.pdf",
+      "verification": "verified",
+      "semesters": [
+        {
+          "number": 1,
+          "courses": [
+            {
+              "courseId": "algebra",
+              "title": "Álgebra",
+              "credits": 8
+            },
+            {
+              "courseId": "calculo-geometria",
+              "title": "Cálculo y Geometría Analítica",
+              "credits": 12
+            },
+            {
+              "courseId": "quimica",
+              "title": "Química",
+              "credits": 10
+            },
+            {
+              "courseId": "fundamentos-fisica",
+              "title": "Fundamentos de Física",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Introducción a la Ingeniería Aeroespacial",
+              "credits": 4
+            },
+            {
+              "courseId": null,
+              "title": "Redacción y Exposición de Temas de Ingeniería",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Igualdad de Género en Ingeniería",
+              "credits": 0,
+              "code": "8000"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "courses": [
+            {
+              "courseId": "algebra-lineal",
+              "title": "Álgebra Lineal",
+              "credits": 8
+            },
+            {
+              "courseId": "calculo-integral",
+              "title": "Cálculo Integral",
+              "credits": 8
+            },
+            {
+              "courseId": "estatica",
+              "title": "Estática",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Medio Ambiente Aeroespacial",
+              "credits": 4
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Programación",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Dibujo Industrial",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Fundamentos de Probabilidad y Estadística",
+              "credits": 8
+            },
+            {
+              "courseId": "calculo-vectorial",
+              "title": "Cálculo Vectorial",
+              "credits": 8
+            },
+            {
+              "courseId": "ecuaciones-diferenciales",
+              "title": "Ecuaciones Diferenciales",
+              "credits": 8
+            },
+            {
+              "courseId": "cinematica-dinamica",
+              "title": "Cinemática y Dinámica",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Termodinámica",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Cultura y Comunicación",
+              "credits": 2
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Análisis de Sistemas y Señales",
+              "credits": 10
+            },
+            {
+              "courseId": "electricidad-magnetismo",
+              "title": "Electricidad y Magnetismo",
+              "credits": 10
+            },
+            {
+              "courseId": "analisis-numerico",
+              "title": "Análisis Numérico",
+              "credits": 8
+            },
+            {
+              "courseId": "matematicas-avanzadas",
+              "title": "Matemáticas Avanzadas",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Mecánica de Vuelo",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Ciencias Sociales y Humanidades",
+              "credits": 6
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Análisis de Circuitos Eléctricos",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Teoría Electromagnética",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Derecho Aéreo y Espacial",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Fluidos I",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería de Materiales",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Introducción a la Economía",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Dispositivos y Circuitos Electrónicos",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Sistemas de Comunicaciones",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Modelado de Sistemas Físicos",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería Térmica",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Sólidos",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Ética Profesional",
+              "credits": 6
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Diseño Digital",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Sistemas Electrónicos Analógicos",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Control Automático",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Aerodinámica",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Vibraciones",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Evaluación de Proyectos de Inversión",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Fundamentos de Antenas y Sistemas de Radiotranceptores",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Transferencia de Calor",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Aviónica I",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Sistemas de Propulsión",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Estructuras Aeroespaciales",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Desarrollo de Emprendedores",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Modelado Basado en Diseño",
+              "credits": 10
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 1)",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 2)",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 3)",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Obligatoria de Elección del Campo de Profundización (bloque 4)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Recursos y Necesidades de México",
+              "credits": 8
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Optativa de Elección del Campo de Profundización (bloque 1)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Elección del Campo de Profundización (bloque 2)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Elección del Campo de Profundización (bloque 3)",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Ciencias Económico Administrativas",
+              "credits": 6
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Se transcriben los 10 semestres del mapa curricular oficial; los bloques optativos son requisitos de créditos, no asignaturas individuales ni una selección obligatoria de todas las opciones.",
+        "courseId vincula una materia de mismo nombre con el catálogo de recursos DCB de la aplicación. No acredita equivalencia curricular ni garantiza que todos los recursos de esa página correspondan a esta clave y plan.",
+        "courseId:null identifica materias fuera del catálogo local o correspondencias que no se han confirmado. No significa que estén fuera de la DCB; consultar las notas de cada plan.",
+        "Los semestres son la ubicación curricular recomendada publicada; no sustituyen el historial, la seriación ni las indicaciones de Administración Escolar.",
+        "Los marcadores (L), (L+), (P) y (P+) se omiten del título y se conservan en el documento fuente; no se modifica el número de créditos.",
+        "Las asignaturas de Ciencias Básicas se concentran en semestres 1–4. El mapa indica 128 créditos de Ciencias Básicas y 450 créditos totales.",
+        "Fundamentos de Probabilidad y Estadística no se divide artificialmente en Probabilidad y Estadística. No tiene correspondencia única en el catálogo local de 38 materias.",
+        "Dibujo Industrial no se iguala a Dibujo y Representaciones Gráficas. Modelado de Sistemas Físicos no se iguala a Introducción al Modelado de Fenómenos Físicos.",
+        "Termodinámica permanece sin correspondencia: el recurso del catálogo está rotulado plan 2015 y su programa identifica Ingeniería Mecánica. No se ha verificado equivalencia con Aeroespacial.",
+        "Los cuatro bloques de elección de 9º semestre (8+8+8+6 créditos) y los tres de 10º (6+6+6) se mantienen con los créditos impresos. Los sufijos de bloque solo distinguen posiciones del mapa.",
+        "El mapa 2023 incorpora Igualdad de Género en Ingeniería, clave 8000, con cero créditos. La nota impresa la establece como requisito de permanencia desde la generación 2023 para inscribir asignaturas de 4º semestre y posteriores."
+      ]
+    },
+    {
+      "id": "computacion-2023",
+      "career": "Ingeniería en Computación",
+      "plan": "2023",
+      "title": "Ingeniería en Computación · Plan 2023",
+      "sourceUrl": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Computacion/2023/mapa_curricular_computacion_2023.pdf",
+      "verification": "verified",
+      "semesters": [
+        {
+          "number": 1,
+          "courses": [
+            {
+              "courseId": "algebra",
+              "title": "Álgebra",
+              "credits": 8,
+              "code": "1120"
+            },
+            {
+              "courseId": "calculo-geometria",
+              "title": "Cálculo y Geometría Analítica",
+              "credits": 12,
+              "code": "1121"
+            },
+            {
+              "courseId": "quimica",
+              "title": "Química",
+              "credits": 10,
+              "code": "1123"
+            },
+            {
+              "courseId": "fundamentos-fisica",
+              "title": "Fundamentos de Física",
+              "credits": 6,
+              "code": "1130"
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Programación",
+              "credits": 10,
+              "code": "1122"
+            },
+            {
+              "courseId": null,
+              "title": "Igualdad de Género en Ingeniería",
+              "credits": 0,
+              "code": "8000"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "courses": [
+            {
+              "courseId": "algebra-lineal",
+              "title": "Álgebra Lineal",
+              "credits": 8,
+              "code": "1220"
+            },
+            {
+              "courseId": "calculo-integral",
+              "title": "Cálculo Integral",
+              "credits": 8,
+              "code": "1221"
+            },
+            {
+              "courseId": "mecanica",
+              "title": "Mecánica",
+              "credits": 12,
+              "code": "1228"
+            },
+            {
+              "courseId": null,
+              "title": "Redacción y Exposición de Temas de Ingeniería",
+              "credits": 6,
+              "code": "1124"
+            },
+            {
+              "courseId": null,
+              "title": "Estructura de Datos y Algoritmos I",
+              "credits": 10,
+              "code": "1227"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "courses": [
+            {
+              "courseId": "probabilidad",
+              "title": "Probabilidad",
+              "credits": 8,
+              "code": "1436"
+            },
+            {
+              "courseId": "calculo-vectorial",
+              "title": "Cálculo Vectorial",
+              "credits": 8,
+              "code": "1321"
+            },
+            {
+              "courseId": "ecuaciones-diferenciales",
+              "title": "Ecuaciones Diferenciales",
+              "credits": 8,
+              "code": "1325"
+            },
+            {
+              "courseId": null,
+              "title": "Cultura y Comunicación",
+              "credits": 2,
+              "code": "1222"
+            },
+            {
+              "courseId": null,
+              "title": "Estructura de Datos y Algoritmos II",
+              "credits": 10,
+              "code": "1317"
+            },
+            {
+              "courseId": null,
+              "title": "Programación Orientada a Objetos",
+              "credits": 10,
+              "code": "1323"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Fundamentos de Estadística",
+              "credits": 8,
+              "code": "1445"
+            },
+            {
+              "courseId": "electricidad-magnetismo",
+              "title": "Electricidad y Magnetismo",
+              "credits": 10,
+              "code": "1414"
+            },
+            {
+              "courseId": "analisis-numerico",
+              "title": "Análisis Numérico",
+              "credits": 8,
+              "code": "1433"
+            },
+            {
+              "courseId": "matematicas-avanzadas",
+              "title": "Matemáticas Avanzadas",
+              "credits": 8,
+              "code": "1424"
+            },
+            {
+              "courseId": null,
+              "title": "Estructuras Discretas",
+              "credits": 8,
+              "code": "0119"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Estructura y Programación de Computadoras",
+              "credits": 8,
+              "code": "1503"
+            },
+            {
+              "courseId": null,
+              "title": "Dispositivos Electrónicos",
+              "credits": 10,
+              "code": "0138"
+            },
+            {
+              "courseId": null,
+              "title": "Lenguajes Formales y Autómatas",
+              "credits": 8,
+              "code": "0442"
+            },
+            {
+              "courseId": null,
+              "title": "Señales y Sistemas",
+              "credits": 8,
+              "code": "1473"
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería de Software",
+              "credits": 8,
+              "code": "1531"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Sistemas Operativos",
+              "credits": 8,
+              "code": "0840"
+            },
+            {
+              "courseId": null,
+              "title": "Diseño Digital Moderno",
+              "credits": 10,
+              "code": "1645"
+            },
+            {
+              "courseId": null,
+              "title": "Bases de Datos",
+              "credits": 14,
+              "code": "1644"
+            },
+            {
+              "courseId": null,
+              "title": "Circuitos Eléctricos",
+              "credits": 8,
+              "code": "1562"
+            },
+            {
+              "courseId": null,
+              "title": "Administración de Proyectos de Software",
+              "credits": 8,
+              "code": "1643"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Finanzas en la Ingeniería en Computación",
+              "credits": 6,
+              "code": "1537"
+            },
+            {
+              "courseId": null,
+              "title": "Diseño Digital VLSI",
+              "credits": 8,
+              "code": "1535"
+            },
+            {
+              "courseId": null,
+              "title": "Inteligencia Artificial",
+              "credits": 8,
+              "code": "0406"
+            },
+            {
+              "courseId": null,
+              "title": "Compiladores",
+              "credits": 8,
+              "code": "0434"
+            },
+            {
+              "courseId": null,
+              "title": "Sistemas de Comunicaciones",
+              "credits": 8,
+              "code": "1686"
+            },
+            {
+              "courseId": null,
+              "title": "Introducción a la Economía",
+              "credits": 8,
+              "code": "1413"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Optativa(s) de Ciencias Sociales y Humanidades",
+              "credits": 6
+            },
+            {
+              "courseId": null,
+              "title": "Microcomputadoras",
+              "credits": 8,
+              "code": "1672"
+            },
+            {
+              "courseId": null,
+              "title": "Computación Gráfica e Interacción Humano-Computadora",
+              "credits": 10,
+              "code": "1590"
+            },
+            {
+              "courseId": null,
+              "title": "Ética Profesional",
+              "credits": 6,
+              "code": "1052"
+            },
+            {
+              "courseId": null,
+              "title": "Redes de Datos Seguras",
+              "credits": 14,
+              "code": "1598"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Organización y Arquitectura de Computadoras",
+              "credits": 8,
+              "code": "1867"
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Sistemas Embebidos",
+              "credits": 8,
+              "code": "1858"
+            },
+            {
+              "courseId": null,
+              "title": "Sistemas Distribuidos",
+              "credits": 8,
+              "code": "1959"
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Campo de Profundización",
+              "credits": 8
+            },
+            {
+              "courseId": null,
+              "title": "Recursos y Necesidades de México",
+              "credits": 8,
+              "code": "2080"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Asignaturas Optativas de Campo de Profundización (bloque de 40 créditos)",
+              "credits": 40
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Se transcriben los 10 semestres del mapa curricular oficial; los bloques optativos son requisitos de créditos, no asignaturas individuales ni una selección obligatoria de todas las opciones.",
+        "courseId vincula una materia de mismo nombre con el catálogo de recursos DCB de la aplicación. No acredita equivalencia curricular ni garantiza que todos los recursos de esa página correspondan a esta clave y plan.",
+        "courseId:null identifica materias fuera del catálogo local o correspondencias que no se han confirmado. No significa que estén fuera de la DCB; consultar las notas de cada plan.",
+        "Los semestres son la ubicación curricular recomendada publicada; no sustituyen el historial, la seriación ni las indicaciones de Administración Escolar.",
+        "Los marcadores (L), (L+), (P) y (P+) se omiten del título y se conservan en el documento fuente; no se modifica el número de créditos.",
+        "El mapa indica 122 créditos de Ciencias Básicas y 438 créditos totales.",
+        "Fundamentos de Estadística (1445) queda sin correspondencia: es distinta de Estadística (1569), materia a la que apunta el programa del catálogo local. La DCB publica un programa específico Temario_FE.pdf.",
+        "El mapa incluye Igualdad de Género en Ingeniería (8000), cero créditos, como requisito de permanencia desde generación 2023 para asignaturas de 4º semestre en adelante.",
+        "Física Cuántica aparece entre las optativas de la segunda página, no como materia obligatoria del semestre 10. No se incorpora automáticamente a las materias cursadas."
+      ]
+    },
+    {
+      "id": "civil-2023",
+      "career": "Ingeniería Civil",
+      "plan": "2023",
+      "title": "Ingeniería Civil · Plan 2023",
+      "sourceUrl": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Civil/2023/mapa_curricular_civil_2023.pdf",
+      "verification": "verified",
+      "semesters": [
+        {
+          "number": 1,
+          "courses": [
+            {
+              "courseId": "algebra",
+              "title": "Álgebra",
+              "credits": 8,
+              "code": "1120"
+            },
+            {
+              "courseId": "calculo-geometria",
+              "title": "Cálculo y Geometría Analítica",
+              "credits": 12,
+              "code": "1121"
+            },
+            {
+              "courseId": null,
+              "title": "Representaciones Gráficas",
+              "credits": 8,
+              "code": "1128"
+            },
+            {
+              "courseId": null,
+              "title": "Programación Básica",
+              "credits": 6,
+              "code": "1127"
+            },
+            {
+              "courseId": null,
+              "title": "Redacción y Exposición de Temas de Ingeniería",
+              "credits": 6,
+              "code": "1124"
+            },
+            {
+              "courseId": null,
+              "title": "Igualdad de Género en Ingeniería",
+              "credits": 0,
+              "code": "8000"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "courses": [
+            {
+              "courseId": "algebra-lineal",
+              "title": "Álgebra Lineal",
+              "credits": 8,
+              "code": "1220"
+            },
+            {
+              "courseId": "calculo-integral",
+              "title": "Cálculo Integral",
+              "credits": 8,
+              "code": "1221"
+            },
+            {
+              "courseId": "estatica",
+              "title": "Estática",
+              "credits": 8,
+              "code": "1223"
+            },
+            {
+              "courseId": null,
+              "title": "Geología",
+              "credits": 9,
+              "code": "1506"
+            },
+            {
+              "courseId": null,
+              "title": "Geomática Básica",
+              "credits": 9,
+              "code": "1229"
+            },
+            {
+              "courseId": null,
+              "title": "Cultura y Comunicación",
+              "credits": 2,
+              "code": "1222"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "courses": [
+            {
+              "courseId": "ecuaciones-diferenciales",
+              "title": "Ecuaciones Diferenciales",
+              "credits": 8,
+              "code": "1325"
+            },
+            {
+              "courseId": "calculo-vectorial",
+              "title": "Cálculo Vectorial",
+              "credits": 8,
+              "code": "1321"
+            },
+            {
+              "courseId": "cinematica-dinamica",
+              "title": "Cinemática y Dinámica",
+              "credits": 8,
+              "code": "1322"
+            },
+            {
+              "courseId": null,
+              "title": "Estructuras Isostáticas",
+              "credits": 9,
+              "code": "0275"
+            },
+            {
+              "courseId": null,
+              "title": "Recursos de la Construcción",
+              "credits": 6,
+              "code": "1407"
+            },
+            {
+              "courseId": "sistemas-tem",
+              "title": "Sistemas Termodinámicos y Electromagnetismo",
+              "credits": 8,
+              "code": "1333"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "courses": [
+            {
+              "courseId": "probabilidad",
+              "title": "Probabilidad",
+              "credits": 8,
+              "code": "1436"
+            },
+            {
+              "courseId": "analisis-numerico",
+              "title": "Análisis Numérico",
+              "credits": 8,
+              "code": "1433"
+            },
+            {
+              "courseId": "sistemas-quimicos",
+              "title": "Sistemas Químicos en Ingeniería",
+              "credits": 6,
+              "code": "1450"
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Materiales I",
+              "credits": 9,
+              "code": "0465"
+            },
+            {
+              "courseId": null,
+              "title": "Procedimientos Constructivos de Elementos de Estructuras",
+              "credits": 6,
+              "code": "1444"
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Ciencias Sociales y Humanidades (bloque de 2 créditos)",
+              "credits": 2
+            },
+            {
+              "courseId": null,
+              "title": "Fundamentos de Mecánica del Medio Continuo",
+              "credits": 6,
+              "code": "1555"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Ingeniería de Sistemas I",
+              "credits": 6,
+              "code": "0387"
+            },
+            {
+              "courseId": null,
+              "title": "Hidráulica Básica",
+              "credits": 9,
+              "code": "1402"
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería Ambiental I",
+              "credits": 6,
+              "code": "1595"
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Materiales II",
+              "credits": 9,
+              "code": "0466"
+            },
+            {
+              "courseId": null,
+              "title": "Programación y Presupuestación",
+              "credits": 6,
+              "code": "1596"
+            },
+            {
+              "courseId": null,
+              "title": "Introducción a la Economía",
+              "credits": 8,
+              "code": "1413"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Ingeniería de Sistemas II",
+              "credits": 9,
+              "code": "1731"
+            },
+            {
+              "courseId": null,
+              "title": "Hidráulica de Máquinas y Transitorios",
+              "credits": 9,
+              "code": "1730"
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería Ambiental II",
+              "credits": 6,
+              "code": "2601"
+            },
+            {
+              "courseId": null,
+              "title": "Estadística Aplicada a la Ingeniería Civil",
+              "credits": 6,
+              "code": "2600"
+            },
+            {
+              "courseId": null,
+              "title": "Comportamiento de Suelos",
+              "credits": 9,
+              "code": "1601"
+            },
+            {
+              "courseId": null,
+              "title": "Ética Profesional",
+              "credits": 6,
+              "code": "1052"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Planeación",
+              "credits": 6,
+              "code": "0642"
+            },
+            {
+              "courseId": null,
+              "title": "Hidráulica de Canales",
+              "credits": 9,
+              "code": "1507"
+            },
+            {
+              "courseId": null,
+              "title": "Análisis Estructural",
+              "credits": 9,
+              "code": "1703"
+            },
+            {
+              "courseId": null,
+              "title": "Mecánica de Suelos",
+              "credits": 9,
+              "code": "1714"
+            },
+            {
+              "courseId": null,
+              "title": "Movimiento de Tierras",
+              "credits": 6,
+              "code": "1608"
+            },
+            {
+              "courseId": null,
+              "title": "Abastecimiento de Agua Potable",
+              "credits": 6,
+              "code": "0032"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Alcantarillado Sanitario y Pluvial",
+              "credits": 6,
+              "code": "2800"
+            },
+            {
+              "courseId": null,
+              "title": "Hidrología",
+              "credits": 9,
+              "code": "0379"
+            },
+            {
+              "courseId": null,
+              "title": "Dimensionamiento de Elementos Estructurales",
+              "credits": 6,
+              "code": "2801"
+            },
+            {
+              "courseId": null,
+              "title": "Cimentaciones",
+              "credits": 9,
+              "code": "0152"
+            },
+            {
+              "courseId": null,
+              "title": "Edificación",
+              "credits": 6,
+              "code": "0234"
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería de Tránsito",
+              "credits": 6,
+              "code": "2803"
+            },
+            {
+              "courseId": null,
+              "title": "Optativa de Ciencias Sociales y Humanidades (bloque de 4 créditos)",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Evaluación de Proyectos",
+              "credits": 6,
+              "code": "2156"
+            },
+            {
+              "courseId": null,
+              "title": "Obras Hidráulicas",
+              "credits": 9,
+              "code": "0610"
+            },
+            {
+              "courseId": null,
+              "title": "Diseño Estructural",
+              "credits": 9,
+              "code": "0230"
+            },
+            {
+              "courseId": null,
+              "title": "Tratamiento de Aguas Residuales",
+              "credits": 9,
+              "code": "1935"
+            },
+            {
+              "courseId": null,
+              "title": "Recursos y Necesidades de México",
+              "credits": 8,
+              "code": "2080"
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería del Transporte I",
+              "credits": 6,
+              "code": "2913"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "courses": [
+            {
+              "courseId": null,
+              "title": "Administración en Ingeniería",
+              "credits": 6,
+              "code": "1760"
+            },
+            {
+              "courseId": null,
+              "title": "Optativas de una de las seis áreas (al menos 18 créditos)",
+              "credits": 18
+            },
+            {
+              "courseId": null,
+              "title": "Optativas de una o dos de las cinco áreas restantes (al menos 12 créditos)",
+              "credits": 12
+            },
+            {
+              "courseId": null,
+              "title": "Ingeniería del Transporte II",
+              "credits": 6,
+              "code": "2915"
+            },
+            {
+              "courseId": null,
+              "title": "Integración de Proyectos",
+              "credits": 4,
+              "code": "2916"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Se transcriben los 10 semestres del mapa curricular oficial; los bloques optativos son requisitos de créditos, no asignaturas individuales ni una selección obligatoria de todas las opciones.",
+        "courseId vincula una materia de mismo nombre con el catálogo de recursos DCB de la aplicación. No acredita equivalencia curricular ni garantiza que todos los recursos de esa página correspondan a esta clave y plan.",
+        "courseId:null identifica materias fuera del catálogo local o correspondencias que no se han confirmado. No significa que estén fuera de la DCB; consultar las notas de cada plan.",
+        "Los semestres son la ubicación curricular recomendada publicada; no sustituyen el historial, la seriación ni las indicaciones de Administración Escolar.",
+        "Los marcadores (L), (L+), (P) y (P+) se omiten del título y se conservan en el documento fuente; no se modifica el número de créditos.",
+        "El mapa indica 98 créditos de Ciencias Básicas y 449 créditos totales.",
+        "Representaciones Gráficas (1128) no se iguala automáticamente al recurso Dibujo (0054) del catálogo. Estadística Aplicada a la Ingeniería Civil (2600) tampoco se iguala a Estadística (1569).",
+        "En el mapa, Ciencias Básicas comprende Álgebra, Cálculo y Geometría Analítica, Álgebra Lineal, Cálculo Integral, Estática, Ecuaciones Diferenciales, Cálculo Vectorial, Cinemática y Dinámica, Sistemas Termodinámicos y Electromagnetismo, Probabilidad, Análisis Numérico y Sistemas Químicos en Ingeniería.",
+        "El mapa incluye Igualdad de Género en Ingeniería (8000), cero créditos, como requisito de permanencia desde generación 2023 para asignaturas de 4º semestre en adelante.",
+        "Los bloques optativos sociohumanísticos figuran en 4º y 8º con 2 y 4 créditos. El alumno puede cubrir el mínimo mediante otras combinaciones permitidas en las notas del mapa.",
+        "Integración de Proyectos y optativas requieren al menos 390 créditos según la nota del mapa. Este índice no implementa un sistema de inscripción ni decide elegibilidad."
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "career": "Ingeniería Aeroespacial · Plan 2026",
+      "reason": "No se ha verificado un mapa curricular 2026 de esta carrera. No se transforma el mapa 2021/2023 para suponer uno nuevo.",
+      "sourceUrl": "https://www.ingenieria.unam.mx/programas_academicos/licenciatura/aeroespacial.php"
+    },
+    {
+      "career": "Ingeniería en Computación · Plan 2026",
+      "reason": "El portal FI enlaza un mapa 2026. Su transcripción por semestre y las correspondencias con recursos DCB están pendientes; no se sustituyen por el plan 2023.",
+      "sourceUrl": "https://mapas.ingenieria.unam.mx/mapa-2026?year=2026&carrera=110"
+    },
+    {
+      "career": "Ingeniería Civil · Plan 2026",
+      "reason": "El portal FI enlaza un mapa 2026. Su transcripción por semestre y las correspondencias con recursos DCB están pendientes; no se sustituyen por el plan 2023.",
+      "sourceUrl": "https://mapas.ingenieria.unam.mx/mapa-2026?year=2026&carrera=107"
+    },
+    {
+      "career": "Ingeniería en Computación · Plan 2016",
+      "reason": "La versión existe en el directorio oficial, pero no se han cotejado todos sus semestres. No se le asignan los semestres de 2023.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Civil · Plan 2016",
+      "reason": "La versión existe en el directorio oficial, pero no se han cotejado todos sus semestres. No se le asignan los semestres de 2023.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Ambiental",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Eléctrica Electrónica",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería en Telecomunicaciones",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Geofísica",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Geológica",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Geomática",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Industrial",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Mecánica",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Mecatrónica",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería de Minas y Metalurgia",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería Petrolera",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    },
+    {
+      "career": "Ingeniería en Sistemas Biomédicos",
+      "reason": "Carrera reconocida en el directorio FI. Su mapa por versión y semestre aún no se ha transcrito y cotejado en esta entrega; disponible la consulta DCB por áreas sin semestre supuesto.",
+      "sourceUrl": "https://escolar.ingenieria.unam.mx/mapas/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Administración Escolar FI · mapas curriculares por carrera y versión",
+      "url": "https://escolar.ingenieria.unam.mx/mapas/",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "Ingeniería Aeroespacial · Plan 2021 · mapa curricular oficial",
+      "url": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Aeroespacial/2021/mapa_curricular_aeroespacial_2021.pdf",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "Ingeniería Aeroespacial · Plan 2023 · mapa curricular oficial",
+      "url": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Aeroespacial/2023/mapa_curricular_aeroespacial_2023.pdf",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "Ingeniería en Computación · Plan 2023 · mapa curricular oficial",
+      "url": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Computacion/2023/mapa_curricular_computacion_2023.pdf",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "Ingeniería Civil · Plan 2023 · mapa curricular oficial",
+      "url": "https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Civil/2023/mapa_curricular_civil_2023.pdf",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "FI · Ingeniería en Computación · versiones de mapa curricular",
+      "url": "https://www.ingenieria.unam.mx/programas_academicos/licenciatura/computacion.php",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "FI · Ingeniería Civil · versiones de mapa curricular",
+      "url": "https://www.ingenieria.unam.mx/programas_academicos/licenciatura/civil.php",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "DCB · programa específico Fundamentos de Estadística (1445)",
+      "url": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/PyE/Documentos/Temario_FE.pdf",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "title": "DCB · programa Cálculo Diferencial e Integral · Tema 2",
+      "url": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/CDI/Documentos/programa.pdf",
+      "accessedAt": "2026-10-23"
+    }
+  ],
+  "limits": [
+    "Cobertura curricular parcial: tres carreras, cuatro versiones de plan y 40 semestres. No representa todas las carreras ni todos los planes vigentes de la FI.",
+    "Verificado significa que carrera, versión, ubicación semestral y créditos se cotejaron con el mapa oficial; no significa que exista una lección, serie o examen implementado para cada materia.",
+    "El índice no incluye seriación completa, horarios, mecanismos de inscripción, equivalencias de transición, laboratorios separados ni selección detallada de campos y optativas. Consultar los mapas, Tomos I/II y Administración Escolar.",
+    "Los nombres de los bloques optativos se han abreviado y numerado para distinguirlos. Los requisitos y créditos son los del documento fuente.",
+    "Los programas y ejercicios institucionales se enlazan en su origen. Los PDF utilizados para cotejo no forman parte de este proyecto.",
+    "Cálculo y Geometría Analítica y Cálculo Diferencial e Integral son asignaturas distintas. La ruta interactiva CDI Tema 2 no se asigna automáticamente a CyGA ni se presenta como equivalencia oficial."
+  ]
+}

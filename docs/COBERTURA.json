@@ -1,0 +1,3363 @@
+{
+  "version": "8.0.2",
+  "date": "2026-10-22",
+  "uniqueUnits": 83,
+  "uniqueQuestions": 241,
+  "resources": 1016,
+  "counts": {
+    "courses": 38,
+    "resources": 1016,
+    "byStatus": {
+      "external-source-listed": 6,
+      "ok": 1006,
+      "unverified": 4
+    },
+    "programsRead": 38
+  },
+  "courses": [
+    {
+      "id": "algebra",
+      "title": "Álgebra",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/algebra/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/A/Documentos/TEMARIO.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Trigonometría",
+        "Números reales",
+        "Números complejos",
+        "Polinomios",
+        "Sistemas de ecuaciones",
+        "Matrices y determinantes"
+      ],
+      "resourceIds": [
+        "dcb-9f7ae7e511e8",
+        "dcb-172fc6f9162f",
+        "dcb-4bd8918133a6",
+        "dcb-65d07144ce3e",
+        "dcb-3b20174a2684",
+        "dcb-b91cb9e93d95",
+        "dcb-f0c7546bc753",
+        "dcb-a0d5d665d08a",
+        "dcb-b8b471ed0ab0",
+        "dcb-2dc88594181d",
+        "dcb-74bba2a46708",
+        "dcb-7b9b19b5e26e",
+        "dcb-4ba7de0437ff",
+        "dcb-d9f4c5b452ba",
+        "dcb-ae433a3004b7",
+        "dcb-959f535b899e",
+        "dcb-b290555a57b1",
+        "dcb-7832105604fe",
+        "dcb-a727d96ae82b",
+        "dcb-d6b3c9f94bb8",
+        "dcb-eaef3113d28c",
+        "dcb-0428228a280c",
+        "dcb-08ebceb08006",
+        "dcb-45e5288e3c8c",
+        "dcb-1b86d580b435",
+        "dcb-63a516bf19df",
+        "dcb-62923feef1b0",
+        "dcb-1411601bc59c",
+        "dcb-02e7fdf079b9",
+        "dcb-e3584223261c",
+        "dcb-9a576cc98a95",
+        "dcb-eca68ea7d62f",
+        "dcb-7c28bbbaf040",
+        "dcb-5dc561a8be5b",
+        "dcb-1aa71ffad96f",
+        "dcb-4837fcad68e4",
+        "dcb-e1d9cebb32f5",
+        "dcb-c215595c2a23",
+        "dcb-3489dc52d2ba",
+        "dcb-3dea2f0d33be",
+        "dcb-0dc86eb5acae",
+        "dcb-c8440aef73f5",
+        "dcb-5ab445b6ef9d",
+        "dcb-2829998de856",
+        "dcb-b260cbc300c3",
+        "dcb-3027adf9a092",
+        "dcb-fd4cdf81fd85",
+        "dcb-e38322057883",
+        "dcb-ccea1216abd1",
+        "dcb-1cbb975b4188",
+        "dcb-2afdf2993f56",
+        "dcb-bda5bcc5635a",
+        "dcb-1b21e8e26fc8",
+        "dcb-e80ab24855fa",
+        "dcb-5a28db1cf4a5",
+        "dcb-5e162b3f2ae3",
+        "dcb-3d4362b5b16f",
+        "dcb-c8acf37e4fed",
+        "dcb-aa2dcf7428d4",
+        "dcb-77b9a5bb3723"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "complexplane",
+          "title": "Números complejos: una longitud y un giro",
+          "topic": "Números complejos: una longitud y un giro"
+        },
+        {
+          "id": "polynomialroots",
+          "title": "Raíces, factores y multiplicidad",
+          "topic": "Raíces, factores y multiplicidad"
+        },
+        {
+          "id": "gausssystems",
+          "title": "Sistemas: transformar sin perder soluciones",
+          "topic": "Sistemas: transformar sin perder soluciones"
+        },
+        {
+          "id": "interpolation",
+          "title": "Interpolación: una curva que respeta las mediciones",
+          "topic": "Interpolación: una curva que respeta las mediciones"
+        }
+      ],
+      "questionCount": 12,
+      "series": 6,
+      "exams": 45
+    },
+    {
+      "id": "algebra-ga",
+      "title": "Álgebra y Geometría Analítica",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/algebra-ga/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/AyGA/Documentos/programaAGA.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-2a4e41add6d8",
+        "dcb-172fc6f9162f",
+        "dcb-4bd8918133a6",
+        "dcb-65d07144ce3e",
+        "dcb-3b20174a2684",
+        "dcb-7ea73c2b2e04",
+        "dcb-d2037a88fca7",
+        "dcb-8f2db91eab88",
+        "dcb-d6b3c9f94bb8",
+        "dcb-eaef3113d28c",
+        "dcb-f09803206ead"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "complexplane",
+          "title": "Números complejos: una longitud y un giro",
+          "topic": "Números complejos: una longitud y un giro"
+        },
+        {
+          "id": "polynomialroots",
+          "title": "Raíces, factores y multiplicidad",
+          "topic": "Raíces, factores y multiplicidad"
+        },
+        {
+          "id": "gausssystems",
+          "title": "Sistemas: transformar sin perder soluciones",
+          "topic": "Sistemas: transformar sin perder soluciones"
+        },
+        {
+          "id": "vectorprojection",
+          "title": "Vectores: dirección, producto escalar y proyección",
+          "topic": "Vectores: dirección, producto escalar y proyección"
+        },
+        {
+          "id": "conicgeometry",
+          "title": "Cónicas: reconocer la forma desde la ecuación",
+          "topic": "Cónicas: reconocer la forma desde la ecuación"
+        },
+        {
+          "id": "drawingscale",
+          "title": "Escalas de dibujo: conservar proporciones y unidades",
+          "topic": "Escalas de dibujo: conservar proporciones y unidades"
+        },
+        {
+          "id": "orthographic",
+          "title": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones",
+          "topic": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones"
+        }
+      ],
+      "questionCount": 21,
+      "series": 3,
+      "exams": 0
+    },
+    {
+      "id": "algebra-lineal",
+      "title": "Álgebra Lineal",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/algebra-lineal/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/AL/Documentos/plan1220.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-bf8ee5cb3df5",
+        "dcb-ad4310d17856",
+        "dcb-db21a2b323af",
+        "dcb-84d16d092760",
+        "dcb-8a3fd54bcf7e",
+        "dcb-c95c4c6620bd",
+        "dcb-234d5eee352d",
+        "dcb-06b85754ddc8",
+        "dcb-bd287d3d3edb",
+        "dcb-6bf887a6ad6b",
+        "dcb-7bd002827b12",
+        "dcb-fa11faa76038",
+        "dcb-9fa06ba3dbe1",
+        "dcb-a35b020b6f01",
+        "dcb-afef8f408547",
+        "dcb-f83c2d187394",
+        "dcb-5e026920de20",
+        "dcb-6ff83ea0f204",
+        "dcb-286c74c354b4",
+        "dcb-f5f6b9fffca7",
+        "dcb-6f03a5e3f20d",
+        "dcb-fefd40467753",
+        "dcb-6c0ef10a7b5e",
+        "dcb-d786928508ec",
+        "dcb-dd4d4ad92ce1",
+        "dcb-2b9d04d8eeb3",
+        "dcb-c8e183557e00",
+        "dcb-2ad4581776c2",
+        "dcb-133cfafe295e",
+        "dcb-c4a5a823676b",
+        "dcb-797de4aef933",
+        "dcb-e34459d0ed33",
+        "dcb-52a1cb45a463",
+        "dcb-fef4be68237e",
+        "dcb-c2fdeea5f5e8",
+        "dcb-b0d2d435a4b6",
+        "dcb-56259b37aae8",
+        "dcb-0c9593c0a484",
+        "dcb-1fd5bfc3bfee",
+        "dcb-ed7adedfa43f",
+        "dcb-169e8463533e",
+        "dcb-e8bf0cc061c6",
+        "dcb-f89a0b37b575",
+        "dcb-9fb703ec9879",
+        "dcb-85dbbe61a520",
+        "dcb-40a3ef62828b",
+        "dcb-bff797554e7f",
+        "dcb-2a7e94dcc76a",
+        "dcb-18fc925481c1",
+        "dcb-0b7ce4bb0836",
+        "dcb-b5797024df83",
+        "dcb-24dad1f685ed",
+        "dcb-16948169abfc",
+        "dcb-921dc2ca83fc",
+        "dcb-811b46326bbc",
+        "dcb-15237278e66a",
+        "dcb-1ddb4b0166cb",
+        "dcb-3e62d5d4e4a7",
+        "dcb-d171a949b1c4",
+        "dcb-659959dfcd6e"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "gausssystems",
+          "title": "Sistemas: transformar sin perder soluciones",
+          "topic": "Sistemas: transformar sin perder soluciones"
+        },
+        {
+          "id": "vectorprojection",
+          "title": "Vectores: dirección, producto escalar y proyección",
+          "topic": "Vectores: dirección, producto escalar y proyección"
+        },
+        {
+          "id": "vectorbases",
+          "title": "Bases: coordenadas para describir un espacio",
+          "topic": "Bases: coordenadas para describir un espacio"
+        },
+        {
+          "id": "lineartransform",
+          "title": "Transformaciones lineales: mover una malla",
+          "topic": "Transformaciones lineales: mover una malla"
+        },
+        {
+          "id": "eigenvectors",
+          "title": "Valores propios: direcciones que se conservan",
+          "topic": "Valores propios: direcciones que se conservan"
+        },
+        {
+          "id": "orthogonalprojection",
+          "title": "Ortogonalidad: separar información independiente",
+          "topic": "Ortogonalidad: separar información independiente"
+        },
+        {
+          "id": "regression",
+          "title": "Regresión lineal: una tendencia con residuos",
+          "topic": "Regresión lineal: una tendencia con residuos"
+        }
+      ],
+      "questionCount": 21,
+      "series": 5,
+      "exams": 33
+    },
+    {
+      "id": "calculo-geometria",
+      "title": "Cálculo y Geometría Analítica",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/calculo-geometria/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/CyGA/Documentos/programa.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Secciones cónicas",
+        "Funciones",
+        "Límites y continuidad",
+        "La derivada y aplicaciones",
+        "Variación de funciones",
+        "Álgebra vectorial",
+        "Recta y plano"
+      ],
+      "resourceIds": [
+        "dcb-49521414237d",
+        "dcb-1d1a86071c16",
+        "dcb-1a3ce38bf523",
+        "dcb-bd30b438e3da",
+        "dcb-b4e207f5537e",
+        "dcb-f03b6c64ea9e",
+        "dcb-a295fdfb43a6",
+        "dcb-3c4be6563620",
+        "dcb-de2592bf569c",
+        "dcb-417064560833",
+        "dcb-b4e31c211492",
+        "dcb-f0a8f48ce5a1",
+        "dcb-6725f4534f1f",
+        "dcb-b2406b989cc8",
+        "dcb-6bebb0945f45",
+        "dcb-0b673713adec",
+        "dcb-370fa27ef3a4",
+        "dcb-e7edd35cc1bd",
+        "dcb-15dd1fda7f4d",
+        "dcb-f33044b27eb3",
+        "dcb-cf32c462feeb",
+        "dcb-930cb940bcb6",
+        "dcb-f9ad2f7f57bc",
+        "dcb-ac2da01c5986",
+        "dcb-e7b9fb0d43ee",
+        "dcb-1a82cc66dc16",
+        "dcb-a9c9fe012d39",
+        "dcb-9e0050e062f3",
+        "dcb-beef0ee93d45",
+        "dcb-87b4230aea00",
+        "dcb-8661eced6d84",
+        "dcb-f02de2c194a7",
+        "dcb-a92ffc51d76b",
+        "dcb-75dc0f69cb8d",
+        "dcb-044398117660",
+        "dcb-2e5ffcad70c7",
+        "dcb-992f45bc87ce",
+        "dcb-1f35e4c53e67",
+        "dcb-716a80bb48cc",
+        "dcb-eb812fb8510f",
+        "dcb-00895f305418",
+        "dcb-529a6d6406d4",
+        "dcb-b0ce9225a7bc",
+        "dcb-3998dd0736ff",
+        "dcb-a324e35d348f",
+        "dcb-37b640eeb0d2",
+        "dcb-f60b345fd164",
+        "dcb-851986cdd638",
+        "dcb-f7f91907dd01",
+        "dcb-b8ecc9930973",
+        "dcb-3499c562250c",
+        "dcb-563f16bbeca5",
+        "dcb-c9228c75153b",
+        "dcb-fe98393dca37",
+        "dcb-d65deeba6033",
+        "dcb-9f8dc3bf829c",
+        "dcb-1e674e697f0e",
+        "dcb-ce37d70c42e8",
+        "dcb-4fcd47b036ec",
+        "dcb-711f793a4638",
+        "dcb-d608e5b35802",
+        "dcb-8b7753301c25",
+        "dcb-95c35694b896",
+        "dcb-8e9cc78060fe",
+        "dcb-610d92184390",
+        "dcb-cac5e86165c3",
+        "dcb-d43acf28f241",
+        "dcb-cd753e448c95",
+        "dcb-d87771bcc190",
+        "dcb-c4221e138974",
+        "dcb-4fc63cb94596",
+        "dcb-102ce8fef04b"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "idea",
+          "title": "La idea de la derivada",
+          "topic": "2.1"
+        },
+        {
+          "id": "rules",
+          "title": "Las reglas que conectan todo",
+          "topic": "2.1"
+        },
+        {
+          "id": "chain",
+          "title": "Regla de la cadena",
+          "topic": "2.1"
+        },
+        {
+          "id": "implicit",
+          "title": "Derivación implícita",
+          "topic": "2.1 · ampliación"
+        },
+        {
+          "id": "parametric",
+          "title": "Curvas paramétricas",
+          "topic": "2.1 · ampliación"
+        },
+        {
+          "id": "higher",
+          "title": "Segunda derivada y diferenciales",
+          "topic": "2.1"
+        },
+        {
+          "id": "lhopital",
+          "title": "Límites y L’Hôpital",
+          "topic": "2.2"
+        },
+        {
+          "id": "tangent",
+          "title": "Tangentes y normales",
+          "topic": "2.3"
+        },
+        {
+          "id": "shadow",
+          "title": "La geometría de una sombra",
+          "topic": "2.3"
+        },
+        {
+          "id": "cone",
+          "title": "Un cono que crece",
+          "topic": "2.3"
+        },
+        {
+          "id": "analysis",
+          "title": "Leer el comportamiento de una curva",
+          "topic": "2.4"
+        },
+        {
+          "id": "extrema",
+          "title": "Máximos y mínimos",
+          "topic": "2.4"
+        },
+        {
+          "id": "theorems",
+          "title": "Rolle y el valor medio",
+          "topic": "2.4"
+        },
+        {
+          "id": "optimization",
+          "title": "Diseñar la mejor solución",
+          "topic": "2.4"
+        },
+        {
+          "id": "vectorprojection",
+          "title": "Vectores: dirección, producto escalar y proyección",
+          "topic": "Vectores: dirección, producto escalar y proyección"
+        },
+        {
+          "id": "conicgeometry",
+          "title": "Cónicas: reconocer la forma desde la ecuación",
+          "topic": "Cónicas: reconocer la forma desde la ecuación"
+        },
+        {
+          "id": "newtonroot",
+          "title": "Newton: acercarse a una raíz con tangentes",
+          "topic": "Newton: acercarse a una raíz con tangentes"
+        },
+        {
+          "id": "interpolation",
+          "title": "Interpolación: una curva que respeta las mediciones",
+          "topic": "Interpolación: una curva que respeta las mediciones"
+        },
+        {
+          "id": "orthographic",
+          "title": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones",
+          "topic": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones"
+        }
+      ],
+      "questionCount": 49,
+      "series": 7,
+      "exams": 60
+    },
+    {
+      "id": "calculo-diferencial-integral",
+      "title": "Cálculo diferencial e integral",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/calculo-diferencial-integral/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/CDI/Documentos/programa.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-7d0886ad02f8",
+        "dcb-20ba2da45099",
+        "dcb-3bef13135b7d",
+        "dcb-11a4c15a5759",
+        "dcb-15d0f7c63cbb",
+        "dcb-dbb0c07cf2ec",
+        "dcb-4aa61af8268a",
+        "dcb-ca03d799a35b",
+        "dcb-207a4de29ec7",
+        "dcb-049552465ed8",
+        "dcb-67c37320d386",
+        "dcb-e82158082a59",
+        "dcb-a75d387d0221",
+        "dcb-d0907c55e1be",
+        "dcb-21d492e358a2",
+        "dcb-050706ccc6c2"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "idea",
+          "title": "La idea de la derivada",
+          "topic": "2.1"
+        },
+        {
+          "id": "rules",
+          "title": "Las reglas que conectan todo",
+          "topic": "2.1"
+        },
+        {
+          "id": "chain",
+          "title": "Regla de la cadena",
+          "topic": "2.1"
+        },
+        {
+          "id": "implicit",
+          "title": "Derivación implícita",
+          "topic": "2.1 · ampliación"
+        },
+        {
+          "id": "parametric",
+          "title": "Curvas paramétricas",
+          "topic": "2.1 · ampliación"
+        },
+        {
+          "id": "higher",
+          "title": "Segunda derivada y diferenciales",
+          "topic": "2.1"
+        },
+        {
+          "id": "lhopital",
+          "title": "Límites y L’Hôpital",
+          "topic": "2.2"
+        },
+        {
+          "id": "tangent",
+          "title": "Tangentes y normales",
+          "topic": "2.3"
+        },
+        {
+          "id": "shadow",
+          "title": "La geometría de una sombra",
+          "topic": "2.3"
+        },
+        {
+          "id": "cone",
+          "title": "Un cono que crece",
+          "topic": "2.3"
+        },
+        {
+          "id": "analysis",
+          "title": "Leer el comportamiento de una curva",
+          "topic": "2.4"
+        },
+        {
+          "id": "extrema",
+          "title": "Máximos y mínimos",
+          "topic": "2.4"
+        },
+        {
+          "id": "theorems",
+          "title": "Rolle y el valor medio",
+          "topic": "2.4"
+        },
+        {
+          "id": "optimization",
+          "title": "Diseñar la mejor solución",
+          "topic": "2.4"
+        },
+        {
+          "id": "accumulation",
+          "title": "Integral definida: sumar cambios pequeños",
+          "topic": "Integral definida: sumar cambios pequeños"
+        },
+        {
+          "id": "substitutionintegral",
+          "title": "Sustitución: reconocer una función y su cambio",
+          "topic": "Sustitución: reconocer una función y su cambio"
+        },
+        {
+          "id": "parts",
+          "title": "Integración por partes: repartir el trabajo",
+          "topic": "Integración por partes: repartir el trabajo"
+        },
+        {
+          "id": "geometricseries",
+          "title": "Series: cuándo una suma infinita tiene valor",
+          "topic": "Series: cuándo una suma infinita tiene valor"
+        },
+        {
+          "id": "newtonroot",
+          "title": "Newton: acercarse a una raíz con tangentes",
+          "topic": "Newton: acercarse a una raíz con tangentes"
+        }
+      ],
+      "questionCount": 49,
+      "series": 4,
+      "exams": 0
+    },
+    {
+      "id": "calculo-integral",
+      "title": "Cálculo Integral",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/calculo-integral/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/CI/Documentos/programaci.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Sucesiones y series",
+        "Las integrales definida e indefinida",
+        "Métodos de integración",
+        "Derivación y diferenciación de funciones escalares de varias variables"
+      ],
+      "resourceIds": [
+        "dcb-02f570da84e5",
+        "dcb-0f55ee202ace",
+        "dcb-bf6d0ad231d9",
+        "dcb-58c7861e1166",
+        "dcb-4b387708a606",
+        "dcb-7c60cc0aa38e",
+        "dcb-13647dca63bd",
+        "dcb-c8c02eedf023",
+        "dcb-64377223e2f9",
+        "dcb-500f0bf798ef",
+        "dcb-3c81fe53ad79",
+        "dcb-d8dc80a2f8fb",
+        "dcb-4a2428056067",
+        "dcb-3b6d730cc8ea",
+        "dcb-23929a6a02ea",
+        "dcb-ac4bd37a5f39",
+        "dcb-2ee791b45dce",
+        "dcb-6c490dcc9dce",
+        "dcb-33a1e28c4a8e",
+        "dcb-595aa2920695",
+        "dcb-9f6c20523146",
+        "dcb-a099f005a65d",
+        "dcb-a66420bd9766",
+        "dcb-08d762f90ca2",
+        "dcb-5aa98603cea8",
+        "dcb-87e22f5410f5",
+        "dcb-702e58994d80",
+        "dcb-fd0f4e0116fe",
+        "dcb-88bca7b106bf",
+        "dcb-36636f102ba1",
+        "dcb-2f04ebc68e2a",
+        "dcb-174102de4c1a",
+        "dcb-1f3e33460832",
+        "dcb-5a2e72365006",
+        "dcb-e7d25fb2448d",
+        "dcb-502ee0b212cc",
+        "dcb-bea0a9ac9730",
+        "dcb-1bd6e4a2412c",
+        "dcb-dbd375dcd719",
+        "dcb-8f540b9832da",
+        "dcb-339b877605b8",
+        "dcb-8f99f3599ee6",
+        "dcb-f4aeb38899a8",
+        "dcb-c11a113e9f26",
+        "dcb-6e7ab00d0755",
+        "dcb-89c404f8571e",
+        "dcb-d8b4dc9c8e66",
+        "dcb-2c580fdcf57a",
+        "dcb-1b409d4e98c7",
+        "dcb-a65459cf6117",
+        "dcb-4e35d8773bd9",
+        "dcb-c73d6ef2234c",
+        "dcb-7e6969ec8e30",
+        "dcb-507a2447b915",
+        "dcb-80fc50689e62",
+        "dcb-78152d1b8930",
+        "dcb-b7cf57f8c56c",
+        "dcb-12d36f0a6858",
+        "dcb-d2e1da91abe2",
+        "dcb-a00697c17563",
+        "dcb-c7e7aa5adf21",
+        "dcb-f6d49ef87c2e",
+        "dcb-62a8e0933d4b",
+        "dcb-37cdc03be0d5",
+        "dcb-b92a2313d4f2",
+        "dcb-6c36eb5ca9f2",
+        "dcb-c2547c879341",
+        "dcb-ecab900abb03",
+        "dcb-9e68304f63d8",
+        "dcb-fa99a3398c21",
+        "dcb-6705f4c016dd",
+        "dcb-a6300c01e96b",
+        "dcb-7a48cc1933e2",
+        "dcb-2b21995709f8",
+        "dcb-2e93fb2cd26e",
+        "dcb-65fd45779170",
+        "dcb-075573083ba8",
+        "dcb-8f26d4a0e04b",
+        "dcb-a0a837023350",
+        "dcb-f9d9e3bf0599",
+        "dcb-23d632f5bf02",
+        "dcb-601ac95b292c",
+        "dcb-84311c1a2162",
+        "dcb-93dcb4534d75",
+        "dcb-39865901d4fa",
+        "dcb-72ff6c186c75",
+        "dcb-848e10f3c46c",
+        "dcb-d4f5ef83945e",
+        "dcb-ddceb1ab4fc6",
+        "dcb-0b42af2d4f03",
+        "dcb-9e0515121e6d",
+        "dcb-deec2483471b",
+        "dcb-26a71209c92d",
+        "dcb-f3eaf3cc9c70",
+        "dcb-556ab4c3f22c",
+        "dcb-7c8f84dd1aba",
+        "dcb-805c82d5ab0b",
+        "dcb-02a07740a780",
+        "dcb-5cb6d51a6a5c",
+        "dcb-f1b9aa758ff3",
+        "dcb-5df712b2b19f",
+        "dcb-d654b7f9e251",
+        "dcb-16c87454d4b5",
+        "dcb-58028e35fe60",
+        "dcb-31f3dd5de6ad",
+        "dcb-e7db19bb1abc"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "accumulation",
+          "title": "Integral definida: sumar cambios pequeños",
+          "topic": "Integral definida: sumar cambios pequeños"
+        },
+        {
+          "id": "substitutionintegral",
+          "title": "Sustitución: reconocer una función y su cambio",
+          "topic": "Sustitución: reconocer una función y su cambio"
+        },
+        {
+          "id": "parts",
+          "title": "Integración por partes: repartir el trabajo",
+          "topic": "Integración por partes: repartir el trabajo"
+        },
+        {
+          "id": "geometricseries",
+          "title": "Series: cuándo una suma infinita tiene valor",
+          "topic": "Series: cuándo una suma infinita tiene valor"
+        },
+        {
+          "id": "gradient",
+          "title": "Gradiente: la dirección de mayor subida",
+          "topic": "Gradiente: la dirección de mayor subida"
+        },
+        {
+          "id": "trapezoid",
+          "title": "Cuadratura: integrar cuando solo tienes muestras",
+          "topic": "Cuadratura: integrar cuando solo tienes muestras"
+        }
+      ],
+      "questionCount": 18,
+      "series": 6,
+      "exams": 97
+    },
+    {
+      "id": "calculo-vectorial",
+      "title": "Cálculo Vectorial",
+      "group": "matematicas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/matematicas/calculo-vectorial/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/M/CV/Documentos/programacv.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Máximos y mínimos de funciones de dos o más variables",
+        "Funciones vectoriales",
+        "Integrales de línea",
+        "Integrales múltiples"
+      ],
+      "resourceIds": [
+        "dcb-929082506402",
+        "dcb-3d8c8a783de3",
+        "dcb-a9a0a3559441",
+        "dcb-9817b6b35c27",
+        "dcb-8b6e72a3dc27",
+        "dcb-f7e975dfde0c",
+        "dcb-6041e62a0715",
+        "dcb-e5baac05515c",
+        "dcb-dd9bf4859c2a",
+        "dcb-d3b5f7eba110",
+        "dcb-57de569b7242",
+        "dcb-12fb1e57e2c0",
+        "dcb-99ada20760fc",
+        "dcb-a0ddd8d9ef25",
+        "dcb-6399dedc45e7",
+        "dcb-f0efa6cab97b",
+        "dcb-b8e75fccd99f",
+        "dcb-cc9e37a67fb9",
+        "dcb-f9a1847018d8",
+        "dcb-181def20bd2c",
+        "dcb-6c7941257550",
+        "dcb-4f70ddd7cadb",
+        "dcb-b70c299f13ed",
+        "dcb-53bf1faf648e",
+        "dcb-ec8fc412d0a0",
+        "dcb-2069988d5879",
+        "dcb-82b9c30e6fb1",
+        "dcb-47e5673a38f4",
+        "dcb-e346ae833fdf",
+        "dcb-cfb96f5da3df",
+        "dcb-da6f0ff8c043",
+        "dcb-b98aa5c70a48",
+        "dcb-1166fe15016c",
+        "dcb-32e0c5155470",
+        "dcb-a8d9ece54046",
+        "dcb-45415f10a374",
+        "dcb-b5f908e6d230",
+        "dcb-8aa8bc4dcdae",
+        "dcb-eefe0b225cb7",
+        "dcb-e423b1e4dd5c",
+        "dcb-8bf202b4c949",
+        "dcb-2c8eaf4355a4",
+        "dcb-af71f75721fe",
+        "dcb-8143ecdbc1e3",
+        "dcb-2aeef7773ce7",
+        "dcb-b7deaddb04bb",
+        "dcb-d313c9f29111",
+        "dcb-916f63159335",
+        "dcb-9574c508167b",
+        "dcb-08eb266d25bb",
+        "dcb-51422b852ebd",
+        "dcb-d3d91316dc14",
+        "dcb-4e2ed701525e",
+        "dcb-612ab8e7a0cf",
+        "dcb-dbd070b6e180",
+        "dcb-f7088d12e7b9",
+        "dcb-d2abf1134a42",
+        "dcb-d570cb628bc2",
+        "dcb-eef039c4feaf",
+        "dcb-15058309e6fd",
+        "dcb-ad244a7a7899",
+        "dcb-2836daf219ad",
+        "dcb-91414d32edbb",
+        "dcb-fadb456afb6b",
+        "dcb-8bd83f70831c",
+        "dcb-12fa216d2ba1",
+        "dcb-17e4f73d91e5",
+        "dcb-bb29e0edbfdb",
+        "dcb-559cdebec40c",
+        "dcb-149cff552f59"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "gradient",
+          "title": "Gradiente: la dirección de mayor subida",
+          "topic": "Gradiente: la dirección de mayor subida"
+        },
+        {
+          "id": "doubleintegral",
+          "title": "Integrales dobles: acumular sobre una región",
+          "topic": "Integrales dobles: acumular sobre una región"
+        },
+        {
+          "id": "lineintegral",
+          "title": "Integral de línea: seguir una trayectoria",
+          "topic": "Integral de línea: seguir una trayectoria"
+        }
+      ],
+      "questionCount": 9,
+      "series": 5,
+      "exams": 59
+    },
+    {
+      "id": "matematicas-avanzadas",
+      "title": "Matemáticas avanzadas",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/matematicas-avanzadas/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/MA/Documentos/Programa2016.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-615f65c942e7",
+        "dcb-ea027ba50363",
+        "dcb-ea2f48e5be8e",
+        "dcb-785f2593a289",
+        "dcb-2ec29ca56987",
+        "dcb-001ac64df588",
+        "dcb-3d2c7523dc8f",
+        "dcb-7d59036f9b2b",
+        "dcb-c2c1dd4cec6c",
+        "dcb-60ded8e40b66",
+        "dcb-f1a0bd84fee1",
+        "dcb-16b80d008b46",
+        "dcb-869fe84b49e8",
+        "dcb-83a2e87206b5",
+        "dcb-1978bfb8b0b7",
+        "dcb-ec2e8ff42684",
+        "dcb-c43cfedf4fb7",
+        "dcb-3b914bd64a9d",
+        "dcb-a5161cb51f6a",
+        "dcb-a583ab1352c5",
+        "dcb-8ffb772e096e",
+        "dcb-5ef70308fd58"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "complexplane",
+          "title": "Números complejos: una longitud y un giro",
+          "topic": "Números complejos: una longitud y un giro"
+        },
+        {
+          "id": "fourier",
+          "title": "Fourier: describir una forma con frecuencias",
+          "topic": "Fourier: describir una forma con frecuencias"
+        },
+        {
+          "id": "analyticcomplex",
+          "title": "Derivada compleja: el mismo límite desde cualquier dirección",
+          "topic": "Derivada compleja: el mismo límite desde cualquier dirección"
+        },
+        {
+          "id": "fouriertransform",
+          "title": "Transformada de Fourier: un pulso y su espectro",
+          "topic": "Transformada de Fourier: un pulso y su espectro"
+        }
+      ],
+      "questionCount": 12,
+      "series": 8,
+      "exams": 8
+    },
+    {
+      "id": "analisis-numerico",
+      "title": "Análisis numérico",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/analisis-numerico/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/AN/Documentos/temario2016.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Aproximación numérica y errores",
+        "Solución numérica de ecuaciones algebraicas y trascendentes",
+        "Solución numérica de sistemas de ecuaciones lineales",
+        "Interpolación, derivación e integración numéricas",
+        "Solución numérica de ecuaciones y sistemas de ecuaciones diferenciales",
+        "Solución numérica de ecuaciones en derivadas parciales"
+      ],
+      "resourceIds": [
+        "dcb-0695b03ea258",
+        "dcb-ae2379d856ed",
+        "dcb-b9dab242f49d",
+        "dcb-d450efccf0a2",
+        "dcb-be7431d25a54",
+        "dcb-8852797e8dfa",
+        "dcb-c901f67db581",
+        "dcb-ca2da430f5cb",
+        "dcb-2527ba66f74f",
+        "dcb-bd4f0356a53c",
+        "dcb-c5058436fc87",
+        "dcb-393753228f8b",
+        "dcb-1bbcbcb3166d",
+        "dcb-59fefeaf2535",
+        "dcb-ebbb3d175cc1",
+        "dcb-6f6ab2189a49",
+        "dcb-ec7f7bc9133a",
+        "dcb-24c92c1066e3",
+        "dcb-6115482bf996",
+        "dcb-597ffdcf9a21",
+        "dcb-7a1c7b580c44",
+        "dcb-182192be428d",
+        "dcb-8347a711ce06",
+        "dcb-f94813a60caf",
+        "dcb-aeee3f59795a",
+        "dcb-a4540679ac33",
+        "dcb-cb21589d3ab1",
+        "dcb-c2180075b30a",
+        "dcb-404bcf08b06f",
+        "dcb-9c96253088ba",
+        "dcb-a1a6598eaf23"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "newtonroot",
+          "title": "Newton: acercarse a una raíz con tangentes",
+          "topic": "Newton: acercarse a una raíz con tangentes"
+        },
+        {
+          "id": "trapezoid",
+          "title": "Cuadratura: integrar cuando solo tienes muestras",
+          "topic": "Cuadratura: integrar cuando solo tienes muestras"
+        },
+        {
+          "id": "interpolation",
+          "title": "Interpolación: una curva que respeta las mediciones",
+          "topic": "Interpolación: una curva que respeta las mediciones"
+        }
+      ],
+      "questionCount": 9,
+      "series": 0,
+      "exams": 10
+    },
+    {
+      "id": "ecuaciones-diferenciales",
+      "title": "Ecuaciones diferenciales",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/ecuaciones-diferenciales/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/ED/Documentos/programa2016.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Ecuaciones diferenciales de primer orden lineales y no lineales",
+        "Ecuaciones diferenciales lineales de orden superior",
+        "Transformada de Laplace y sistemas de ecuaciones diferenciales lineales",
+        "Introducción a las ecuaciones diferenciales en derivadas parciales"
+      ],
+      "resourceIds": [
+        "dcb-418aa71c0fb8",
+        "dcb-52ca5da7692e",
+        "dcb-387122028914",
+        "dcb-9d29fcf8391b",
+        "dcb-9de545ce98f4",
+        "dcb-f50321cfde93",
+        "dcb-700bdaa14689",
+        "dcb-30418e0ecb8c",
+        "dcb-7fa36f40da61",
+        "dcb-dc853d2c5a55",
+        "dcb-a3398e2bb375",
+        "dcb-93e4f22d5d85",
+        "dcb-8b279d7c3ca7",
+        "dcb-b25f7bcecb14",
+        "dcb-5baa725a6d5e",
+        "dcb-e505d909f952",
+        "dcb-32020183da2f",
+        "dcb-7f15a81f9c46",
+        "dcb-0a09a5ab670a",
+        "dcb-873ade7acc1a",
+        "dcb-b971d7b099f8",
+        "dcb-431e06062b7c",
+        "dcb-84fd57faaae4",
+        "dcb-d9268cd529a6",
+        "dcb-b3b43765ae45",
+        "dcb-8ea206b39e03",
+        "dcb-15e40fe47ffb",
+        "dcb-1c9054fa46ba"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "eigenvectors",
+          "title": "Valores propios: direcciones que se conservan",
+          "topic": "Valores propios: direcciones que se conservan"
+        },
+        {
+          "id": "fourier",
+          "title": "Fourier: describir una forma con frecuencias",
+          "topic": "Fourier: describir una forma con frecuencias"
+        },
+        {
+          "id": "separableode",
+          "title": "Ecuaciones separables: reconstruir un cambio",
+          "topic": "Ecuaciones separables: reconstruir un cambio"
+        },
+        {
+          "id": "linearode",
+          "title": "Ecuación lineal: un factor que convierte en producto",
+          "topic": "Ecuación lineal: un factor que convierte en producto"
+        },
+        {
+          "id": "harmonicode",
+          "title": "Segundo orden: una ecuación que produce oscilaciones",
+          "topic": "Segundo orden: una ecuación que produce oscilaciones"
+        },
+        {
+          "id": "laplace",
+          "title": "Laplace: llevar el dato inicial al dominio de frecuencias",
+          "topic": "Laplace: llevar el dato inicial al dominio de frecuencias"
+        }
+      ],
+      "questionCount": 18,
+      "series": 1,
+      "exams": 13
+    },
+    {
+      "id": "mecanica",
+      "title": "Mecánica",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/mecanica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/M/Documentos/Mecanica2016.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Conceptos básicos y fundamentos de la mecánica newtoniana",
+        "Representación y modelado de los sistemas de fuerzas",
+        "Determinación experimental del centroide de un cuerpo",
+        "Introducción a la dinámica de la partícula",
+        "Impulso y cantidad de movimiento de la partícula",
+        "Trabajo y energía de la partícula",
+        "Métodos combinados para la resolución de problemas"
+      ],
+      "resourceIds": [
+        "dcb-895370b322e5",
+        "dcb-2cfe3ba885c6",
+        "dcb-268a480a90df",
+        "dcb-5d462a901b84",
+        "dcb-ec35d76837cc",
+        "dcb-fa5a4362c0cb",
+        "dcb-30e856b3689f",
+        "dcb-38ae99449e65",
+        "dcb-84effc9e2635",
+        "dcb-dfa4569b97f7",
+        "dcb-b55f14ae8a3d",
+        "dcb-6970eea154fd",
+        "dcb-bb2d4f19253c",
+        "dcb-b6e142e6650e",
+        "dcb-360339517eaa",
+        "dcb-599627464523",
+        "dcb-5f1c38fe6b6f",
+        "dcb-661ccbae147f",
+        "dcb-75b123f5494a",
+        "dcb-80fda8e791ea",
+        "dcb-defda620b833",
+        "dcb-2d29b223fde4"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 7,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "vectorprojection",
+          "title": "Vectores: dirección, producto escalar y proyección",
+          "topic": "Vectores: dirección, producto escalar y proyección"
+        },
+        {
+          "id": "lineintegral",
+          "title": "Integral de línea: seguir una trayectoria",
+          "topic": "Integral de línea: seguir una trayectoria"
+        },
+        {
+          "id": "forcebalance",
+          "title": "Fuerzas: sumar interacciones, no solo números",
+          "topic": "Fuerzas: sumar interacciones, no solo números"
+        },
+        {
+          "id": "moments",
+          "title": "Momentos: la distancia también produce giro",
+          "topic": "Momentos: la distancia también produce giro"
+        },
+        {
+          "id": "kinematics",
+          "title": "Cinemática: posición, velocidad y aceleración",
+          "topic": "Cinemática: posición, velocidad y aceleración"
+        },
+        {
+          "id": "workenergy",
+          "title": "Trabajo y energía: seguir lo que cambia de rapidez",
+          "topic": "Trabajo y energía: seguir lo que cambia de rapidez"
+        }
+      ],
+      "questionCount": 18,
+      "series": 0,
+      "exams": 16
+    },
+    {
+      "id": "cinematica-dinamica",
+      "title": "Cinemática y dinámica",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/cinematica-dinamica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/M/CyD/Documentos/cinematica_y_dinamica2016.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-a7512ba2b55d",
+        "dcb-d24d60c94cd9",
+        "dcb-0ca711f119b2",
+        "dcb-b89d6ebe14c8",
+        "dcb-8e8e18528401",
+        "dcb-41c729c2b673",
+        "dcb-ef011d98db5f",
+        "dcb-ce174aac1bb3",
+        "dcb-e8ddd5434ef8",
+        "dcb-7ffb877e1059",
+        "dcb-5b1087122268",
+        "dcb-9c4d7d566aa6",
+        "dcb-2728e0786479",
+        "dcb-8489e45e4f59",
+        "dcb-f3e88a2f7cda",
+        "dcb-a3a61df77b5f",
+        "dcb-75912bce28b0",
+        "dcb-f95e498f33ab",
+        "dcb-8ba5b7d58cab",
+        "dcb-94b071fb7310",
+        "dcb-b985c05fba37",
+        "dcb-cb92b23e7e1e",
+        "dcb-c364de057672",
+        "dcb-8af77d7140c3",
+        "dcb-eaf1131cea7d",
+        "dcb-4a176bee1a3c",
+        "dcb-7946a188c742",
+        "dcb-08bfa1a9148a",
+        "dcb-1a7d5d4b3ea3",
+        "dcb-f048b4a2b2d5",
+        "dcb-844d64dc526d",
+        "dcb-1433a897d93e",
+        "dcb-40c073447f10",
+        "dcb-f1e569141b92",
+        "dcb-d1040ae0a509",
+        "dcb-fd020c38c076",
+        "dcb-54ca6a96e410",
+        "dcb-930c54492905",
+        "dcb-14033aac0638",
+        "dcb-61d62e0bd6d2",
+        "dcb-a01a517f422e",
+        "dcb-e69649255c90",
+        "dcb-cb195de95035",
+        "dcb-bf2ecd4f121c",
+        "dcb-79e503bb269f",
+        "dcb-7d2ef269c6a1",
+        "dcb-f333b868b945",
+        "dcb-9deb46d5b3db",
+        "dcb-a119bbb19604",
+        "dcb-a0993587b9e1",
+        "dcb-58e8ac854b17",
+        "dcb-6b3dc42790ee",
+        "dcb-fa555f6d95b9",
+        "dcb-68bde3ee4bb5",
+        "dcb-00ede0fb0b16",
+        "dcb-6367d86a2e48",
+        "dcb-f9def955f208",
+        "dcb-b6f6c16b9aa2",
+        "dcb-79a5268a2246",
+        "dcb-5b21c29bc495",
+        "dcb-525370d7117b",
+        "dcb-589bef39b330",
+        "dcb-1da5ee47db64",
+        "dcb-60b3c6467376",
+        "dcb-b9b8cab2150d",
+        "dcb-a84e751180da",
+        "dcb-e12f394d0acd",
+        "dcb-ec35d76837cc",
+        "dcb-b82a8ff028a5",
+        "dcb-b5980556a629",
+        "dcb-cdf632349a4c",
+        "dcb-30979f74d9d5",
+        "dcb-ba48ec115f20",
+        "dcb-86fd1ea9c2ce",
+        "dcb-cf3195e7be23",
+        "dcb-e476240f2635",
+        "dcb-c39b30b75ea6",
+        "dcb-7488651b7bdf",
+        "dcb-935d4ebceeb5",
+        "dcb-2b75b3fb4c4f"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "harmonicode",
+          "title": "Segundo orden: una ecuación que produce oscilaciones",
+          "topic": "Segundo orden: una ecuación que produce oscilaciones"
+        },
+        {
+          "id": "forcebalance",
+          "title": "Fuerzas: sumar interacciones, no solo números",
+          "topic": "Fuerzas: sumar interacciones, no solo números"
+        },
+        {
+          "id": "kinematics",
+          "title": "Cinemática: posición, velocidad y aceleración",
+          "topic": "Cinemática: posición, velocidad y aceleración"
+        },
+        {
+          "id": "workenergy",
+          "title": "Trabajo y energía: seguir lo que cambia de rapidez",
+          "topic": "Trabajo y energía: seguir lo que cambia de rapidez"
+        }
+      ],
+      "questionCount": 12,
+      "series": 14,
+      "exams": 53
+    },
+    {
+      "id": "estatica",
+      "title": "Estática",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/estatica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/M/E/Documentos/Estatica2016.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Fundamentos de la mecánica clásica newtoniana",
+        "Conceptos básicos de la estática",
+        "Sistemas de fuerzas equivalentes",
+        "Centros de gravedad y centroides",
+        "Estudio del equilibrio de los cuerpos",
+        "Fricción"
+      ],
+      "resourceIds": [
+        "dcb-b0f3ddaab2ae",
+        "dcb-d143df75acb9",
+        "dcb-91a172814880",
+        "dcb-30281bc591fc",
+        "dcb-947c24410327",
+        "dcb-f90b800c40df",
+        "dcb-b0e38d42db38",
+        "dcb-ba1d0664c6e2",
+        "dcb-3eb7ed60d053",
+        "dcb-f826a9bee9f2",
+        "dcb-def4bb95e480",
+        "dcb-7842dade6f79",
+        "dcb-909953a857e2",
+        "dcb-95f8a9da1c7c",
+        "dcb-6732f2781be5",
+        "dcb-391d228f43fc",
+        "dcb-bc18871d6e9a",
+        "dcb-80319848cedf",
+        "dcb-4645aacc90d6",
+        "dcb-db4ede2c7bbf",
+        "dcb-533e83e8b343",
+        "dcb-a872676cdb95",
+        "dcb-b7ea631c9414",
+        "dcb-0e7fbbd3557f",
+        "dcb-b6346314159c",
+        "dcb-e061ca3266d0",
+        "dcb-1aacb8860f95",
+        "dcb-63df6c566096",
+        "dcb-1933ca97a333",
+        "dcb-f7e710a07fa1",
+        "dcb-c9b4389a499d",
+        "dcb-488997ecc8dd",
+        "dcb-99db50230caf",
+        "dcb-1a96f312310c",
+        "dcb-8aebcf950191",
+        "dcb-ab7180ac7ddd",
+        "dcb-95fb8a1dff1a",
+        "dcb-95c9f1ddb252",
+        "dcb-5aea2f8643b4",
+        "dcb-db51c76f6118",
+        "dcb-68ef5123875f",
+        "dcb-8344bccfed40",
+        "dcb-eb90553a66ce",
+        "dcb-e4cffd0a098c",
+        "dcb-df34b9d3888d",
+        "dcb-ca88e48f9fe1",
+        "dcb-58ebcb338f4f",
+        "dcb-03586e256d38",
+        "dcb-0686c52f48d6",
+        "dcb-2e2a9dad2fe5",
+        "dcb-183e4c0622b9",
+        "dcb-4e70c5cda97d",
+        "dcb-aecca8586257",
+        "dcb-42e9e6ffc5a2",
+        "dcb-99aa36ccb33a",
+        "dcb-70f177206573",
+        "dcb-ee495d313996",
+        "dcb-73e78d3290fe",
+        "dcb-396dd960b766",
+        "dcb-7105853419ae",
+        "dcb-47e0968b718f",
+        "dcb-a99ede885f77",
+        "dcb-77036e81c749",
+        "dcb-5404097d6ef3",
+        "dcb-49d196947563",
+        "dcb-aaaffa9ad05e",
+        "dcb-5de569e56756",
+        "dcb-b49402166730",
+        "dcb-033343b40d8d",
+        "dcb-a09766d68f36",
+        "dcb-9043f575ebea",
+        "dcb-f863aba147e0",
+        "dcb-f2069881925c",
+        "dcb-db64b9a2995c",
+        "dcb-c0d5b30a9b4b",
+        "dcb-805ed5b23c5a",
+        "dcb-a7e4e31e9abf",
+        "dcb-13f1c404d191",
+        "dcb-37c4a68c04f8",
+        "dcb-710cbdd17d43",
+        "dcb-5ff92ae78885",
+        "dcb-43e6b1fab18e",
+        "dcb-88a5225ada92",
+        "dcb-6a6b800c9087",
+        "dcb-b87a3343a4b3",
+        "dcb-9eb057e5b6dd",
+        "dcb-5f8a4cbde05c",
+        "dcb-7c38a6a7d942",
+        "dcb-fa5a4362c0cb",
+        "dcb-734c6bb6c9df",
+        "dcb-5f0779b101ee",
+        "dcb-f46d00ef8523",
+        "dcb-88952ec6f4a3",
+        "dcb-c8187196fea8",
+        "dcb-ee0c85c8c3de",
+        "dcb-5584d65cac31",
+        "dcb-bb9546fc805d"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "vectorprojection",
+          "title": "Vectores: dirección, producto escalar y proyección",
+          "topic": "Vectores: dirección, producto escalar y proyección"
+        },
+        {
+          "id": "forcebalance",
+          "title": "Fuerzas: sumar interacciones, no solo números",
+          "topic": "Fuerzas: sumar interacciones, no solo números"
+        },
+        {
+          "id": "moments",
+          "title": "Momentos: la distancia también produce giro",
+          "topic": "Momentos: la distancia también produce giro"
+        }
+      ],
+      "questionCount": 9,
+      "series": 14,
+      "exams": 69
+    },
+    {
+      "id": "dibujo",
+      "title": "Dibujo y Representaciones Gráficas",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/dibujo/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/D/Documentos/TemarioD.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Introducción al dibujo con computadora y fundamentos para el análisis",
+        "Geometría descriptiva",
+        "Metodologías y normas de dibujo técnico y proyecciones de cuerpos",
+        "Aplicaciones del dibujo técnico en las diferentes áreas de la ingeniería"
+      ],
+      "resourceIds": [
+        "dcb-5f7cddf5bce6",
+        "dcb-34d41f2248d9",
+        "dcb-fe090c8baeb7",
+        "dcb-a9d52320b3f5",
+        "dcb-73a9d002f42f",
+        "dcb-ea878321eee0",
+        "dcb-ff6a3a44d9a4",
+        "dcb-9bd5c485bdf8",
+        "dcb-6bb177d08a58",
+        "dcb-d52ab24a5752",
+        "dcb-4d0b81e4f403",
+        "dcb-d67a2a479b48",
+        "dcb-c7c056aea668",
+        "dcb-f6b95eb98878",
+        "dcb-77ad3ebc384a",
+        "dcb-5b052bbecf63",
+        "dcb-03c154917e9d",
+        "dcb-d1a35cf182f2",
+        "dcb-fd034abf1195",
+        "dcb-0558fee80ace",
+        "dcb-4cb681546021",
+        "dcb-3d1f04ec54e4",
+        "dcb-ed9cc21bcda9",
+        "dcb-0382d9387fa2",
+        "dcb-726ee7949609",
+        "dcb-2b9e7e191a71",
+        "dcb-5dc70b83a1c7",
+        "dcb-51b5caa5d22d",
+        "dcb-09be7b45c51e",
+        "dcb-5c12e9d660e1",
+        "dcb-006969b9e265",
+        "dcb-58d98fae1345",
+        "dcb-f8d453416d0c",
+        "dcb-362c48daa2a5",
+        "dcb-c5ed011a1d07",
+        "dcb-b042822ba6a6",
+        "dcb-3e671f628a49",
+        "dcb-b61112a755d0",
+        "dcb-d37be7667e4d",
+        "dcb-9122d3efb5f8",
+        "dcb-3a229ee8ef09",
+        "dcb-3e7d96d0dd75",
+        "dcb-784f952606fb",
+        "dcb-8265fda40ac4",
+        "dcb-0e8458fd3f35",
+        "dcb-c5224d0f8d36",
+        "dcb-3f79ba7e1d9a",
+        "dcb-8493c69cfbbe",
+        "dcb-ab1c5975d2dc",
+        "dcb-f8744313ea2c",
+        "dcb-662b03555613",
+        "dcb-f78137ac4175",
+        "dcb-54450bed6a48",
+        "dcb-4c4aeb29deef",
+        "dcb-711ed53ca2fd",
+        "dcb-5ff59a878127",
+        "dcb-093ebc63b7ed",
+        "dcb-165440ab2a9c",
+        "dcb-f161f6ac9de9",
+        "dcb-e834c4f5374b",
+        "dcb-00b6d1bd81be",
+        "dcb-ac4607d4b957",
+        "dcb-44aaeb63d857",
+        "dcb-09e1bebfb0e3",
+        "dcb-2562c58e5f56",
+        "dcb-3e644a6f343f",
+        "dcb-a185eafc22a6",
+        "dcb-9c5d0989f675",
+        "dcb-160f55968d03",
+        "dcb-236ff9ec4245",
+        "dcb-cce0a633609a",
+        "dcb-585f6a3878b0",
+        "dcb-546e83bbab22",
+        "dcb-97f10f66a673",
+        "dcb-afae03acf9b8",
+        "dcb-70262d71db68",
+        "dcb-8013b0b2dfca",
+        "dcb-643758d54b10"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "conicgeometry",
+          "title": "Cónicas: reconocer la forma desde la ecuación",
+          "topic": "Cónicas: reconocer la forma desde la ecuación"
+        },
+        {
+          "id": "drawingscale",
+          "title": "Escalas de dibujo: conservar proporciones y unidades",
+          "topic": "Escalas de dibujo: conservar proporciones y unidades"
+        },
+        {
+          "id": "orthographic",
+          "title": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones",
+          "topic": "Vistas ortogonales: reconstruir un objeto desde sus proyecciones"
+        }
+      ],
+      "questionCount": 9,
+      "series": 0,
+      "exams": 65
+    },
+    {
+      "id": "estadistica",
+      "title": "Estadística",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/estadistica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/PyE/Documentos/Temario_E.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Estadística descriptiva",
+        "Conceptos básicos de inferencia estadística",
+        "Estimación de parámetros",
+        "Pruebas de hipótesis estadísticas",
+        "Introducción a la regresión lineal simple"
+      ],
+      "resourceIds": [
+        "dcb-f3536e8e9058",
+        "dcb-321af9b01acc",
+        "dcb-f6045ea54330",
+        "dcb-048df1fe1095",
+        "dcb-a755fc67e086",
+        "dcb-16616586d4f5",
+        "dcb-b49599de42a9",
+        "dcb-94ae286a4ee1",
+        "dcb-b13af8b1c65a",
+        "dcb-11f5601cab68",
+        "dcb-9675dcf7d7c5",
+        "dcb-bcc2e0c99930",
+        "dcb-052773382b1f",
+        "dcb-1651b028fa92",
+        "dcb-c3f13ec97150",
+        "dcb-cb9845d2d2aa",
+        "dcb-c46daf1eb2fd",
+        "dcb-f3252a6e42a8",
+        "dcb-21b4e4c95f9f",
+        "dcb-2342002928cb",
+        "dcb-33da1734f0ee",
+        "dcb-842f7c49aed1",
+        "dcb-af42a1ce9baa",
+        "dcb-833b3f3fc533",
+        "dcb-2b2db50e9084",
+        "dcb-465d5bd9a90e",
+        "dcb-1a1810980c18",
+        "dcb-d9a0d161f4e4",
+        "dcb-073aa2f55ff7",
+        "dcb-46b318959abc",
+        "dcb-09ae8ee31e6d",
+        "dcb-6473328158c4",
+        "dcb-36fa85fa416e",
+        "dcb-074b218112c9",
+        "dcb-728553628c40",
+        "dcb-36617f3addcf",
+        "dcb-db5c1c01f7d4",
+        "dcb-32db0e0d7272",
+        "dcb-009eae1d6a2f",
+        "dcb-6e5b8605ca04",
+        "dcb-5e02c9f4c6bd",
+        "dcb-a315a2732af2",
+        "dcb-35c3dbece002"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "orthogonalprojection",
+          "title": "Ortogonalidad: separar información independiente",
+          "topic": "Ortogonalidad: separar información independiente"
+        },
+        {
+          "id": "bayes",
+          "title": "Probabilidad condicional: cambiar el grupo de referencia",
+          "topic": "Probabilidad condicional: cambiar el grupo de referencia"
+        },
+        {
+          "id": "binomial",
+          "title": "Distribución binomial: contar éxitos repetidos",
+          "topic": "Distribución binomial: contar éxitos repetidos"
+        },
+        {
+          "id": "normalmodel",
+          "title": "Modelo normal: centrar y medir en desviaciones",
+          "topic": "Modelo normal: centrar y medir en desviaciones"
+        },
+        {
+          "id": "confidenceinterval",
+          "title": "Intervalos de confianza: cuantificar una estimación",
+          "topic": "Intervalos de confianza: cuantificar una estimación"
+        },
+        {
+          "id": "regression",
+          "title": "Regresión lineal: una tendencia con residuos",
+          "topic": "Regresión lineal: una tendencia con residuos"
+        }
+      ],
+      "questionCount": 18,
+      "series": 11,
+      "exams": 26
+    },
+    {
+      "id": "probabilidad",
+      "title": "Probabilidad",
+      "group": "aplicadas",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/ciencias-aplicadas/probabilidad/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/CA/PyE/Documentos/Temario_P.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Teoría de la probabilidad",
+        "Variables aleatorias",
+        "Variables aleatorias conjuntas",
+        "Modelos probabilísticos de fenómenos aleatorios discretos",
+        "Modelos probabilísticos de fenómenos aleatorios continuos"
+      ],
+      "resourceIds": [
+        "dcb-4bf07872a2b9",
+        "dcb-8483bf179f51",
+        "dcb-88d8879f053f",
+        "dcb-76f7fe09151b",
+        "dcb-a385a4b2fbea",
+        "dcb-1c91f4ed32cb",
+        "dcb-11f5601cab68",
+        "dcb-9675dcf7d7c5",
+        "dcb-bcc2e0c99930",
+        "dcb-052773382b1f",
+        "dcb-1651b028fa92",
+        "dcb-c3f13ec97150",
+        "dcb-cb9845d2d2aa",
+        "dcb-c46daf1eb2fd",
+        "dcb-f3252a6e42a8",
+        "dcb-21b4e4c95f9f",
+        "dcb-2342002928cb",
+        "dcb-33da1734f0ee",
+        "dcb-842f7c49aed1",
+        "dcb-af42a1ce9baa",
+        "dcb-833b3f3fc533",
+        "dcb-2b2db50e9084",
+        "dcb-465d5bd9a90e",
+        "dcb-1a1810980c18",
+        "dcb-d9a0d161f4e4",
+        "dcb-073aa2f55ff7",
+        "dcb-46b318959abc",
+        "dcb-09ae8ee31e6d",
+        "dcb-6473328158c4",
+        "dcb-36fa85fa416e",
+        "dcb-074b218112c9",
+        "dcb-728553628c40",
+        "dcb-36617f3addcf",
+        "dcb-db5c1c01f7d4",
+        "dcb-32db0e0d7272",
+        "dcb-009eae1d6a2f",
+        "dcb-6e5b8605ca04",
+        "dcb-5e02c9f4c6bd",
+        "dcb-a315a2732af2",
+        "dcb-35c3dbece002"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "bayes",
+          "title": "Probabilidad condicional: cambiar el grupo de referencia",
+          "topic": "Probabilidad condicional: cambiar el grupo de referencia"
+        },
+        {
+          "id": "binomial",
+          "title": "Distribución binomial: contar éxitos repetidos",
+          "topic": "Distribución binomial: contar éxitos repetidos"
+        },
+        {
+          "id": "normalmodel",
+          "title": "Modelo normal: centrar y medir en desviaciones",
+          "topic": "Modelo normal: centrar y medir en desviaciones"
+        },
+        {
+          "id": "confidenceinterval",
+          "title": "Intervalos de confianza: cuantificar una estimación",
+          "topic": "Intervalos de confianza: cuantificar una estimación"
+        }
+      ],
+      "questionCount": 12,
+      "series": 11,
+      "exams": 26
+    },
+    {
+      "id": "acustica-optica",
+      "title": "Acústica y óptica",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/acustica-optica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/SUGERENCIAS_AYO.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Conceptos básicos",
+        "Ondas",
+        "Ondas mecánicas",
+        "Ondas electromagnéticas",
+        "Fenómenos de reflexión y refracción",
+        "Fenómenos de propagación",
+        "Interferencia",
+        "Difracción",
+        "Polarización"
+      ],
+      "resourceIds": [
+        "dcb-de02f0ebe7fd",
+        "dcb-ad3a82d84e0f",
+        "dcb-83c9f8ce59af",
+        "dcb-a7cc09c2075f",
+        "dcb-50153f47a267",
+        "dcb-de889fb58307",
+        "dcb-7c8beda2cf58",
+        "dcb-bd7196a736b9",
+        "dcb-e1b985e4f58a",
+        "dcb-60209651d3ab",
+        "dcb-87c92e782d53",
+        "dcb-2ac25290798e",
+        "dcb-93fbdf9d175f",
+        "dcb-79b6cd7bd17a",
+        "dcb-044b487dfe22",
+        "dcb-a3558a5fef8c",
+        "dcb-43d1dfe15674",
+        "dcb-b1b8dff1190e",
+        "dcb-c0c56a8f7288",
+        "dcb-6813f295fe28",
+        "dcb-8774ac33ab6c",
+        "dcb-f2fefe8f89f9",
+        "dcb-d3bff6ee3ab4",
+        "dcb-856ecfd680c1",
+        "dcb-096b15918f2f",
+        "dcb-efc2644a753b"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 11,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "oscilador",
+          "title": "El resorte que vuelve al equilibrio",
+          "topic": "Oscilaciones"
+        },
+        {
+          "id": "ondas",
+          "title": "Una perturbación que transporta energía",
+          "topic": "Ondas y acústica"
+        },
+        {
+          "id": "refraccion",
+          "title": "La luz cambia de dirección",
+          "topic": "Refracción"
+        },
+        {
+          "id": "lentes",
+          "title": "Dónde se forma una imagen",
+          "topic": "Lentes delgadas"
+        },
+        {
+          "id": "interferencia",
+          "title": "Cuando dos ondas se encuentran",
+          "topic": "Interferencia"
+        }
+      ],
+      "questionCount": 15,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "electricidad-magnetismo",
+      "title": "Electricidad y magnetismo",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/electricidad-magnetismo/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/EyM/Plan2016/TemarioEyM2016.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-965628a0c5b8",
+        "dcb-8f875a53c60d",
+        "dcb-a549ff430a79",
+        "dcb-3d7271c488cd",
+        "dcb-e6f71f9017cc",
+        "dcb-abcb92084360",
+        "dcb-49c82af5d172",
+        "dcb-c78aca3f7b9a",
+        "dcb-8d928cd6087f",
+        "dcb-031e00df2e54",
+        "dcb-5f39b60a9e55",
+        "dcb-73246ab9010d",
+        "dcb-30617d330d36",
+        "dcb-877a0340dae4",
+        "dcb-79f565969a09",
+        "dcb-973050642d8f",
+        "dcb-8e2c9bc3c8c3",
+        "dcb-7751fdd789a4",
+        "dcb-8ed56652d3ac",
+        "dcb-b668c5ae6eb2",
+        "dcb-a11d35039c9d",
+        "dcb-f92bdc3dc407",
+        "dcb-e9617710836d",
+        "dcb-24c5e2911b7f",
+        "dcb-2df0b089ee83"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "campoelectrico",
+          "title": "Un campo antes de poner la carga",
+          "topic": "Campo eléctrico"
+        },
+        {
+          "id": "gauss",
+          "title": "Contar flujo con una superficie cerrada",
+          "topic": "Ley de Gauss"
+        },
+        {
+          "id": "capacitancia",
+          "title": "Guardar energía en un campo",
+          "topic": "Capacitores"
+        },
+        {
+          "id": "circuitos",
+          "title": "Corriente, voltaje y resistencia",
+          "topic": "Circuitos de corriente continua"
+        },
+        {
+          "id": "lorentz",
+          "title": "Desviar una carga sin cambiar su rapidez",
+          "topic": "Fuerza magnética"
+        },
+        {
+          "id": "induccion",
+          "title": "Cuando el flujo cambia, aparece una fem",
+          "topic": "Inducción electromagnética"
+        }
+      ],
+      "questionCount": 18,
+      "series": 0,
+      "exams": 10
+    },
+    {
+      "id": "electromagnetismo-optica",
+      "title": "Electromagnetismo y óptica",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/electromagnetismo-optica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/EyO/Documentos/TemarioEMO.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Campo y potencial eléctricos",
+        "Campo magnético e inducción electromagnética",
+        "Movimiento ondulatorio",
+        "Propagación de la luz",
+        "Óptica geométrica",
+        "Óptica física"
+      ],
+      "resourceIds": [
+        "dcb-260538b3707a",
+        "dcb-579cb09b6b4d",
+        "dcb-d4b1b060014a",
+        "dcb-d80f5ddaeb25"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "campoelectrico",
+          "title": "Un campo antes de poner la carga",
+          "topic": "Campo eléctrico"
+        },
+        {
+          "id": "gauss",
+          "title": "Contar flujo con una superficie cerrada",
+          "topic": "Ley de Gauss"
+        },
+        {
+          "id": "capacitancia",
+          "title": "Guardar energía en un campo",
+          "topic": "Capacitores"
+        },
+        {
+          "id": "circuitos",
+          "title": "Corriente, voltaje y resistencia",
+          "topic": "Circuitos de corriente continua"
+        },
+        {
+          "id": "lorentz",
+          "title": "Desviar una carga sin cambiar su rapidez",
+          "topic": "Fuerza magnética"
+        },
+        {
+          "id": "induccion",
+          "title": "Cuando el flujo cambia, aparece una fem",
+          "topic": "Inducción electromagnética"
+        },
+        {
+          "id": "ondas",
+          "title": "Una perturbación que transporta energía",
+          "topic": "Ondas y acústica"
+        },
+        {
+          "id": "refraccion",
+          "title": "La luz cambia de dirección",
+          "topic": "Refracción"
+        },
+        {
+          "id": "lentes",
+          "title": "Dónde se forma una imagen",
+          "topic": "Lentes delgadas"
+        },
+        {
+          "id": "interferencia",
+          "title": "Cuando dos ondas se encuentran",
+          "topic": "Interferencia"
+        }
+      ],
+      "questionCount": 30,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "fisica",
+      "title": "Física",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fisicaa/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioF.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-8edc0b83487d",
+        "dcb-1ee2ca8051fd",
+        "dcb-96eaccf428f3",
+        "dcb-b24d1987f635",
+        "dcb-a7cc09c2075f",
+        "dcb-50153f47a267",
+        "dcb-de889fb58307",
+        "dcb-7c8beda2cf58",
+        "dcb-bd7196a736b9",
+        "dcb-e1b985e4f58a",
+        "dcb-60209651d3ab",
+        "dcb-5f732fd50377",
+        "dcb-8458735894c7",
+        "dcb-0aa37ff07c0b",
+        "dcb-79b6cd7bd17a",
+        "dcb-efc2644a753b"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "forcebalance",
+          "title": "Fuerzas: sumar interacciones, no solo números",
+          "topic": "Fuerzas: sumar interacciones, no solo números"
+        },
+        {
+          "id": "moments",
+          "title": "Momentos: la distancia también produce giro",
+          "topic": "Momentos: la distancia también produce giro"
+        },
+        {
+          "id": "kinematics",
+          "title": "Cinemática: posición, velocidad y aceleración",
+          "topic": "Cinemática: posición, velocidad y aceleración"
+        },
+        {
+          "id": "workenergy",
+          "title": "Trabajo y energía: seguir lo que cambia de rapidez",
+          "topic": "Trabajo y energía: seguir lo que cambia de rapidez"
+        },
+        {
+          "id": "dimensiones",
+          "title": "Las unidades también razonan",
+          "topic": "Dimensiones y unidades"
+        },
+        {
+          "id": "incertidumbre",
+          "title": "Medir es estimar con cuidado",
+          "topic": "Medición e incertidumbre"
+        },
+        {
+          "id": "oscilador",
+          "title": "El resorte que vuelve al equilibrio",
+          "topic": "Oscilaciones"
+        },
+        {
+          "id": "ondas",
+          "title": "Una perturbación que transporta energía",
+          "topic": "Ondas y acústica"
+        },
+        {
+          "id": "primeraley",
+          "title": "Llevar la cuenta de la energía",
+          "topic": "Primera ley"
+        },
+        {
+          "id": "relatividad",
+          "title": "El tiempo depende de cómo se mide",
+          "topic": "Relatividad especial"
+        }
+      ],
+      "questionCount": 30,
+      "series": 1,
+      "exams": 0
+    },
+    {
+      "id": "fisica-cuantica",
+      "title": "Física cuántica",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fisica-cuantica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioFC.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Introducción a la teoría cuántica",
+        "Ondas de la materia",
+        "Mecánica ondulatoria de Schrödinger",
+        "Mecánica matricial de Heisenberg"
+      ],
+      "resourceIds": [
+        "dcb-dca8f606a181",
+        "dcb-7b5f0fa970a6"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "interferencia",
+          "title": "Cuando dos ondas se encuentran",
+          "topic": "Interferencia"
+        },
+        {
+          "id": "fotones",
+          "title": "La energía llega en cuantos",
+          "topic": "Fotones y efecto fotoeléctrico"
+        },
+        {
+          "id": "hidrogeno",
+          "title": "Niveles discretos, líneas discretas",
+          "topic": "Niveles del hidrógeno"
+        },
+        {
+          "id": "decaimiento",
+          "title": "Cada mitad tarda lo mismo",
+          "topic": "Decaimiento y modelos exponenciales"
+        },
+        {
+          "id": "bandas",
+          "title": "De átomos a materiales electrónicos",
+          "topic": "Bandas y semiconductores"
+        }
+      ],
+      "questionCount": 15,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "fisica-experimental",
+      "title": "Física experimental",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fisica-experimental/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioFE.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Física e ingeniería",
+        "Conceptos básicos de metrología",
+        "Mecánica clásica",
+        "Mecánica de fluidos",
+        "Termodinámica",
+        "Electromagnetismo",
+        "Movimiento ondulatorio",
+        "Óptica geométrica",
+        "Sistemas de unidades"
+      ],
+      "resourceIds": [
+        "dcb-0c5a3d9a65d5",
+        "dcb-f56c5e120f87",
+        "dcb-2b67ec808af1",
+        "dcb-d4dcbe81668a",
+        "dcb-18991d574735",
+        "dcb-db794e44afb1",
+        "dcb-fb22981e1e0a",
+        "dcb-fb7179f63167",
+        "dcb-acca84622203",
+        "dcb-c4c773dd9d0c",
+        "dcb-29c348f464f0",
+        "dcb-e3b597e90aa6",
+        "dcb-a7cc09c2075f",
+        "dcb-50153f47a267",
+        "dcb-de889fb58307",
+        "dcb-7c8beda2cf58",
+        "dcb-bd7196a736b9",
+        "dcb-e1b985e4f58a",
+        "dcb-60209651d3ab",
+        "dcb-d2d7da64de10",
+        "dcb-e080db1106a9",
+        "dcb-814c014617c9",
+        "dcb-79b6cd7bd17a",
+        "dcb-efc2644a753b",
+        "dcb-da054738c90e",
+        "dcb-6f8b47e2e159",
+        "dcb-78e946601b3b",
+        "dcb-7df926ea7f67",
+        "dcb-f5a2b5071ace",
+        "dcb-25c9b4fad89e",
+        "dcb-6d5399361c15",
+        "dcb-b7e62a38f009",
+        "dcb-17970b3f4143",
+        "dcb-a85c40f858b8"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "dimensiones",
+          "title": "Las unidades también razonan",
+          "topic": "Dimensiones y unidades"
+        },
+        {
+          "id": "incertidumbre",
+          "title": "Medir es estimar con cuidado",
+          "topic": "Medición e incertidumbre"
+        }
+      ],
+      "questionCount": 6,
+      "series": 1,
+      "exams": 11
+    },
+    {
+      "id": "fisica-moderna",
+      "title": "Física moderna",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fisica-moderna/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioFM.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Introducción a la Teoría Es pecial de la Relatividad",
+        "Interacción Radiación-Materia",
+        "Naturaleza Ondulatoria de la Materia",
+        "Introducción a la Mecánica Cuántica",
+        "Teoría Cuántica del Átomo",
+        "Física Nuclear"
+      ],
+      "resourceIds": [
+        "dcb-6b1408e0cb09",
+        "dcb-1ab1d5ad6e84",
+        "dcb-942d4c64a523",
+        "dcb-7f6340dc52ee",
+        "dcb-e54c5365f5bc"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "lorentz",
+          "title": "Desviar una carga sin cambiar su rapidez",
+          "topic": "Fuerza magnética"
+        },
+        {
+          "id": "fotones",
+          "title": "La energía llega en cuantos",
+          "topic": "Fotones y efecto fotoeléctrico"
+        },
+        {
+          "id": "hidrogeno",
+          "title": "Niveles discretos, líneas discretas",
+          "topic": "Niveles del hidrógeno"
+        },
+        {
+          "id": "relatividad",
+          "title": "El tiempo depende de cómo se mide",
+          "topic": "Relatividad especial"
+        },
+        {
+          "id": "decaimiento",
+          "title": "Cada mitad tarda lo mismo",
+          "topic": "Decaimiento y modelos exponenciales"
+        },
+        {
+          "id": "bandas",
+          "title": "De átomos a materiales electrónicos",
+          "topic": "Bandas y semiconductores"
+        }
+      ],
+      "questionCount": 18,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "fisico-quimica",
+      "title": "Físico química",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fisico-quimica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioFQ.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Termodinámica de fluidos",
+        "Fisicoquímica de la adsorción",
+        "Equilibrio químico y de fases",
+        "Cinética química"
+      ],
+      "resourceIds": [
+        "dcb-5532a544bb18",
+        "dcb-5bedf48074c0"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "gasideal",
+          "title": "Un modelo para presión, volumen y temperatura",
+          "topic": "Gas ideal"
+        },
+        {
+          "id": "primeraley",
+          "title": "Llevar la cuenta de la energía",
+          "topic": "Primera ley"
+        },
+        {
+          "id": "entropia",
+          "title": "Una dirección para los procesos",
+          "topic": "Entropía y segunda ley"
+        },
+        {
+          "id": "carnot",
+          "title": "Ningún motor convierte todo el calor",
+          "topic": "Máquinas térmicas"
+        },
+        {
+          "id": "mol",
+          "title": "Contar partículas sin verlas",
+          "topic": "Cantidad de sustancia"
+        },
+        {
+          "id": "equilibrio",
+          "title": "Una reacción que sigue ocurriendo",
+          "topic": "Equilibrio químico"
+        },
+        {
+          "id": "acidez",
+          "title": "Qué significa un pH",
+          "topic": "Ácidos y bases"
+        },
+        {
+          "id": "membranas",
+          "title": "Difundir no es decidir a dónde ir",
+          "topic": "Difusión, membranas y ósmosis"
+        }
+      ],
+      "questionCount": 24,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "fundamentos-fisica",
+      "title": "Fundamentos de física",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fundamentos-fisica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioFF.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Física e ingeniería",
+        "Gradiente de presión",
+        "Capacidades térmicas específicas",
+        "Movimiento ondulatorio"
+      ],
+      "resourceIds": [
+        "dcb-45e8652d4017",
+        "dcb-5a773e13fd44",
+        "dcb-3ea4df4b7f60",
+        "dcb-4d37949b6c36",
+        "dcb-32e01ac7e63c",
+        "dcb-a7cc09c2075f",
+        "dcb-50153f47a267",
+        "dcb-de889fb58307",
+        "dcb-7c8beda2cf58",
+        "dcb-bd7196a736b9",
+        "dcb-e1b985e4f58a",
+        "dcb-60209651d3ab",
+        "dcb-c7ffb2da2dbf",
+        "dcb-a922ab1560ae",
+        "dcb-6d63fa6fea15",
+        "dcb-79b6cd7bd17a",
+        "dcb-efc2644a753b",
+        "dcb-300e3f9644b3",
+        "dcb-d0307d5fc739",
+        "dcb-856bebbed536",
+        "dcb-d22f2e5a9aeb",
+        "dcb-a3b7fc833543",
+        "dcb-8c5527614b97",
+        "dcb-1a7e246b0ec0",
+        "dcb-f33098c6652a",
+        "dcb-881dff492b43",
+        "dcb-c50a4b4ad775"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "forcebalance",
+          "title": "Fuerzas: sumar interacciones, no solo números",
+          "topic": "Fuerzas: sumar interacciones, no solo números"
+        },
+        {
+          "id": "kinematics",
+          "title": "Cinemática: posición, velocidad y aceleración",
+          "topic": "Cinemática: posición, velocidad y aceleración"
+        },
+        {
+          "id": "workenergy",
+          "title": "Trabajo y energía: seguir lo que cambia de rapidez",
+          "topic": "Trabajo y energía: seguir lo que cambia de rapidez"
+        },
+        {
+          "id": "dimensiones",
+          "title": "Las unidades también razonan",
+          "topic": "Dimensiones y unidades"
+        },
+        {
+          "id": "incertidumbre",
+          "title": "Medir es estimar con cuidado",
+          "topic": "Medición e incertidumbre"
+        },
+        {
+          "id": "oscilador",
+          "title": "El resorte que vuelve al equilibrio",
+          "topic": "Oscilaciones"
+        },
+        {
+          "id": "relatividad",
+          "title": "El tiempo depende de cómo se mide",
+          "topic": "Relatividad especial"
+        }
+      ],
+      "questionCount": 21,
+      "series": 1,
+      "exams": 11
+    },
+    {
+      "id": "fundamentos-optica",
+      "title": "Fundamentos de óptica",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fundamentos-optica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioFO.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Movimiento ondulatorio",
+        "Propagación de la luz",
+        "Óptica geométrica",
+        "Polarización",
+        "Interferencia",
+        "Difracción"
+      ],
+      "resourceIds": [
+        "dcb-cec529a348e2",
+        "dcb-fea040bacc1d",
+        "dcb-180af5996937",
+        "dcb-a7cc09c2075f",
+        "dcb-50153f47a267",
+        "dcb-de889fb58307",
+        "dcb-7c8beda2cf58",
+        "dcb-bd7196a736b9",
+        "dcb-e1b985e4f58a",
+        "dcb-60209651d3ab",
+        "dcb-5b4a32075a4f",
+        "dcb-dc44f8525721",
+        "dcb-dbbc3b3cc27f",
+        "dcb-79b6cd7bd17a",
+        "dcb-efc2644a753b"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 4,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "ondas",
+          "title": "Una perturbación que transporta energía",
+          "topic": "Ondas y acústica"
+        },
+        {
+          "id": "refraccion",
+          "title": "La luz cambia de dirección",
+          "topic": "Refracción"
+        },
+        {
+          "id": "lentes",
+          "title": "Dónde se forma una imagen",
+          "topic": "Lentes delgadas"
+        },
+        {
+          "id": "interferencia",
+          "title": "Cuando dos ondas se encuentran",
+          "topic": "Interferencia"
+        },
+        {
+          "id": "fotones",
+          "title": "La energía llega en cuantos",
+          "topic": "Fotones y efecto fotoeléctrico"
+        },
+        {
+          "id": "hidrogeno",
+          "title": "Niveles discretos, líneas discretas",
+          "topic": "Niveles del hidrógeno"
+        }
+      ],
+      "questionCount": 18,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "biofisica",
+      "title": "Introducción a la biofísica",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/biofisica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioBF.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "La célula y las biomoléculas",
+        "La energía y los seres vivos",
+        "Dinámica de sistemas biológicos",
+        "Transducción sensorial",
+        "Biomateriales y su aplicación",
+        "Ingeniería en si stemas biológicos"
+      ],
+      "resourceIds": [
+        "dcb-e1b985e4f58a",
+        "dcb-523110d62a5d"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "incertidumbre",
+          "title": "Medir es estimar con cuidado",
+          "topic": "Medición e incertidumbre"
+        },
+        {
+          "id": "ondas",
+          "title": "Una perturbación que transporta energía",
+          "topic": "Ondas y acústica"
+        },
+        {
+          "id": "membranas",
+          "title": "Difundir no es decidir a dónde ir",
+          "topic": "Difusión, membranas y ósmosis"
+        },
+        {
+          "id": "genetica",
+          "title": "Probabilidad para un modelo de herencia",
+          "topic": "Genética y probabilidad"
+        }
+      ],
+      "questionCount": 12,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "fisica-estado-solido",
+      "title": "Introducción a la física de estado sólido",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fisica-estado-solido/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/TemarioIFES.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Introducción a la mecánica cuántica",
+        "Mecánica ondulatoria de Schrödinger",
+        "Teoría de bandas de energía",
+        "Propiedades eléctricas de los sólidos",
+        "Propiedades ópticas de los sólidos",
+        "Procesos de generación y recombinación en semiconductores"
+      ],
+      "resourceIds": [
+        "dcb-48fc77f0e9b1",
+        "dcb-cd686abef948",
+        "dcb-151861d26b06"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "enlaces",
+          "title": "La forma también determina propiedades",
+          "topic": "Enlace y geometría"
+        },
+        {
+          "id": "fotones",
+          "title": "La energía llega en cuantos",
+          "topic": "Fotones y efecto fotoeléctrico"
+        },
+        {
+          "id": "bandas",
+          "title": "De átomos a materiales electrónicos",
+          "topic": "Bandas y semiconductores"
+        }
+      ],
+      "questionCount": 9,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "modelado-fenomenos-fisicos",
+      "title": "Introducción al modelado de fenómenos físicos",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/IMFF/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Temarios/ProgramaIMFF.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-4b3ddb5b4ad2",
+        "dcb-0ff75c99c8c1",
+        "dcb-0254961075bf",
+        "dcb-7a84e9b4a32f",
+        "dcb-eaecf4c25a24",
+        "dcb-56f17684f5a0",
+        "dcb-cad4c86ef7e9",
+        "dcb-fa05aacb9768",
+        "dcb-0fb2e959f7da",
+        "dcb-3c46a7069203",
+        "dcb-aad43154ffe1",
+        "dcb-e35929e86e00",
+        "dcb-98256b562fad",
+        "dcb-b8886c4b31f2",
+        "dcb-d9a96a651481",
+        "dcb-79b6cd7bd17a",
+        "dcb-efc2644a753b"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "dimensiones",
+          "title": "Las unidades también razonan",
+          "topic": "Dimensiones y unidades"
+        },
+        {
+          "id": "oscilador",
+          "title": "El resorte que vuelve al equilibrio",
+          "topic": "Oscilaciones"
+        },
+        {
+          "id": "decaimiento",
+          "title": "Cada mitad tarda lo mismo",
+          "topic": "Decaimiento y modelos exponenciales"
+        },
+        {
+          "id": "genetica",
+          "title": "Probabilidad para un modelo de herencia",
+          "topic": "Genética y probabilidad"
+        }
+      ],
+      "questionCount": 12,
+      "series": 3,
+      "exams": 0
+    },
+    {
+      "id": "fundamentos-tem",
+      "title": "Fundamentos de termodinámica y electromagnetismo",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/fundamentos-tem/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/TEM/Documentos/programaAsignatura.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Conceptos fundamentales",
+        "La primera ley de la termodinámica",
+        "La segunda ley de la termodinámica",
+        "Electromagnetismo",
+        "Circuitos eléctricos en corriente continua",
+        "Circuitos eléctricos en corriente alterna"
+      ],
+      "resourceIds": [
+        "dcb-9617ad7f6a50",
+        "dcb-8b17aeab7689",
+        "dcb-341b7cfbb211",
+        "dcb-e2df253e75c5",
+        "dcb-c33cc5eec7ec",
+        "dcb-de889fb58307",
+        "dcb-c9dbbb1940aa",
+        "dcb-60209651d3ab",
+        "dcb-d58f541448bf",
+        "dcb-2eff12381f90",
+        "dcb-d293ea850bc2",
+        "dcb-79135a6531f8",
+        "dcb-c71a60aa69cd",
+        "dcb-fe49df4e7d79",
+        "dcb-1334d8fbed85",
+        "dcb-b70ae47a1112",
+        "dcb-8b1e02cfe9cd",
+        "dcb-b964c3620d91",
+        "dcb-622b1271ff39",
+        "dcb-40237d67d2d3",
+        "dcb-92de1effec69",
+        "dcb-634b4a3e7c7a",
+        "dcb-34842dc3967c",
+        "dcb-e154736bc927"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "campoelectrico",
+          "title": "Un campo antes de poner la carga",
+          "topic": "Campo eléctrico"
+        },
+        {
+          "id": "gauss",
+          "title": "Contar flujo con una superficie cerrada",
+          "topic": "Ley de Gauss"
+        },
+        {
+          "id": "capacitancia",
+          "title": "Guardar energía en un campo",
+          "topic": "Capacitores"
+        },
+        {
+          "id": "circuitos",
+          "title": "Corriente, voltaje y resistencia",
+          "topic": "Circuitos de corriente continua"
+        },
+        {
+          "id": "induccion",
+          "title": "Cuando el flujo cambia, aparece una fem",
+          "topic": "Inducción electromagnética"
+        },
+        {
+          "id": "gasideal",
+          "title": "Un modelo para presión, volumen y temperatura",
+          "topic": "Gas ideal"
+        },
+        {
+          "id": "primeraley",
+          "title": "Llevar la cuenta de la energía",
+          "topic": "Primera ley"
+        },
+        {
+          "id": "entropia",
+          "title": "Una dirección para los procesos",
+          "topic": "Entropía y segunda ley"
+        },
+        {
+          "id": "carnot",
+          "title": "Ningún motor convierte todo el calor",
+          "topic": "Máquinas térmicas"
+        }
+      ],
+      "questionCount": 27,
+      "series": 4,
+      "exams": 9
+    },
+    {
+      "id": "sistemas-tem",
+      "title": "Sistemas termodinámicos y electromagnetismo",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/sistemas-tem/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/TEM/DocumentosSTEM/programaAsignatura.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Conceptos fundamentales",
+        "La primera ley de la termodinámica",
+        "La segunda ley de la termodinámica",
+        "Electromagnetismo",
+        "Circuitos eléctricos resistivos en corriente continua y alterna"
+      ],
+      "resourceIds": [
+        "dcb-8ef50498bbb9",
+        "dcb-432da9f37311",
+        "dcb-57010ddb4099",
+        "dcb-5a154eb3b913",
+        "dcb-634b4a3e7c7a",
+        "dcb-34842dc3967c",
+        "dcb-e154736bc927",
+        "dcb-fe49df4e7d79",
+        "dcb-1334d8fbed85",
+        "dcb-b70ae47a1112",
+        "dcb-8b1e02cfe9cd",
+        "dcb-b964c3620d91",
+        "dcb-622b1271ff39",
+        "dcb-40237d67d2d3",
+        "dcb-92de1effec69"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "campoelectrico",
+          "title": "Un campo antes de poner la carga",
+          "topic": "Campo eléctrico"
+        },
+        {
+          "id": "gauss",
+          "title": "Contar flujo con una superficie cerrada",
+          "topic": "Ley de Gauss"
+        },
+        {
+          "id": "capacitancia",
+          "title": "Guardar energía en un campo",
+          "topic": "Capacitores"
+        },
+        {
+          "id": "circuitos",
+          "title": "Corriente, voltaje y resistencia",
+          "topic": "Circuitos de corriente continua"
+        },
+        {
+          "id": "induccion",
+          "title": "Cuando el flujo cambia, aparece una fem",
+          "topic": "Inducción electromagnética"
+        },
+        {
+          "id": "gasideal",
+          "title": "Un modelo para presión, volumen y temperatura",
+          "topic": "Gas ideal"
+        },
+        {
+          "id": "primeraley",
+          "title": "Llevar la cuenta de la energía",
+          "topic": "Primera ley"
+        },
+        {
+          "id": "entropia",
+          "title": "Una dirección para los procesos",
+          "topic": "Entropía y segunda ley"
+        },
+        {
+          "id": "carnot",
+          "title": "Ningún motor convierte todo el calor",
+          "topic": "Máquinas térmicas"
+        }
+      ],
+      "questionCount": 27,
+      "series": 4,
+      "exams": 9
+    },
+    {
+      "id": "termodinamica",
+      "title": "Termodinámica (plan 2015)",
+      "group": "fisica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/termodinamica-2015/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/TEM/DocumentosT/programaAsignatura2015.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Conceptos Fundamentales",
+        "Primera Ley de la Termodinámica",
+        "Propiedades de una sustancia pura",
+        "Gases Ideales",
+        "Balances de masa y energía",
+        "Segunda Ley de la Termodinámica"
+      ],
+      "resourceIds": [
+        "dcb-7023d5301b91",
+        "dcb-821e270dccb4",
+        "dcb-b90d444f659d",
+        "dcb-3af08493e38e",
+        "dcb-0a963a0dba50",
+        "dcb-fffe5d44e63b",
+        "dcb-4c2991718d8e",
+        "dcb-b99970d6b96e",
+        "dcb-2ac474a006bd",
+        "dcb-8863e4616432",
+        "dcb-c33cc5eec7ec",
+        "dcb-de889fb58307",
+        "dcb-c9dbbb1940aa",
+        "dcb-60209651d3ab",
+        "dcb-d58f541448bf",
+        "dcb-1237723bcefd",
+        "dcb-e95137669066",
+        "dcb-f84eb34cd4db",
+        "dcb-e0d89dfbfcab",
+        "dcb-8485680269f3",
+        "dcb-ebd1c4bed0eb",
+        "dcb-7eb3ad7f2cfb",
+        "dcb-4604e4b11de8",
+        "dcb-55fb04fda108",
+        "dcb-5afd6f62c213",
+        "dcb-210fb2ba5de5",
+        "dcb-f9f34c35c49d",
+        "dcb-b9d98d3ce751"
+      ],
+      "coverageNote": "El programa enlazado puede corresponder a un plan o carrera específicos; consulta su clave.",
+      "httpStatus": 200,
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "gasideal",
+          "title": "Un modelo para presión, volumen y temperatura",
+          "topic": "Gas ideal"
+        },
+        {
+          "id": "primeraley",
+          "title": "Llevar la cuenta de la energía",
+          "topic": "Primera ley"
+        },
+        {
+          "id": "entropia",
+          "title": "Una dirección para los procesos",
+          "topic": "Entropía y segunda ley"
+        },
+        {
+          "id": "carnot",
+          "title": "Ningún motor convierte todo el calor",
+          "topic": "Máquinas térmicas"
+        }
+      ],
+      "questionCount": 12,
+      "series": 7,
+      "exams": 9
+    },
+    {
+      "id": "sistemas-quimicos",
+      "title": "Sistemas Químicos en Ingeniería",
+      "group": "quimica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/quimica/quimica-temarios/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Q/Temarios/SistemasQuimicosIngenieria.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-ea055a364bd1"
+      ],
+      "coverageNote": "Variante de la sección de Química. Solo se atribuyen materiales cuya procedencia corresponda a esta asignatura; los recursos generales de Química no se asignan a Biología, Orgánica o Inorgánica.",
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "gasideal",
+          "title": "Un modelo para presión, volumen y temperatura",
+          "topic": "Gas ideal"
+        },
+        {
+          "id": "mol",
+          "title": "Contar partículas sin verlas",
+          "topic": "Cantidad de sustancia"
+        },
+        {
+          "id": "estequiometria",
+          "title": "La receta que conserva átomos",
+          "topic": "Estequiometría"
+        },
+        {
+          "id": "enlaces",
+          "title": "La forma también determina propiedades",
+          "topic": "Enlace y geometría"
+        },
+        {
+          "id": "equilibrio",
+          "title": "Una reacción que sigue ocurriendo",
+          "topic": "Equilibrio químico"
+        },
+        {
+          "id": "acidez",
+          "title": "Qué significa un pH",
+          "topic": "Ácidos y bases"
+        },
+        {
+          "id": "redox",
+          "title": "Seguir los electrones",
+          "topic": "Oxidación y reducción"
+        },
+        {
+          "id": "gruposorganicos",
+          "title": "Leer la parte reactiva de una molécula",
+          "topic": "Grupos funcionales"
+        },
+        {
+          "id": "isomeria",
+          "title": "La misma fórmula, otra conexión",
+          "topic": "Isomería constitucional"
+        },
+        {
+          "id": "bandas",
+          "title": "De átomos a materiales electrónicos",
+          "topic": "Bandas y semiconductores"
+        },
+        {
+          "id": "membranas",
+          "title": "Difundir no es decidir a dónde ir",
+          "topic": "Difusión, membranas y ósmosis"
+        }
+      ],
+      "questionCount": 33,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "quimica",
+      "title": "Química",
+      "group": "quimica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/quimica/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Q/Temarios/Quimica2015.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-364b96b6d82a",
+        "dcb-3b383b3b8e72",
+        "dcb-bad043fd0b0e",
+        "dcb-7244f3575bd3",
+        "dcb-30e1a8642e78",
+        "dcb-dce207632799",
+        "dcb-20c1aa9f3d11",
+        "dcb-bc5920b6cf5f",
+        "dcb-5efccc2fa621",
+        "dcb-db807cb45838",
+        "dcb-845095843766",
+        "dcb-fb65739da869",
+        "dcb-edd5dd215ab7",
+        "dcb-4149aff34699",
+        "dcb-bb0d49f7f135",
+        "dcb-e946b8184d6d",
+        "dcb-85fdf077ab8e",
+        "dcb-3870d3b9a24d",
+        "dcb-969364b1ee66",
+        "dcb-32d761d45c68",
+        "dcb-d3298db20314",
+        "dcb-f279c29b9762",
+        "dcb-28d37c0702d8",
+        "dcb-0eff11b0a98c",
+        "dcb-bd6db59fc73a",
+        "dcb-0f7eb40521ea",
+        "dcb-2ac49fbfbd51",
+        "dcb-e7a54a66dab6",
+        "dcb-2f0b145a2083"
+      ],
+      "coverageNote": "Variante de la sección de Química. Solo se atribuyen materiales cuya procedencia corresponda a esta asignatura; los recursos generales de Química no se asignan a Biología, Orgánica o Inorgánica.",
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "gasideal",
+          "title": "Un modelo para presión, volumen y temperatura",
+          "topic": "Gas ideal"
+        },
+        {
+          "id": "mol",
+          "title": "Contar partículas sin verlas",
+          "topic": "Cantidad de sustancia"
+        },
+        {
+          "id": "estequiometria",
+          "title": "La receta que conserva átomos",
+          "topic": "Estequiometría"
+        },
+        {
+          "id": "enlaces",
+          "title": "La forma también determina propiedades",
+          "topic": "Enlace y geometría"
+        },
+        {
+          "id": "equilibrio",
+          "title": "Una reacción que sigue ocurriendo",
+          "topic": "Equilibrio químico"
+        },
+        {
+          "id": "acidez",
+          "title": "Qué significa un pH",
+          "topic": "Ácidos y bases"
+        },
+        {
+          "id": "redox",
+          "title": "Seguir los electrones",
+          "topic": "Oxidación y reducción"
+        },
+        {
+          "id": "gruposorganicos",
+          "title": "Leer la parte reactiva de una molécula",
+          "topic": "Grupos funcionales"
+        },
+        {
+          "id": "isomeria",
+          "title": "La misma fórmula, otra conexión",
+          "topic": "Isomería constitucional"
+        }
+      ],
+      "questionCount": 27,
+      "series": 9,
+      "exams": 10
+    },
+    {
+      "id": "quimica-ciencias-tierra",
+      "title": "Química de Ciencias de la Tierra",
+      "group": "quimica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/quimica/quimica-temarios/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Q/Temarios/QuimicaCienciasTierra2015.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-ceccb4d2fa13"
+      ],
+      "coverageNote": "Variante de la sección de Química. Solo se atribuyen materiales cuya procedencia corresponda a esta asignatura; los recursos generales de Química no se asignan a Biología, Orgánica o Inorgánica.",
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 7,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "mol",
+          "title": "Contar partículas sin verlas",
+          "topic": "Cantidad de sustancia"
+        },
+        {
+          "id": "estequiometria",
+          "title": "La receta que conserva átomos",
+          "topic": "Estequiometría"
+        },
+        {
+          "id": "enlaces",
+          "title": "La forma también determina propiedades",
+          "topic": "Enlace y geometría"
+        },
+        {
+          "id": "equilibrio",
+          "title": "Una reacción que sigue ocurriendo",
+          "topic": "Equilibrio químico"
+        },
+        {
+          "id": "acidez",
+          "title": "Qué significa un pH",
+          "topic": "Ácidos y bases"
+        },
+        {
+          "id": "redox",
+          "title": "Seguir los electrones",
+          "topic": "Oxidación y reducción"
+        },
+        {
+          "id": "decaimiento",
+          "title": "Cada mitad tarda lo mismo",
+          "topic": "Decaimiento y modelos exponenciales"
+        }
+      ],
+      "questionCount": 21,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "quimica-inorganica",
+      "title": "Química Inorgánica",
+      "group": "quimica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/quimica/quimica-temarios/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Q/Temarios/QuimicaInorganica1231.pdf",
+      "pageStatus": "ok",
+      "topics": [],
+      "resourceIds": [
+        "dcb-8801bc954c77"
+      ],
+      "coverageNote": "Variante de la sección de Química. Solo se atribuyen materiales cuya procedencia corresponda a esta asignatura; los recursos generales de Química no se asignan a Biología, Orgánica o Inorgánica.",
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "mol",
+          "title": "Contar partículas sin verlas",
+          "topic": "Cantidad de sustancia"
+        },
+        {
+          "id": "estequiometria",
+          "title": "La receta que conserva átomos",
+          "topic": "Estequiometría"
+        },
+        {
+          "id": "enlaces",
+          "title": "La forma también determina propiedades",
+          "topic": "Enlace y geometría"
+        },
+        {
+          "id": "equilibrio",
+          "title": "Una reacción que sigue ocurriendo",
+          "topic": "Equilibrio químico"
+        },
+        {
+          "id": "acidez",
+          "title": "Qué significa un pH",
+          "topic": "Ácidos y bases"
+        },
+        {
+          "id": "redox",
+          "title": "Seguir los electrones",
+          "topic": "Oxidación y reducción"
+        },
+        {
+          "id": "hidrogeno",
+          "title": "Niveles discretos, líneas discretas",
+          "topic": "Niveles del hidrógeno"
+        }
+      ],
+      "questionCount": 21,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "biologia",
+      "title": "Biología",
+      "group": "quimica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/quimica/quimica-temarios/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Q/Temarios/biologia.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Introducción",
+        "Composición química de los seres vivos",
+        "La célula como base en la organización de los seres vivos",
+        "Procesos biológicos celulares",
+        "Seres vivos: estructuras y procesos vitales",
+        "Diversidad taxonómica de los seres vivos",
+        "Microorganismos de importancia particular en ingeniería ambiental"
+      ],
+      "resourceIds": [
+        "dcb-724c5692aa9b"
+      ],
+      "coverageNote": "Variante de la sección de Química. Solo se atribuyen materiales cuya procedencia corresponda a esta asignatura; los recursos generales de Química no se asignan a Biología, Orgánica o Inorgánica.",
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 6,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "acidez",
+          "title": "Qué significa un pH",
+          "topic": "Ácidos y bases"
+        },
+        {
+          "id": "gruposorganicos",
+          "title": "Leer la parte reactiva de una molécula",
+          "topic": "Grupos funcionales"
+        },
+        {
+          "id": "membranas",
+          "title": "Difundir no es decidir a dónde ir",
+          "topic": "Difusión, membranas y ósmosis"
+        },
+        {
+          "id": "genetica",
+          "title": "Probabilidad para un modelo de herencia",
+          "topic": "Genética y probabilidad"
+        }
+      ],
+      "questionCount": 12,
+      "series": 0,
+      "exams": 0
+    },
+    {
+      "id": "quimica-organica",
+      "title": "Química Orgánica",
+      "group": "quimica",
+      "sourceUrl": "https://dcb.ingenieria.unam.mx/coordinaciones/fisica-quimica/quimica/quimica-temarios/",
+      "programUrl": "https://dcb.ingenieria.unam.mx/wp-content/themes/tempera-child/CoordinacionesAcademicas/FQ/Q/Temarios/quimica%20organica.pdf",
+      "pageStatus": "ok",
+      "topics": [
+        "Fundamentos de estructura y propiedades de los compuestos orgánicos"
+      ],
+      "resourceIds": [
+        "dcb-adea3719d604"
+      ],
+      "coverageNote": "Variante de la sección de Química. Solo se atribuyen materiales cuya procedencia corresponda a esta asignatura; los recursos generales de Química no se asignan a Biología, Orgánica o Inorgánica.",
+      "programStatus": "ok",
+      "programHttpStatus": 200,
+      "programPages": 5,
+      "programTextRead": true,
+      "units": [
+        {
+          "id": "mol",
+          "title": "Contar partículas sin verlas",
+          "topic": "Cantidad de sustancia"
+        },
+        {
+          "id": "estequiometria",
+          "title": "La receta que conserva átomos",
+          "topic": "Estequiometría"
+        },
+        {
+          "id": "enlaces",
+          "title": "La forma también determina propiedades",
+          "topic": "Enlace y geometría"
+        },
+        {
+          "id": "redox",
+          "title": "Seguir los electrones",
+          "topic": "Oxidación y reducción"
+        },
+        {
+          "id": "gruposorganicos",
+          "title": "Leer la parte reactiva de una molécula",
+          "topic": "Grupos funcionales"
+        },
+        {
+          "id": "isomeria",
+          "title": "La misma fórmula, otra conexión",
+          "topic": "Isomería constitucional"
+        }
+      ],
+      "questionCount": 18,
+      "series": 0,
+      "exams": 0
+    }
+  ]
+}

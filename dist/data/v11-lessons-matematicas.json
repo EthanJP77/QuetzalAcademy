@@ -1,0 +1,2900 @@
+[
+  {
+    "id": "induction",
+    "title": "Inducción matemática: demostrar para todo natural",
+    "subjectIds": [
+      "algebra",
+      "algebra-ga"
+    ],
+    "unitId": "alg-1",
+    "unitTitle": "Estructura y demostración",
+    "competency": "Validar proposiciones sobre los números naturales mediante caso base y paso inductivo.",
+    "intro": "No basta comprobar diez casos: la inducción conecta un paso con el siguiente como fichas de dominó.",
+    "basic": "Imagina una fila infinita de fichas. Si tiras la primera y te aseguras de que cada ficha que cae derriba a la siguiente, entonces caen todas.",
+    "idea": "El principio de inducción matemática establece que si una proposición \\(P(n)\\) es verdadera en \\(n=n_0\\) y además \\(P(k)\\Rightarrow P(k+1)\\) para todo entero \\(k\\ge n_0\\), entonces \\(P(n)\\) se cumple para todo entero \\(n\\ge n_0\\).",
+    "simple": "La demostración exige dos piezas independientes: encender el caso base y construir el puente del paso inductivo.",
+    "alternate": "Si falta el caso base, una implicación verdadera puede sostener afirmaciones falsas como que todo entero es igual al siguiente.",
+    "why": "Permite demostrar identidades de sumatorias, desigualdades y divisibilidad sin probar infinitos casos.",
+    "formula": "P(n_0)\\;\\land\\;\\forall k\\ge n_0\\,\\bigl(P(k)\\Rightarrow P(k+1)\\bigr)\\;\\Longrightarrow\\;\\forall n\\ge n_0\\,P(n)",
+    "conditions": "El dominio debe ser un subconjunto bien ordenado de enteros \\(n\\ge n_0\\). La hipótesis de inducción no se demuestra: se supone únicamente para deducir \\(P(k+1)\\).",
+    "example": "Demuestra la suma de los primeros \\(n\\) naturales positivos y evalúala en \\(n=10\\).",
+    "exampleSteps": [
+      [
+        "Caso base",
+        "n=1:\\quad 1=\\frac{1(1+1)}{2}=1"
+      ],
+      [
+        "Paso inductivo",
+        "\\frac{k(k+1)}{2}+(k+1)=\\frac{(k+1)(k+2)}{2}"
+      ],
+      [
+        "Aplicación numérica",
+        "n=10:\\quad \\sum_{j=1}^{10}j=\\frac{10\\cdot11}{2}=55"
+      ]
+    ],
+    "tag": "ÁLGEBRA · DEMOSTRACIÓN",
+    "duration": 9,
+    "program": "Inducción matemática",
+    "mistake": "Creer que comprobar varios casos particulares sustituye la implicación general.",
+    "careerApplications": [
+      "Computación: corrección de algoritmos recursivos e invariantes de ciclo.",
+      "Industrial: fórmulas cerradas de conteo en modelos discretos."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si demuestras el paso inductivo pero omites el caso base, ¿qué puedes concluir?",
+        "formula": "",
+        "options": [
+          "No se garantiza que la proposición valga para ningún natural.",
+          "Vale para todos menos el uno.",
+          "Queda demostrada para enteros pares."
+        ],
+        "answer": "0",
+        "hint": "Sin tirar la primera ficha, la implicación no arranca.",
+        "explain": "La implicación puede ser verdadera aun cuando la proposición sea falsa en todo natural.",
+        "id": "induction-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Usa la fórmula de Gauss para calcular la suma de los primeros 20 enteros positivos.",
+        "formula": "\\sum_{j=1}^{20} j = \\frac{20(21)}{2}",
+        "answer": "210",
+        "hint": "Multiplica veinte por veintiuno y divide entre dos.",
+        "explain": "\\(\\frac{20\\cdot21}{2}=210\\).",
+        "id": "induction-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Para probar la suma de los primeros \\(n\\) impares, \\(1+3+\\dots+(2n-1)=n^2\\), ¿qué término se suma en el paso inductivo?",
+        "formula": "P(k)\\Rightarrow P(k+1)",
+        "options": [
+          "\\(2k+1\\)",
+          "\\(2k-1\\)",
+          "\\(k+1\\)"
+        ],
+        "answer": "0",
+        "hint": "Sustituye \\(j=k+1\\) en \\(2j-1\\).",
+        "explain": "El siguiente impar es \\(2(k+1)-1=2k+1\\), y \\(k^2+2k+1=(k+1)^2\\).",
+        "id": "induction-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué explícitamente el caso base y lo verifiqué en ambos lados.",
+      "Escribí la hipótesis inductiva para un entero fijo sin suponer la conclusión.",
+      "Mostré algebraicamente cómo aparece el miembro derecho para el entero siguiente."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "binomialtheorem",
+    "title": "Teorema del binomio: potencias sin multiplicar a mano",
+    "subjectIds": [
+      "algebra",
+      "probabilidad"
+    ],
+    "unitId": "alg-1",
+    "unitTitle": "Estructura y demostración",
+    "competency": "Expandir potencias binomiales e identificar coeficientes mediante combinatoria.",
+    "intro": "Cada término de una potencia cuenta cuántas formas hay de elegir un factor en cada paréntesis.",
+    "basic": "En \\((a+b)^3\\) multiplicas tres paréntesis iguales. El término con dos \\(a\\) y una \\(b\\) aparece tres veces porque la \\(b\\) puede salir de cualquiera de los tres paréntesis.",
+    "idea": "Para todo entero no negativo \\(n\\), la expansión de \\((a+b)^n\\) reúne potencias decrecientes de \\(a\\) y crecientes de \\(b\\), ponderadas por los coeficientes binomiales \\(\\binom{n}{k}\\).",
+    "simple": "El triángulo de Pascal genera los coeficientes sumando los dos números inmediatamente superiores.",
+    "alternate": "Es la misma idea combinatoria que aparece al contar éxitos en experimentos binomiales de probabilidad.",
+    "why": "Evita expansiones propensas a error y sirve para aproximar potencias cercanas a uno.",
+    "formula": "(a+b)^n=\\sum_{k=0}^{n}\\binom{n}{k}a^{n-k}b^k,\\qquad \\binom{n}{k}=\\frac{n!}{k!(n-k)!}",
+    "conditions": "Válido para \\(n\\in\\mathbb{N}_0\\) en cualquier anillo conmutativo. Si \\(n\\) es fraccionario o negativo se requiere la serie binomial con convergencia.",
+    "example": "Encuentra el coeficiente de \\(x^2\\) en \\((2x+1)^4\\).",
+    "exampleSteps": [
+      [
+        "Identifica el índice",
+        "n=4,\\quad a=2x,\\quad b=1,\\quad n-k=2\\Rightarrow k=2"
+      ],
+      [
+        "Calcula la combinación",
+        "\\binom{4}{2}=\\frac{4!}{2!2!}=6"
+      ],
+      [
+        "Incluye la potencia de 2",
+        "6\\cdot(2x)^2\\cdot1^2=24x^2"
+      ]
+    ],
+    "tag": "ÁLGEBRA · COMBINATORIA",
+    "duration": 8,
+    "program": "Teorema del binomio",
+    "mistake": "Olvidar elevar el coeficiente numérico junto con la variable dentro del paréntesis.",
+    "careerApplications": [
+      "Computación: análisis de complejidad y conteo combinatorio.",
+      "Industrial: expansión en modelos de confiabilidad binomial."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula el coeficiente binomial indicado.",
+        "formula": "\\binom{6}{2}",
+        "answer": "15",
+        "hint": "Divide el producto de seis y cinco entre dos factorial.",
+        "explain": "\\(\\frac{6\\cdot5}{2}=15\\).",
+        "id": "binomialtheorem-1"
+      },
+      {
+        "type": "expr",
+        "prompt": "Expande el binomio como polinomio en \\(x\\).",
+        "formula": "(x+2)^3",
+        "answer": "x^3+6*x^2+12*x+8",
+        "hint": "Usa los coeficientes uno, tres, tres y uno.",
+        "explain": "\\(x^3+3x^2(2)+3x(4)+8=x^3+6x^2+12x+8\\).",
+        "id": "binomialtheorem-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Cuál es la suma de todos los coeficientes en la expansión de \\((a+b)^5\\)?",
+        "formula": "\\sum_{k=0}^{5}\\binom{5}{k}",
+        "options": [
+          "32",
+          "25",
+          "16"
+        ],
+        "answer": "0",
+        "hint": "Sustituye \\(a=1\\) y \\(b=1\\).",
+        "explain": "\\((1+1)^5=2^5=32\\).",
+        "id": "binomialtheorem-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué correctamente los valores de a, b, n y k.",
+      "Elevé tanto los coeficientes numéricos como las variables.",
+      "Verifiqué los signos alternantes cuando existe resta."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "algstructures",
+    "title": "Estructuras algebraicas: grupos, anillos y campos",
+    "subjectIds": [
+      "algebra"
+    ],
+    "unitId": "alg-1",
+    "unitTitle": "Estructura y demostración",
+    "competency": "Distinguir las propiedades axiomáticas que diferencian un grupo, un anillo y un campo.",
+    "intro": "Saber qué operaciones están permitidas explica por qué podemos despejar sin cometer errores ilegales.",
+    "basic": "Con los enteros puedes sumar, restar y multiplicar siempre, pero no siempre dividir para obtener otro entero. Con los racionales y reales sí puedes dividir entre cualquiera distinto de cero.",
+    "idea": "Un grupo exige cerradura, asociatividad, neutro e inverso. Un anillo combina dos operaciones enlazadas por distributividad. Un campo añade conmutatividad multiplicativa e inverso para todo elemento no nulo.",
+    "simple": "Los reales y los complejos forman campos; los enteros forman un anillo conmutativo con unidad, pero no un campo.",
+    "alternate": "En álgebra lineal, los escalares viven en un campo para garantizar que siempre podamos dividir al normalizar o despejar.",
+    "why": "Explica el alcance de los teoremas de matrices, polinomios y espacios vectoriales.",
+    "formula": "(\\mathbb{Z},+,\\cdot)\\ \\text{anillo}\\;\\subset\\;(\\mathbb{Q},+,\\cdot)\\ \\text{campo}\\;\\subset\\;(\\mathbb{R},+,\\cdot)\\ \\text{campo}",
+    "conditions": "La verificación debe comprobar cada axioma sobre todos los elementos del conjunto, no solo en ejemplos aislados. El cero nunca tiene inverso multiplicativo.",
+    "example": "Determina si el conjunto de matrices cuadradas de orden dos con producto usual forma un campo.",
+    "exampleSteps": [
+      [
+        "Revisa conmutatividad",
+        "AB \\ne BA\\ \\text{en general}"
+      ],
+      [
+        "Revisa inversos",
+        "\\det(A)=0 \\Rightarrow A^{-1}\\ \\text{no existe}"
+      ],
+      [
+        "Conclusión",
+        "\\text{Es un anillo no conmutativo, no un campo}"
+      ]
+    ],
+    "tag": "ÁLGEBRA · ESTRUCTURAS",
+    "duration": 9,
+    "program": "Estructuras algebraicas",
+    "mistake": "Suponer que la cancelación multiplicativa vale sin comprobar si el factor es no nulo o invertible.",
+    "careerApplications": [
+      "Computación: aritmética modular en criptografía y códigos correctores.",
+      "Telecomunicaciones: campos finitos en detección y corrección de errores."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Cuál axioma falla en los enteros con suma y multiplicación para ser un campo?",
+        "formula": "(\\mathbb{Z},+,\\cdot)",
+        "options": [
+          "No todo entero no nulo tiene inverso multiplicativo entero.",
+          "Falla la asociatividad de la suma.",
+          "No existe neutro multiplicativo."
+        ],
+        "answer": "0",
+        "hint": "Piensa en el inverso multiplicativo del dos.",
+        "explain": "El inverso de \\(2\\) es \\(1/2\\), que no pertenece a \\(\\mathbb{Z}\\).",
+        "id": "algstructures-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué elemento jamás posee inverso multiplicativo en un campo?",
+        "formula": "(K,+,\\cdot)",
+        "options": [
+          "El neutro aditivo cero.",
+          "El neutro multiplicativo uno.",
+          "El inverso aditivo de uno."
+        ],
+        "answer": "0",
+        "hint": "Para todo \\(a\\), \\(a\\cdot0=0\\ne1\\).",
+        "explain": "El cero no puede invertirse en ningún anillo no trivial.",
+        "id": "algstructures-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula el inverso aditivo de menos siete más cuatro.",
+        "formula": "-( -7 + 4 )",
+        "answer": "3",
+        "hint": "Primero evalúa el paréntesis y luego cambia de signo.",
+        "explain": "\\(-7+4=-3\\), cuyo inverso aditivo es \\(3\\).",
+        "id": "algstructures-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué cerradura bajo la operación declarada.",
+      "Identifiqué el elemento neutro antes de buscar inversos.",
+      "Distinguí entre existencia de inverso y conmutatividad."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "determinants",
+    "title": "Determinantes y regla de Cramer",
+    "subjectIds": [
+      "algebra",
+      "algebra-lineal"
+    ],
+    "unitId": "alg-2",
+    "unitTitle": "Matrices y sistemas",
+    "competency": "Calcular determinantes por cofactores y usar Cramer solo cuando el sistema tiene solución única.",
+    "intro": "El determinante resume en un solo número si una matriz conserva volumen o colapsa el espacio.",
+    "basic": "En un sistema de dos ecuaciones, el determinante es el producto de la diagonal principal menos el producto de la secundaria. Si vale cero, las rectas son paralelas o coinciden.",
+    "idea": "El determinante de una matriz cuadrada \\(A\\) es multilineal y alternante en sus filas o columnas. Un sistema \\(Ax=b\\) tiene solución única si y solo si \\(\\det(A)\\ne0\\), caso en el que Cramer expresa cada incógnita como cociente de determinantes.",
+    "simple": "Cramer resulta ágil para sistemas pequeños o simbólicos, pero es costoso para sistemas grandes frente a eliminación gaussiana.",
+    "alternate": "Geométricamente, su valor absoluto mide el factor de escala de áreas en dos dimensiones o volúmenes en tres.",
+    "why": "Permite diagnosticar invertibilidad, calcular áreas orientadas y despejar incógnitas simbólicas.",
+    "formula": "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc,\\qquad x_i=\\frac{\\det(A_i)}{\\det(A)}",
+    "conditions": "Solo se define para matrices cuadradas. La regla de Cramer exige \\(\\det(A)\\ne0\\); si el determinante es cero, el sistema es incompatible o indeterminado.",
+    "example": "Resuelve con determinante la primera incógnita de \\(2x+y=5\\) y \\(x-y=1\\).",
+    "exampleSteps": [
+      [
+        "Determinante principal",
+        "\\det(A)=2(-1)-1(1)=-3"
+      ],
+      [
+        "Sustituye columna de x",
+        "\\det(A_x)=5(-1)-1(1)=-6"
+      ],
+      [
+        "Calcula el cociente",
+        "x=\\frac{-6}{-3}=2"
+      ]
+    ],
+    "tag": "ÁLGEBRA · MATRICES",
+    "duration": 9,
+    "program": "Determinantes y Cramer",
+    "mistake": "Invertir el signo de los cofactores en la expansión por una fila o columna par.",
+    "careerApplications": [
+      "Civil: áreas, volúmenes de tetraedros y sistemas estructurales.",
+      "Eléctrica: despeje simbólico en mallas de dos o tres lazos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula el determinante de la matriz dada.",
+        "formula": "\\begin{vmatrix}4 & 3 \\\\ 2 & 5\\end{vmatrix}",
+        "answer": "14",
+        "hint": "Resta el producto secundario al producto principal.",
+        "explain": "\\(4\\cdot5-3\\cdot2=20-6=14\\).",
+        "id": "determinants-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si intercambias dos filas de una matriz cuadrada, ¿cómo cambia su determinante?",
+        "formula": "A \\xrightarrow{F_i \\leftrightarrow F_j} B",
+        "options": [
+          "Cambia de signo.",
+          "Se multiplica por cero.",
+          "Permanece exactamente igual."
+        ],
+        "answer": "0",
+        "hint": "Recuerda la propiedad alternante del determinante.",
+        "explain": "Cada intercambio de dos filas o columnas multiplica el determinante por menos uno.",
+        "id": "determinants-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula el determinante de esta matriz triangular superior.",
+        "formula": "\\begin{vmatrix}2 & 7 & -1 \\\\ 0 & -3 & 4 \\\\ 0 & 0 & 5\\end{vmatrix}",
+        "answer": "-30",
+        "hint": "En matrices triangulares basta multiplicar la diagonal principal.",
+        "explain": "\\(2\\cdot(-3)\\cdot5=-30\\).",
+        "id": "determinants-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué que la matriz es cuadrada y su determinante es no nulo.",
+      "Apliqué el signo correcto del cofactor.",
+      "Comprobé la solución sustituyendo en las ecuaciones originales."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "matrixinverse",
+    "title": "Matriz inversa: deshacer una transformación",
+    "subjectIds": [
+      "algebra",
+      "algebra-lineal"
+    ],
+    "unitId": "alg-2",
+    "unitTitle": "Matrices y sistemas",
+    "competency": "Calcular inversas por Gauss-Jordan o fórmula adjunta y comprobar que el producto dé la identidad.",
+    "intro": "Así como dividir entre cinco deshace multiplicar por cinco, la inversa deshace una matriz invertible.",
+    "basic": "Si una matriz gira un vector hacia la derecha, su inversa lo regresa a la izquierda. No puedes deshacer una matriz que aplasta todo a una línea.",
+    "idea": "Una matriz cuadrada \\(A\\) es invertible si existe \\(A^{-1}\\) tal que \\(AA^{-1}=A^{-1}A=I\\). Para orden dos existe una fórmula directa; en general se aplica Gauss-Jordan sobre la matriz aumentada \\([A\\mid I]\\).",
+    "simple": "El orden se invierte al invertir un producto: \\((AB)^{-1}=B^{-1}A^{-1}\\).",
+    "alternate": "En la práctica numérica se prefiere resolver sistemas con factorización en lugar de formar explícitamente la inversa.",
+    "why": "Sustenta cambios de base, ecuaciones matriciales y teoría de operadores lineales.",
+    "formula": "A^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}\\qquad (ad-bc\\ne0)",
+    "conditions": "Requiere matriz cuadrada con \\(\\det(A)\\ne0\\). Si durante Gauss-Jordan aparece una fila nula en la parte izquierda, la matriz es singular.",
+    "example": "Encuentra la inversa de \\(A=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}\\).",
+    "exampleSteps": [
+      [
+        "Calcula el determinante",
+        "\\det(A)=2\\cdot1-1\\cdot1=1"
+      ],
+      [
+        "Intercambia diagonal y signos",
+        "A^{-1}=\\begin{pmatrix}1&-1\\\\-1&2\\end{pmatrix}"
+      ],
+      [
+        "Comprueba el producto",
+        "AA^{-1}=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}"
+      ]
+    ],
+    "tag": "ÁLGEBRA · MATRICES",
+    "duration": 8,
+    "program": "Matriz inversa",
+    "mistake": "Invertir un producto en el mismo orden en vez de invertir el orden de los factores.",
+    "careerApplications": [
+      "Computación: cámara inversa y transformaciones en gráficos 3D.",
+      "Mecatrónica: jacobiana inversa en control de manipuladores."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si \\(A\\) y \\(B\\) son invertibles, ¿a qué equivale \\((AB)^{-1}\\)?",
+        "formula": "(AB)^{-1}",
+        "options": [
+          "\\(B^{-1}A^{-1}\\)",
+          "\\(A^{-1}B^{-1}\\)",
+          "\\(AB^{-1}\\)"
+        ],
+        "answer": "0",
+        "hint": "Primero deshaces la última transformación aplicada.",
+        "explain": "Al multiplicar \\(AB(B^{-1}A^{-1})\\) se cancela primero \\(BB^{-1}\\) y después \\(AA^{-1}\\).",
+        "id": "matrixinverse-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Si \\(A\\) es invertible y \\(\\det(A)=4\\), ¿cuánto vale \\(\\det(A^{-1})\\)?",
+        "formula": "\\det(AA^{-1})=\\det(I)=1",
+        "answer": "0.25",
+        "hint": "Usa la multiplicatividad del determinante.",
+        "explain": "\\(\\det(A^{-1})=1/\\det(A)=1/4=0.25\\).",
+        "id": "matrixinverse-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la traza de la inversa de \\(A=\\begin{pmatrix}3&1\\\\2&1\\end{pmatrix}\\).",
+        "formula": "A^{-1}=\\frac{1}{1}\\begin{pmatrix}1&-1\\\\-2&3\\end{pmatrix}",
+        "answer": "4",
+        "hint": "La traza es la suma de los elementos de la diagonal principal.",
+        "explain": "\\(\\det(A)=1\\), la diagonal de \\(A^{-1}\\) es \\(1\\) y \\(3\\), luego la traza es \\(4\\).",
+        "id": "matrixinverse-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué que el determinante fuera diferente de cero.",
+      "Apliqué el orden correcto al invertir productos.",
+      "Comprobé al menos una fila del producto por la identidad."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "inequalities",
+    "title": "Desigualdades y valor absoluto en la recta real",
+    "subjectIds": [
+      "algebra",
+      "calculo-geometria",
+      "calculo-diferencial-integral"
+    ],
+    "unitId": "alg-3",
+    "unitTitle": "Orden y dominios",
+    "competency": "Resolver desigualdades racionales y con valor absoluto conservando el sentido del signo.",
+    "intro": "El valor absoluto mide distancia al cero, y toda desigualdad se convierte en regiones de la recta.",
+    "basic": "Decir que la distancia de un número al tres es menor que dos significa estar entre uno y cinco.",
+    "idea": "Multiplicar o dividir ambos lados de una desigualdad por un número negativo invierte su sentido. Para desigualdades con valor absoluto, \\(|u|<c\\) equivale a \\(-c<u<c\\) cuando \\(c>0\\).",
+    "simple": "En cocientes y polinomios conviene factorizar, encontrar raíces y polos, y evaluar el signo en cada intervalo.",
+    "alternate": "No multipliques por una expresión con variable cuyo signo ignoras: separa casos o lleva todo a un lado.",
+    "why": "Determinar dominios de raíces, logaritmos y cotas de error exige manejar desigualdades con precisión.",
+    "formula": "|x-a|<r\\;\\Longleftrightarrow\\;a-r<x<a+r\\qquad (r>0)",
+    "conditions": "Si \\(c<0\\), la desigualdad \\(|u|<c\\) no tiene solución real. Los ceros del denominador nunca pertenecen al conjunto solución.",
+    "example": "Resuelve la desigualdad \\(|2x-4|\\le6\\).",
+    "exampleSteps": [
+      [
+        "Abre el valor absoluto",
+        "-6\\le 2x-4\\le 6"
+      ],
+      [
+        "Suma cuatro en los tres tramos",
+        "-2\\le 2x\\le 10"
+      ],
+      [
+        "Divide entre dos",
+        "-1\\le x\\le 5"
+      ]
+    ],
+    "tag": "ÁLGEBRA · ORDEN",
+    "duration": 7,
+    "program": "Desigualdades",
+    "mistake": "Multiplicar por una variable en el denominador olvidando que podría ser negativa o cero.",
+    "careerApplications": [
+      "Industrial: tolerancias dimensionales y límites de especificación.",
+      "Análisis numérico: cotas de error absoluto en iteraciones."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Al resolver \\(-3x>12\\), ¿cuál es el intervalo correcto?",
+        "formula": "-3x>12",
+        "options": [
+          "\\(x<-4\\)",
+          "\\(x>-4\\)",
+          "\\(x<4\\)"
+        ],
+        "answer": "0",
+        "hint": "Dividir entre menos tres invierte la desigualdad.",
+        "explain": "Al dividir entre \\(-3<0\\), el signo mayor pasa a menor: \\(x<-4\\).",
+        "id": "inequalities-1"
+      },
+      {
+        "type": "number",
+        "prompt": "¿Cuál es la longitud total del intervalo solución de \\(|x-2|\\le3\\)?",
+        "formula": "-1\\le x\\le 5",
+        "answer": "6",
+        "hint": "Resta el extremo izquierdo del extremo derecho.",
+        "explain": "El radio es \\(3\\), por lo que el diámetro o longitud del intervalo es \\(6\\).",
+        "id": "inequalities-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Cuántas soluciones reales tiene \\(|x+5|<-2\\)?",
+        "formula": "|x+5|<-2",
+        "options": [
+          "Ninguna",
+          "Una",
+          "Infinitas"
+        ],
+        "answer": "0",
+        "hint": "Un valor absoluto nunca es negativo.",
+        "explain": "Toda distancia es mayor o igual a cero, jamás menor que menos dos.",
+        "id": "inequalities-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Invertí el sentido al multiplicar o dividir por cantidades negativas.",
+      "Excluí los ceros del denominador del conjunto solución.",
+      "Comprobé el signo con un punto prueba en cada intervalo."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "functiondomain",
+    "title": "Funciones, dominio real y rango",
+    "subjectIds": [
+      "calculo-geometria",
+      "calculo-diferencial-integral"
+    ],
+    "unitId": "cyga-1",
+    "unitTitle": "Funciones y límites",
+    "competency": "Determinar dominio natural, imagen y simetrías de funciones reales de variable real.",
+    "intro": "Antes de derivar o graficar, pregunta qué entradas acepta realmente la regla.",
+    "basic": "Una raíz cuadrada real no admite negativos y una fracción no admite cero abajo. Revisar esas prohibiciones delimita el mapa de trabajo.",
+    "idea": "El dominio natural de una función real reúne todos los valores reales para los cuales la fórmula produce un único número real finito. El rango agrupa las salidas efectivamente alcanzadas.",
+    "simple": "Las restricciones frecuentes provienen de denominadores, raíces de índice par, logaritmos y tangentes.",
+    "alternate": "En una composición, primero respetas el dominio interno y además exiges que su salida caiga en el dominio externo.",
+    "why": "Omitir el dominio produce puntos fantasma, límites falsos y derivadas sin sentido.",
+    "formula": "f(x)=\\sqrt{x-a}\\;\\Longrightarrow\\;D_f=[a,\\infty),\\qquad g(x)=\\ln(u)\\;\\Longrightarrow\\;u>0",
+    "conditions": "Trabajamos sobre el campo de los números reales. Una simplificación algebraica no amplía el dominio original.",
+    "example": "Encuentra el dominio de \\(f(x)=\\frac{\\sqrt{x-2}}{x-5}\\).",
+    "exampleSteps": [
+      [
+        "Exige radicando no negativo",
+        "x-2\\ge0\\Rightarrow x\\ge2"
+      ],
+      [
+        "Excluye división entre cero",
+        "x-5\\ne0\\Rightarrow x\\ne5"
+      ],
+      [
+        "Une las condiciones",
+        "D_f=[2,5)\\cup(5,\\infty)"
+      ]
+    ],
+    "tag": "CÁLCULO · FUNCIONES",
+    "duration": 8,
+    "program": "Funciones y dominio",
+    "mistake": "Incluir el cero en el dominio del logaritmo natural o cancelar factores sin anotar el hueco.",
+    "careerApplications": [
+      "Sistemas biomédicos: intervalos fisiológicos válidos en curvas dosis-respuesta.",
+      "Computación: validación de precondiciones en funciones matemáticas."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Cuál es el dominio real de \\(f(x)=\\ln(x-3)\\)?",
+        "formula": "f(x)=\\ln(x-3)",
+        "options": [
+          "\\((3,\\infty)\\)",
+          "\\([3,\\infty)\\)",
+          "\\(\\mathbb{R}\\setminus\\{3\\}\\)"
+        ],
+        "answer": "0",
+        "hint": "El argumento de un logaritmo real debe ser estrictamente positivo.",
+        "explain": "Se requiere \\(x-3>0\\), es decir \\(x>3\\).",
+        "id": "functiondomain-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Evalúa \\(f(x)=x^2-3x+1\\) en \\(x=4\\).",
+        "formula": "f(4)",
+        "answer": "5",
+        "hint": "Sustituye cuatro en cada aparición de la variable.",
+        "explain": "\\(16-12+1=5\\).",
+        "id": "functiondomain-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué simetría presenta \\(g(x)=x^3-2x\\)?",
+        "formula": "g(-x)=-g(x)",
+        "options": [
+          "Función impar (simétrica respecto al origen).",
+          "Función par (simétrica respecto al eje vertical).",
+          "Ninguna simetría."
+        ],
+        "answer": "0",
+        "hint": "Evalúa la regla cambiando la variable por su negativo.",
+        "explain": "\\(g(-x)=-x^3+2x=-g(x)\\), luego es impar.",
+        "id": "functiondomain-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué todos los denominadores, radicales pares y logaritmos.",
+      "Excluí puntos aislados con paréntesis abierto.",
+      "Comprobé el dominio antes de simplificar la expresión."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "limits",
+    "title": "Límites y continuidad: acercarse sin tocar",
+    "subjectIds": [
+      "calculo-geometria",
+      "calculo-diferencial-integral"
+    ],
+    "unitId": "cyga-1",
+    "unitTitle": "Funciones y límites",
+    "competency": "Evaluar límites laterales y diagnosticar continuidad en un punto.",
+    "intro": "El límite pregunta hacia dónde viaja la gráfica, no necesariamente qué altura tiene en la parada exacta.",
+    "basic": "Si un camino tiene un bache justo en un punto, aun así ves hacia qué altura apunta desde la izquierda y desde la derecha.",
+    "idea": "El límite \\(\\lim_{x\\to a}f(x)=L\\) existe si y solo si los límites laterales izquierdo y derecho existen y coinciden en \\(L\\). La función es continua en \\(a\\) cuando además \\(f(a)\\) está definida y coincide con \\(L\\).",
+    "simple": "Los polinomios son continuos en toda la recta; las funciones racionales lo son donde el denominador no se anula.",
+    "alternate": "En una discontinuidad evitable el límite existe pero la función falla o salta; en un salto los laterales difieren.",
+    "why": "Es la base rigurosa de la derivada, la integral y el teorema del valor intermedio.",
+    "formula": "f\\ \\text{continua en}\\ a\\;\\Longleftrightarrow\\;\\lim_{x\\to a}f(x)=f(a)",
+    "conditions": "Que los límites laterales existan finitos no basta si no son iguales. Para extremos de un dominio cerrado se emplea el límite lateral correspondiente.",
+    "example": "Calcula \\(\\lim_{x\\to3}\\frac{x^2-9}{x-3}\\).",
+    "exampleSteps": [
+      [
+        "Detecta la forma indeterminada",
+        "\\frac{9-9}{3-3}=\\frac{0}{0}"
+      ],
+      [
+        "Factoriza fuera del punto",
+        "\\frac{(x-3)(x+3)}{x-3}=x+3\\quad (x\\ne3)"
+      ],
+      [
+        "Evalúa el límite",
+        "\\lim_{x\\to3}(x+3)=6"
+      ]
+    ],
+    "tag": "CÁLCULO · LÍMITES",
+    "duration": 9,
+    "program": "Límites y continuidad",
+    "mistake": "Confundir existencia de límite con que la función esté definida en el punto.",
+    "careerApplications": [
+      "Mecánica: detección de cambios bruscos o impulsos en señales físicas.",
+      "Análisis numérico: convergencia de sucesiones iterativas."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula el límite removiendo el factor común.",
+        "formula": "\\lim_{x\\to2}\\frac{x^2-4}{x-2}",
+        "answer": "4",
+        "hint": "Factoriza el numerador como diferencia de cuadrados.",
+        "explain": "Para \\(x\\ne2\\), el cociente vale \\(x+2\\), cuyo límite en \\(2\\) es \\(4\\).",
+        "id": "limits-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Una función tiene límite izquierdo tres y límite derecho cinco en un punto. ¿Qué ocurre?",
+        "formula": "",
+        "options": [
+          "El límite bilateral no existe.",
+          "El límite vale cuatro.",
+          "Es continua en ese punto."
+        ],
+        "answer": "0",
+        "hint": "Ambos laterales deben coincidir.",
+        "explain": "Al diferir los límites laterales, hay una discontinuidad de salto y el límite no existe.",
+        "id": "limits-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula el límite al infinito de la función racional.",
+        "formula": "\\lim_{x\\to\\infty}\\frac{6x^2+1}{2x^2-5}",
+        "answer": "3",
+        "hint": "Divide numerador y denominador entre la mayor potencia.",
+        "explain": "Los términos de grado menor tienden a cero, dejando \\(6/2=3\\).",
+        "id": "limits-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué ambos límites laterales antes de concluir.",
+      "Mantuve explícita la restricción fuera del punto al cancelar factores.",
+      "Contrasté el valor de la función con el límite obtenido."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "asymptotes",
+    "title": "Asíntotas verticales, horizontales y oblicuas",
+    "subjectIds": [
+      "calculo-geometria",
+      "calculo-diferencial-integral"
+    ],
+    "unitId": "cyga-1",
+    "unitTitle": "Funciones y límites",
+    "competency": "Determinar rectas asintóticas de funciones racionales mediante límites.",
+    "intro": "Las asíntotas dibujan el esqueleto lejano y las barreras invisibles de una gráfica.",
+    "basic": "Una asíntota es una recta a la que la curva se pega cada vez más al alejarse o al acercarse a un polo.",
+    "idea": "Hay asíntota vertical en \\(x=a\\) si un límite lateral diverge a \\(\\pm\\infty\\). Hay asíntota horizontal en \\(y=L\\) si \\(\\lim_{x\\to\\pm\\infty}f(x)=L\\). Cuando el grado del numerador supera en uno al del denominador aparece una asíntota oblicua.",
+    "simple": "Una curva puede cruzar su asíntota horizontal en valores finitos, pero jamás cruza una asíntota vertical.",
+    "alternate": "Antes de declarar asíntota vertical, comprueba si el factor se cancela: podría tratarse solo de un hueco.",
+    "why": "Permite esbozar comportamientos extremos y diagnosticar resonancias o saturaciones.",
+    "formula": "y=mx+b:\\quad m=\\lim_{x\\to\\infty}\\frac{f(x)}{x},\\quad b=\\lim_{x\\to\\infty}\\bigl(f(x)-mx\\bigr)",
+    "conditions": "Una función racional no puede tener simultáneamente asíntota horizontal y oblicua en el mismo extremo del infinito.",
+    "example": "Halla la asíntota horizontal y vertical de \\(f(x)=\\frac{4x-1}{x-3}\\).",
+    "exampleSteps": [
+      [
+        "Polo no cancelado",
+        "x-3=0\\Rightarrow x=3"
+      ],
+      [
+        "Comportamiento lejano",
+        "\\lim_{x\\to\\pm\\infty}\\frac{4x-1}{x-3}=4"
+      ],
+      [
+        "Rectas obtenidas",
+        "\\text{Vertical: }x=3,\\quad\\text{Horizontal: }y=4"
+      ]
+    ],
+    "tag": "CÁLCULO · GRÁFICAS",
+    "duration": 8,
+    "program": "Asíntotas",
+    "mistake": "Marcar un cero cancelado del denominador como asíntota vertical en lugar de hueco.",
+    "careerApplications": [
+      "Eléctrica: respuesta en frecuencia y polos de filtros.",
+      "Química: saturación en isotermas y cinética enzimática."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Qué ocurre en \\(x=1\\) para \\(f(x)=\\frac{x^2-1}{x-1}\\)?",
+        "formula": "f(x)=\\frac{x^2-1}{x-1}",
+        "options": [
+          "Hay un hueco evitable en altura dos.",
+          "Hay una asíntota vertical.",
+          "La función es continua en uno."
+        ],
+        "answer": "0",
+        "hint": "Factoriza el numerador antes de decidir.",
+        "explain": "El factor se cancela fuera de uno; el límite es finito y vale dos.",
+        "id": "asymptotes-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la ordenada de la asíntota horizontal de \\(f(x)=\\frac{5x^3+2}{x^3+7}\\).",
+        "formula": "\\lim_{x\\to\\infty}\\frac{5x^3+2}{x^3+7}",
+        "answer": "5",
+        "hint": "Compara los coeficientes principales de igual grado.",
+        "explain": "Al coincidir los grados, el cociente de coeficientes líderes da cinco.",
+        "id": "asymptotes-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la pendiente de la asíntota oblicua de \\(f(x)=\\frac{2x^2+x}{x-1}\\).",
+        "formula": "m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}",
+        "answer": "2",
+        "hint": "Divide el polinomio principal entre el divisor.",
+        "explain": "El cociente tiene término principal \\(2x\\), por lo que \\(m=2\\).",
+        "id": "asymptotes-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Factoricé numerador y denominador para separar huecos de asíntotas.",
+      "Evalué los límites en ambos infinitos cuando había radicales.",
+      "Verifiqué que no declaré horizontal y oblicua simultáneamente para el mismo extremo."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "linesplanes",
+    "title": "Rectas y planos en el espacio tridimensional",
+    "subjectIds": [
+      "calculo-geometria",
+      "algebra-ga",
+      "calculo-vectorial"
+    ],
+    "unitId": "cyga-2",
+    "unitTitle": "Geometría analítica del espacio",
+    "competency": "Construir ecuaciones vectoriales y cartesianas de rectas y planos y calcular distancias.",
+    "intro": "Una dirección basta para trazar una recta; una normal basta para orientar un plano.",
+    "basic": "Para fijar un plano en el espacio solo necesitas un punto por donde pasa y una flecha perpendicular a toda su superficie.",
+    "idea": "Una recta se describe con punto base \\(P_0\\) y vector director \\(\\mathbf{v}\\). Un plano queda fijado por \\(P_0\\) y vector normal \\(\\mathbf{n}\\): todo vector en el plano es ortogonal a \\(\\mathbf{n}\\).",
+    "simple": "El producto cruz de dos vectores no paralelos produce una normal al plano que generan.",
+    "alternate": "Dos planos son paralelos cuando sus normales son múltiplos escalares no nulos.",
+    "why": "Es el idioma natural de planos tangentes, trayectorias espaciales y geometría CAD.",
+    "formula": "\\mathbf{r}(t)=P_0+t\\mathbf{v},\\qquad \\mathbf{n}\\cdot(P-P_0)=0",
+    "conditions": "El vector director y el vector normal deben ser no nulos. La distancia punto-plano exige dividir entre la norma de \\(\\mathbf{n}\\).",
+    "example": "Halla la distancia del origen al plano \\(2x-y+2z=9\\).",
+    "exampleSteps": [
+      [
+        "Lee la normal",
+        "\\mathbf{n}=(2,-1,2),\\quad \\|\\mathbf{n}\\|=\\sqrt{4+1+4}=3"
+      ],
+      [
+        "Evalúa en el origen",
+        "|2(0)-0+2(0)-9|=9"
+      ],
+      [
+        "Divide entre la norma",
+        "d=\\frac{9}{3}=3"
+      ]
+    ],
+    "tag": "GEOMETRÍA · ESPACIO",
+    "duration": 9,
+    "program": "Rectas y planos",
+    "mistake": "Confundir el vector normal de un plano con un vector paralelo al plano.",
+    "careerApplications": [
+      "Geomática: modelado de estratos, pendientes y planos topográficos.",
+      "Civil: intersecciones de cubiertas y elementos estructurales espaciales."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula la norma del vector normal del plano \\(3x+4y=10\\).",
+        "formula": "\\|\\mathbf{n}\\|=\\sqrt{3^2+4^2+0^2}",
+        "answer": "5",
+        "hint": "Aplica el teorema de Pitágoras a las componentes.",
+        "explain": "\\(\\sqrt{9+16}=5\\).",
+        "id": "linesplanes-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si dos planos tienen vectores normales ortogonales, ¿cómo son los planos?",
+        "formula": "\\mathbf{n}_1\\cdot\\mathbf{n}_2=0",
+        "options": [
+          "Perpendiculares",
+          "Paralelos",
+          "Coincidentes"
+        ],
+        "answer": "0",
+        "hint": "El ángulo entre planos coincide con el ángulo entre sus normales.",
+        "explain": "Producto punto nulo indica normales ortogonales y por tanto planos perpendiculares.",
+        "id": "linesplanes-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la distancia del punto \\((1,2,2)\\) al plano \\(z=5\\).",
+        "formula": "d=|z_0-5|",
+        "answer": "3",
+        "hint": "El plano es horizontal y su normal es el eje vertical.",
+        "explain": "\\(|2-5|=3\\).",
+        "id": "linesplanes-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué correctamente si el problema daba un vector paralelo o uno normal.",
+      "Comprobé que el punto base satisfaga la ecuación final.",
+      "Dividí entre la norma de la normal al calcular distancias."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "quadrics",
+    "title": "Superficies cuádricas y sus trazas",
+    "subjectIds": [
+      "calculo-geometria",
+      "calculo-vectorial"
+    ],
+    "unitId": "cyga-2",
+    "unitTitle": "Geometría analítica del espacio",
+    "competency": "Clasificar elipsoides, paraboloides, hiperboloides y conos leyendo signos y trazas planas.",
+    "intro": "Cortar una superficie con planos paralelos revela su forma en dos dimensiones.",
+    "basic": "Una rebanada horizontal de una copa muestra un círculo; una rebanada vertical muestra una parábola. Así se lee un paraboloide.",
+    "idea": "Una cuádrica centrada se clasifica por los signos de sus términos cuadráticos y el término independiente o lineal. Sus trazas en los planos coordenados son cónicas conocidas.",
+    "simple": "Tres signos positivos iguales a uno forman un elipsoide; un signo negativo genera hiperboloide.",
+    "alternate": "En un paraboloide falta el cuadrado de una variable: esa variable apunta a lo largo del eje.",
+    "why": "Permite visualizar regiones de integración triple y superficies de nivel en cálculo vectorial.",
+    "formula": "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}+\\frac{z^2}{c^2}=1\\quad(\\text{elipsoide})",
+    "conditions": "Identifica primero si la ecuación ya está en forma canónica o si hace falta completar cuadrados para hallar el centro.",
+    "example": "Identifica la traza horizontal en \\(z=4\\) de \\(z=x^2+y^2\\).",
+    "exampleSteps": [
+      [
+        "Fija la altura",
+        "4=x^2+y^2"
+      ],
+      [
+        "Reconoce la cónica",
+        "\\text{Circunferencia de radio }2"
+      ],
+      [
+        "Nombra la superficie",
+        "\\text{Paraboloide elíptico circular}"
+      ]
+    ],
+    "tag": "GEOMETRÍA · SUPERFICIES",
+    "duration": 8,
+    "program": "Superficies cuádricas",
+    "mistake": "Confundir el hiperboloide de una hoja con el de dos hojas al olvidar revisar el signo del lado derecho.",
+    "careerApplications": [
+      "Telecomunicaciones: reflectores parabólicos para antenas.",
+      "Civil: cascarones de doble curvatura y torres hiperboloides."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Qué superficie describe \\(z=x^2+y^2\\)?",
+        "formula": "z=x^2+y^2",
+        "options": [
+          "Paraboloide circular",
+          "Elipsoide",
+          "Hiperboloide de dos hojas"
+        ],
+        "answer": "0",
+        "hint": "Corta con planos de altura constante positiva.",
+        "explain": "Sus trazas horizontales son circunferencias y las verticales son parábolas.",
+        "id": "quadrics-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué traza produce el plano \\(z=0\\) en el elipsoide \\(\\frac{x^2}{9}+\\frac{y^2}{4}+\\frac{z^2}{16}=1\\)?",
+        "formula": "\\frac{x^2}{9}+\\frac{y^2}{4}=1",
+        "options": [
+          "Elipse de semiejes tres y dos.",
+          "Circunferencia de radio cuatro.",
+          "Hipérbola."
+        ],
+        "answer": "0",
+        "hint": "Anula la coordenada vertical.",
+        "explain": "Queda una elipse con semiejes tres y dos.",
+        "id": "quadrics-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula el radio de la circunferencia al cortar \\(x^2+y^2+z^2=25\\) con \\(z=3\\).",
+        "formula": "x^2+y^2=25-9",
+        "answer": "4",
+        "hint": "Resta el cuadrado de tres a veinticinco.",
+        "explain": "\\(x^2+y^2=16\\), así que el radio es \\(4\\).",
+        "id": "quadrics-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué los signos de los tres términos cuadráticos.",
+      "Revisé al menos dos trazas en planos coordenados.",
+      "Confirmé que no haya variables ausentes que definan cilindros."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "polarcoords",
+    "title": "Coordenadas polares, cilíndricas y esféricas",
+    "subjectIds": [
+      "calculo-geometria",
+      "calculo-vectorial"
+    ],
+    "unitId": "cyga-2",
+    "unitTitle": "Geometría analítica del espacio",
+    "competency": "Convertir entre coordenadas cartesianas y sistemas curvilíneos respetando cuadrantes.",
+    "intro": "Cuando la simetría es circular o esférica, elegir distancia y ángulo simplifica todo el cálculo.",
+    "basic": "Para ubicar un punto en un radar no dices cuánto al este y cuánto al norte: das la distancia y el ángulo de giro.",
+    "idea": "En el plano polar, \\(x=r\\cos\\theta\\) y \\(y=r\\sin\\theta\\). Las coordenadas cilíndricas añaden la altura \\(z\\); las esféricas usan radio espacial \\(\\rho\\), ángulo polar \\(\\varphi\\) y azimut \\(\\theta\\).",
+    "simple": "El elemento de área polar incluye el factor de escala radial: no olvides multiplicarlo al integrar.",
+    "alternate": "Para recuperar el ángulo desde cartesianas revisa el cuadrante; la arcotangente sola no distingue opuestos.",
+    "why": "Hace inmediatas integrales en discos, cilindros, conos y esferas.",
+    "formula": "x=r\\cos\\theta,\\quad y=r\\sin\\theta,\\quad r^2=x^2+y^2,\\quad dA=r\\,dr\\,d\\theta",
+    "conditions": "Usa \\(r\\ge0\\) y el cuadrante real del punto. En esféricas, \\(\\varphi\\in[0,\\pi]\\) se mide desde el semieje vertical positivo.",
+    "example": "Convierte \\((r,\\theta)=(4,\\pi/3)\\) a coordenadas cartesianas.",
+    "exampleSteps": [
+      [
+        "Coordenada horizontal",
+        "x=4\\cos(\\pi/3)=4(1/2)=2"
+      ],
+      [
+        "Coordenada vertical",
+        "y=4\\sin(\\pi/3)=2\\sqrt3"
+      ],
+      [
+        "Comprueba el radio",
+        "x^2+y^2=4+12=16=r^2"
+      ]
+    ],
+    "tag": "GEOMETRÍA · COORDENADAS",
+    "duration": 8,
+    "program": "Coordenadas polares y cilíndricas",
+    "mistake": "Omitir el factor radial al cambiar una integral doble a polares.",
+    "careerApplications": [
+      "Geomática: conversión de azimut y distancia en levantamientos.",
+      "Telecomunicaciones: diagramas de radiación en coordenadas esféricas."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula la distancia radial \\(r\\) del punto cartesiano \\((-6,8)\\).",
+        "formula": "r=\\sqrt{(-6)^2+8^2}",
+        "answer": "10",
+        "hint": "Aplica Pitágoras con ambas coordenadas.",
+        "explain": "\\(\\sqrt{36+64}=10\\).",
+        "id": "polarcoords-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Para \\((r,\\theta)=(10,0)\\), ¿cuál es su coordenada \\(x\\)?",
+        "formula": "x=10\\cos(0)",
+        "answer": "10",
+        "hint": "El coseno de cero es uno.",
+        "explain": "El punto cae sobre el semieje horizontal positivo en diez.",
+        "id": "polarcoords-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué superficie describe \\(\\rho=3\\) en coordenadas esféricas?",
+        "formula": "\\rho=3",
+        "options": [
+          "Esfera de radio tres centrada en el origen.",
+          "Cilindro de radio tres.",
+          "Cono de apertura fija."
+        ],
+        "answer": "0",
+        "hint": "El radio espacial mide distancia al origen.",
+        "explain": "Todos los puntos a distancia tres del origen forman una esfera.",
+        "id": "polarcoords-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué el cuadrante antes de asignar el ángulo.",
+      "Comprobé la identidad radial al convertir de vuelta.",
+      "Recordé el factor de escala al preparar integrales."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "paramcurves",
+    "title": "Curvas paramétricas y longitud de arco plana",
+    "subjectIds": [
+      "calculo-geometria",
+      "calculo-diferencial-integral",
+      "calculo-vectorial"
+    ],
+    "unitId": "cyga-2",
+    "unitTitle": "Geometría analítica del espacio",
+    "competency": "Parametrizar trayectorias planas, hallar pendientes y medir su longitud.",
+    "intro": "Una curva no siempre es gráfica de una función, pero casi siempre puede recorrerse con un reloj.",
+    "basic": "Un círculo falla la prueba de la recta vertical, pero un punto girando alrededor de él tiene una única posición en cada segundo.",
+    "idea": "Al parametrizar con \\(x(t),y(t)\\), el vector velocidad es \\((x\\prime(t),y\\prime(t))\\). La longitud de arco integra la rapidez en el intervalo de tiempo elegido.",
+    "simple": "Una circunferencia de radio \\(R\\) se parametriza con \\(x=R\\cos t,\\;y=R\\sin t\\).",
+    "alternate": "Dos parametrizaciones pueden dibujar el mismo camino en direcciones o velocidades distintas.",
+    "why": "Es el puente directo entre geometría analítica, cinemática e integrales de línea.",
+    "formula": "L=\\int_{a}^{b}\\sqrt{\\bigl(x\\prime(t)\\bigr)^2+\\bigl(y\\prime(t)\\bigr)^2}\\,dt",
+    "conditions": "La fórmula supone una curva regular recorrida una sola vez en el intervalo; dar dos vueltas duplica la longitud.",
+    "example": "Calcula la longitud de \\(x=3t,\\;y=4t\\) entre \\(t=0\\) y \\(t=2\\).",
+    "exampleSteps": [
+      [
+        "Calcula derivadas",
+        "x\\prime(t)=3,\\quad y\\prime(t)=4"
+      ],
+      [
+        "Halla la rapidez",
+        "\\sqrt{3^2+4^2}=5"
+      ],
+      [
+        "Integra en el intervalo",
+        "L=\\int_0^2 5\\,dt=10"
+      ]
+    ],
+    "tag": "CÁLCULO · CURVAS",
+    "duration": 8,
+    "program": "Curvas paramétricas",
+    "mistake": "Integrar un intervalo que recorre la curva cerrada más de una vez sin notarlo.",
+    "careerApplications": [
+      "Mecatrónica: planificación de trayectorias de robots.",
+      "Aeroespacial: cinemática curvilínea de aeronaves."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula la rapidez de la curva \\(x=6t,\\;y=8t\\).",
+        "formula": "v=\\sqrt{x\\prime^2+y\\prime^2}",
+        "answer": "10",
+        "hint": "Evalúa la norma del vector velocidad.",
+        "explain": "\\(\\sqrt{36+64}=10\\).",
+        "id": "paramcurves-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Para \\(x=t^2,\\;y=2t\\), calcula la pendiente \\(dy/dx\\) en \\(t=2\\).",
+        "formula": "\\frac{dy}{dx}=\\frac{y\\prime(t)}{x\\prime(t)}",
+        "answer": "0.5",
+        "hint": "Divide la derivada vertical entre la horizontal.",
+        "explain": "\\(\\frac{2}{2t}=\\frac{1}{t}\\); en \\(t=2\\) vale \\(0.5\\).",
+        "id": "paramcurves-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué curva describe \\(x=2\\cos t,\\;y=2\\sin t\\) para \\(0\\le t<2\\pi\\)?",
+        "formula": "x^2+y^2=4",
+        "options": [
+          "Circunferencia de radio dos recorrida una vez.",
+          "Parábola.",
+          "Elipse alargada."
+        ],
+        "answer": "0",
+        "hint": "Eleva al cuadrado ambas ecuaciones y súmalas.",
+        "explain": "Por la identidad pitagórica, \\(x^2+y^2=4\\).",
+        "id": "paramcurves-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué que la curva se recorre una sola vez en el intervalo.",
+      "Calculé la rapidez con raíz cuadrada de la suma de cuadrados.",
+      "Comprobé el signo de las derivadas respecto al parámetro."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "notablelimits",
+    "title": "Límites notables: el corazón de las derivadas trigonométricas",
+    "subjectIds": [
+      "calculo-diferencial-integral",
+      "calculo-geometria"
+    ],
+    "unitId": "cdi-1",
+    "unitTitle": "Funciones y límites",
+    "competency": "Aplicar los límites fundamentales trigonométrico y exponencial sin omitir sus hipótesis.",
+    "intro": "Al acercarse a cero, el seno y el ángulo en radianes se comportan casi igual.",
+    "basic": "Si dibujas un ángulo muy pequeño en un círculo de radio uno, el arco y la altura vertical casi se confunden.",
+    "idea": "Los límites notables \\(\\lim_{u\\to0}\\frac{\\sin u}{u}=1\\) y \\(\\lim_{u\\to0}\\frac{1-\\cos u}{u}=0\\) exigen radianes. Además \\(\\lim_{x\\to\\infty}(1+1/x)^x=e\\) define la base exponencial natural.",
+    "simple": "Para resolver expresiones compuestas, haz coincidir el argumento del seno con su denominador.",
+    "alternate": "Evita usar estos límites cuando el argumento no tiende a cero.",
+    "why": "Son indispensables para demostrar las derivadas de seno, coseno y exponencial sin circularidad.",
+    "formula": "\\lim_{u\\to0}\\frac{\\sin u}{u}=1,\\qquad \\lim_{u\\to0}\\frac{e^u-1}{u}=1",
+    "conditions": "El ángulo debe medirse estrictamente en radianes; en grados el límite vale otro factor numérico.",
+    "example": "Evalúa \\(\\lim_{x\\to0}\\frac{\\sin(5x)}{x}\\).",
+    "exampleSteps": [
+      [
+        "Iguala el denominador",
+        "\\frac{\\sin(5x)}{x}=5\\cdot\\frac{\\sin(5x)}{5x}"
+      ],
+      [
+        "Cambio de variable",
+        "u=5x\\to0"
+      ],
+      [
+        "Aplica el límite notable",
+        "5\\cdot1=5"
+      ]
+    ],
+    "tag": "CDI · TEMA 1",
+    "duration": 8,
+    "program": "Límites notables",
+    "mistake": "Aplicar el límite notable del seno usando grados en lugar de radianes.",
+    "careerApplications": [
+      "Eléctrica: aproximación de ángulo pequeño en sensores y fasores.",
+      "Física: linealización del péndulo simple."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Evalúa el límite trigonométrico en radianes.",
+        "formula": "\\lim_{x\\to0}\\frac{\\sin(4x)}{x}",
+        "answer": "4",
+        "hint": "Multiplica y divide entre cuatro.",
+        "explain": "\\(4\\lim_{u\\to0}\\frac{\\sin u}{u}=4\\).",
+        "id": "notablelimits-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Evalúa el cociente de dos senos.",
+        "formula": "\\lim_{x\\to0}\\frac{\\sin(6x)}{\\sin(2x)}",
+        "answer": "3",
+        "hint": "Divide ambos senos entre sus respectivos argumentos.",
+        "explain": "\\(\\frac{6}{2}=3\\).",
+        "id": "notablelimits-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si el ángulo se midiera en grados, ¿valdría uno el límite del seno entre el ángulo?",
+        "formula": "",
+        "options": [
+          "No, aparecería el factor pi entre ciento ochenta.",
+          "Sí, la unidad no afecta.",
+          "Valdría cero."
+        ],
+        "answer": "0",
+        "hint": "Convierte grados a radianes antes de aplicar el límite.",
+        "explain": "La unidad de medida cambia la pendiente en el origen.",
+        "id": "notablelimits-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Comprobé que el argumento tiende realmente a cero.",
+      "Trabajé exclusivamente en radianes.",
+      "Balanceé el factor constante fuera del límite."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "ftc",
+    "title": "Teorema Fundamental del Cálculo: derivar deshace integrar",
+    "subjectIds": [
+      "calculo-diferencial-integral",
+      "calculo-integral"
+    ],
+    "unitId": "cdi-3",
+    "unitTitle": "Integral definida e indefinida",
+    "competency": "Conectar la derivada de una función acumulación con la regla de Barrow para integrales definidas.",
+    "intro": "Acumular cambios y medir el ritmo de cambio son operaciones inversas.",
+    "basic": "Si sabes tu velocidad en cada instante, el área bajo su curva te da la distancia recorrida; derivar esa distancia te devuelve la velocidad.",
+    "idea": "La primera parte del teorema afirma que si \\(F(x)=\\int_a^x f(t)\\,dt\\) con \\(f\\) continua, entonces \\(F\\prime(x)=f(x)\\). La segunda permite evaluar \\(\\int_a^b f(x)\\,dx=G(b)-G(a)\\) con cualquier antiderivada \\(G\\).",
+    "simple": "Con la regla de la cadena, si el límite superior es una función, multiplica por su derivada.",
+    "alternate": "La constante de integración desaparece al restar en los extremos.",
+    "why": "Convierte límites de sumas infinitas en evaluaciones algebraicas rápidas.",
+    "formula": "\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x),\\qquad \\int_a^b f(x)\\,dx=G(b)-G(a)",
+    "conditions": "Requiere continuidad de \\(f\\) en \\([a,b]\\) (o integrabilidad y antiderivada continua en el teorema general).",
+    "example": "Calcula \\(\\int_1^3 (2x+1)\\,dx\\) usando una antiderivada.",
+    "exampleSteps": [
+      [
+        "Halla una antiderivada",
+        "G(x)=x^2+x"
+      ],
+      [
+        "Evalúa en los límites",
+        "G(3)=12,\\quad G(1)=2"
+      ],
+      [
+        "Resta inferior de superior",
+        "12-2=10"
+      ]
+    ],
+    "tag": "CDI · TEMA 3",
+    "duration": 9,
+    "program": "Teorema Fundamental del Cálculo",
+    "mistake": "Invertir el orden de resta o evaluar sin aplicar la regla de la cadena al límite superior.",
+    "careerApplications": [
+      "Civil: desplazamiento y cortante integrando carga distribuida.",
+      "Mecánica: impulso y trabajo a partir de curvas fuerza-posición."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Evalúa la integral definida.",
+        "formula": "\\int_0^2 3x^2\\,dx",
+        "answer": "8",
+        "hint": "Una antiderivada es \\(x^3\\).",
+        "explain": "\\(2^3-0^3=8\\).",
+        "id": "ftc-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Si \\(F(x)=\\int_1^x (t^2+4)\\,dt\\), calcula \\(F\\prime(3)\\).",
+        "formula": "F\\prime(x)=x^2+4",
+        "answer": "13",
+        "hint": "Evalúa directamente el integrando en tres.",
+        "explain": "\\(3^2+4=13\\).",
+        "id": "ftc-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué ocurre al intercambiar los límites de \\(\\int_a^b f(x)\\,dx\\)?",
+        "formula": "\\int_b^a f(x)\\,dx",
+        "options": [
+          "Cambia de signo.",
+          "Se mantiene igual.",
+          "Se vuelve cero."
+        ],
+        "answer": "0",
+        "hint": "Compara \\(G(a)-G(b)\\) con \\(G(b)-G(a)\\).",
+        "explain": "Invertir los extremos invierte el signo de la resta.",
+        "id": "ftc-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué la continuidad del integrando en el intervalo.",
+      "Derivando mi antiderivada recuperé exactamente el integrando.",
+      "Apliqué la regla de la cadena cuando el límite era función."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "areabetween",
+    "title": "Área entre curvas: integrar franjas positivas",
+    "subjectIds": [
+      "calculo-diferencial-integral",
+      "calculo-integral"
+    ],
+    "unitId": "cdi-3",
+    "unitTitle": "Integral definida e indefinida",
+    "competency": "Calcular áreas entre dos curvas identificando intersecciones y cuál queda por arriba.",
+    "intro": "El área siempre es no negativa: resta siempre la función menor de la mayor.",
+    "basic": "Imagina cortar una lámina entre dos curvas en tiras verticales delgadas; el largo de cada tira es la altura de arriba menos la de abajo.",
+    "idea": "El área encerrada entre \\(f\\) y \\(g\\) sobre \\([a,b]\\) es \\(\\int_a^b |f(x)-g(x)|\\,dx\\). Si las curvas se cruzan, divide el intervalo en subintervalos donde no cambie el orden.",
+    "simple": "A veces integrar respecto a la variable vertical evita dividir en dos regiones.",
+    "alternate": "En una región simétrica puedes duplicar el área de la mitad derecha.",
+    "why": "Evita que regiones con signo opuesto se cancelen al calcular un área geométrica real.",
+    "formula": "A=\\int_a^b\\bigl(f_{\\text{sup}}(x)-f_{\\text{inf}}(x)\\bigr)\\,dx",
+    "conditions": "Encuentra primero todos los puntos de intersección dentro del intervalo; no asumas que una curva siempre supera a la otra.",
+    "example": "Calcula el área entre \\(y=x\\) y \\(y=x^2\\) en \\([0,1]\\).",
+    "exampleSteps": [
+      [
+        "Intersecciones",
+        "x=x^2\\Rightarrow x=0,\\;x=1"
+      ],
+      [
+        "Orden en el intervalo",
+        "x\\ge x^2\\ \\text{en }[0,1]"
+      ],
+      [
+        "Evalúa la integral",
+        "\\int_0^1(x-x^2)\\,dx=\\frac12-\\frac13=\\frac16"
+      ]
+    ],
+    "tag": "CDI · TEMA 3",
+    "duration": 8,
+    "program": "Área entre curvas",
+    "mistake": "Integrar directamente la diferencia sin separar donde las curvas se cruzan.",
+    "careerApplications": [
+      "Ambiental: estimación de carga contaminante acumulada entre dos curvas.",
+      "Industrial: excedente del consumidor y del productor."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula el área bajo \\(y=4-x^2\\) sobre el eje horizontal.",
+        "formula": "\\int_{-2}^{2}(4-x^2)\\,dx",
+        "answer": "10.666666666666666",
+        "hint": "Integra entre las dos raíces menos dos y dos.",
+        "explain": "\\(2\\int_0^2(4-x^2)\\,dx=2(8-8/3)=32/3\\).",
+        "id": "areabetween-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Halla el área entre \\(y=3x\\) y \\(y=x\\) sobre \\([0,2]\\).",
+        "formula": "\\int_0^2 2x\\,dx",
+        "answer": "4",
+        "hint": "Resta la recta inferior de la superior.",
+        "explain": "\\(\\int_0^2 2x\\,dx=[x^2]_0^2=4\\).",
+        "id": "areabetween-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si calculas \\(\\int_{-1}^1 x\\,dx\\) obtienes cero. ¿Cuál es el área geométrica encerrada con el eje horizontal?",
+        "formula": "\\int_{-1}^1 |x|\\,dx",
+        "options": [
+          "1",
+          "0",
+          "2"
+        ],
+        "answer": "0",
+        "hint": "Suma dos triángulos de base uno y altura uno.",
+        "explain": "Cada triángulo tiene área un medio; su suma es uno.",
+        "id": "areabetween-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Encontré todas las intersecciones reales en el intervalo.",
+      "Verifiqué con un punto interior qué curva es mayor.",
+      "Comprobé que el resultado final sea positivo."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "partialfractions",
+    "title": "Fracciones parciales: desarmar cocientes racionales",
+    "subjectIds": [
+      "calculo-diferencial-integral",
+      "calculo-integral",
+      "ecuaciones-diferenciales"
+    ],
+    "unitId": "cdi-4",
+    "unitTitle": "Métodos de integración",
+    "competency": "Descomponer funciones racionales propias en sumas simples para integrar o invertir Laplace.",
+    "intro": "Sumar fracciones es fácil; desarmarlas es la clave para integrarlas y resolver transformadas.",
+    "basic": "Escribir una fracción compleja como suma de fracciones sencillas convierte un problema difícil en logaritmos directos.",
+    "idea": "Si el grado del numerador es menor que el del denominador y este se factoriza sobre los reales, la fracción se expresa de manera única como suma de términos asociados a factores lineales y cuadráticos irreducibles.",
+    "simple": "Si el grado del numerador es mayor o igual, divide polinomios antes de descomponer.",
+    "alternate": "Para factores lineales simples, el método de cobertura permite hallar cada constante al instante.",
+    "why": "Es indispensable tanto en métodos de integración como en transformada inversa de Laplace.",
+    "formula": "\\frac{1}{(x-a)(x-b)}=\\frac{A}{x-a}+\\frac{B}{x-b}\\qquad (a\\ne b)",
+    "conditions": "Exige fracción propia y factorización completa del denominador. Factores lineales repetidos requieren potencias sucesivas desde uno hasta la multiplicidad.",
+    "example": "Descompón \\(\\frac{2}{x^2-1}\\).",
+    "exampleSteps": [
+      [
+        "Factoriza el denominador",
+        "x^2-1=(x-1)(x+1)"
+      ],
+      [
+        "Plantea coeficientes",
+        "2=A(x+1)+B(x-1)"
+      ],
+      [
+        "Evalúa en raíces",
+        "x=1\\Rightarrow A=1,\\quad x=-1\\Rightarrow B=-1"
+      ]
+    ],
+    "tag": "CDI · TEMA 4",
+    "duration": 9,
+    "program": "Fracciones parciales",
+    "mistake": "Intentar aplicar fracciones parciales sin dividir primero una fracción impropia.",
+    "careerApplications": [
+      "Mecatrónica: inversión de transformada de Laplace en control.",
+      "Eléctrica: análisis de funciones de transferencia."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "En \\(\\frac{5}{x(x+5)}=\\frac{A}{x}+\\frac{B}{x+5}\\), halla \\(A\\).",
+        "formula": "5=A(x+5)+Bx",
+        "answer": "1",
+        "hint": "Sustituye \\(x=0\\).",
+        "explain": "En \\(x=0\\), \\(5=5A\\Rightarrow A=1\\).",
+        "id": "partialfractions-1"
+      },
+      {
+        "type": "number",
+        "prompt": "En el mismo desarrollo, halla \\(B\\).",
+        "formula": "5=A(x+5)+Bx",
+        "answer": "-1",
+        "hint": "Sustituye \\(x=-5\\).",
+        "explain": "En \\(x=-5\\), \\(5=-5B\\Rightarrow B=-1\\).",
+        "id": "partialfractions-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Antes de descomponer \\(\\frac{x^3+1}{x^2-1}\\), ¿qué paso es obligatorio?",
+        "formula": "",
+        "options": [
+          "Realizar división polinómica.",
+          "Integrar el numerador aparte.",
+          "Sustituir cero directamente."
+        ],
+        "answer": "0",
+        "hint": "Compara el grado del numerador con el del denominador.",
+        "explain": "La fracción es impropia porque el numerador tiene grado mayor.",
+        "id": "partialfractions-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Comprobé que la fracción fuese propia.",
+      "Incluí todos los términos necesarios para factores repetidos o cuadráticos.",
+      "Recombiné la suma para verificar que recuperaba el numerador original."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "trigsub",
+    "title": "Sustitución trigonométrica: eliminar raíces cuadráticas",
+    "subjectIds": [
+      "calculo-diferencial-integral",
+      "calculo-integral"
+    ],
+    "unitId": "cdi-4",
+    "unitTitle": "Métodos de integración",
+    "competency": "Elegir la sustitución trigonométrica correcta según la suma o diferencia bajo la raíz.",
+    "intro": "El triángulo rectángulo convierte raíces incómodas en identidades pitagóricas limpias.",
+    "basic": "Si ves un cuadrado constante menos una variable al cuadrado, recuerda que uno menos el seno cuadrado es el coseno cuadrado.",
+    "idea": "Usa \\(x=a\\sin\\theta\\) para \\(\\sqrt{a^2-x^2}\\), \\(x=a\\tan\\theta\\) para \\(\\sqrt{a^2+x^2}\\) y \\(x=a\\sec\\theta\\) para \\(\\sqrt{x^2-a^2}\\). Incluye siempre el diferencial y regresa a la variable original con el triángulo.",
+    "simple": "En integrales definidas conviene transformar también los límites al ángulo.",
+    "alternate": "Si el numerador contiene la derivada del radicando, una sustitución algebraica simple es mucho más rápida.",
+    "why": "Resuelve áreas circulares, longitudes elípticas y campos de líneas cargadas.",
+    "formula": "\\sqrt{a^2-x^2}\\to x=a\\sin\\theta,\\qquad \\sqrt{a^2+x^2}\\to x=a\\tan\\theta",
+    "conditions": "Restringe el ángulo al intervalo donde la sustitución es biyectiva y la raíz coincide con la función trigonométrica no negativa.",
+    "example": "Simplifica \\(\\sqrt{9-x^2}\\) con \\(x=3\\sin\\theta\\), \\(|\\theta|\\le\\pi/2\\).",
+    "exampleSteps": [
+      [
+        "Sustituye en la raíz",
+        "\\sqrt{9-9\\sin^2\\theta}=3\\sqrt{\\cos^2\\theta}"
+      ],
+      [
+        "Aplica el intervalo",
+        "\\cos\\theta\\ge0\\Rightarrow 3\\cos\\theta"
+      ],
+      [
+        "Agrega diferencial",
+        "dx=3\\cos\\theta\\,d\\theta"
+      ]
+    ],
+    "tag": "CDI · TEMA 4",
+    "duration": 9,
+    "program": "Sustitución trigonométrica",
+    "mistake": "Olvidar multiplicar por el diferencial al reemplazar la variable en la integral.",
+    "careerApplications": [
+      "Eléctrica: campo eléctrico de barras finitas mediante ley de Coulomb.",
+      "Civil: áreas y momentos en secciones circulares."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Qué sustitución corresponde a \\(\\sqrt{16+x^2}\\)?",
+        "formula": "\\sqrt{16+x^2}",
+        "options": [
+          "\\(x=4\\tan\\theta\\)",
+          "\\(x=4\\sin\\theta\\)",
+          "\\(x=4\\sec\\theta\\)"
+        ],
+        "answer": "0",
+        "hint": "Busca la identidad \\(1+\\tan^2\\theta=\\sec^2\\theta\\).",
+        "explain": "La suma de cuadrados se simplifica con tangente y \\(a=4\\).",
+        "id": "trigsub-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Usa el área de un cuarto de círculo para evaluar \\(\\int_0^2\\sqrt{4-x^2}\\,dx\\) dividido entre \\(\\pi\\).",
+        "formula": "\\frac{1}{\\pi}\\int_0^2\\sqrt{4-x^2}\\,dx",
+        "answer": "1",
+        "hint": "El radio es dos; un cuarto del área del círculo es un cuarto de cuatro pi.",
+        "explain": "El área es \\(\\pi(2)^2/4=\\pi\\); al dividir entre \\(\\pi\\) da \\(1\\).",
+        "id": "trigsub-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si la integral tiene \\(x\\) multiplicando a \\(\\sqrt{9-x^2}\\), ¿qué conviene hacer primero?",
+        "formula": "\\int x\\sqrt{9-x^2}\\,dx",
+        "options": [
+          "Sustitución simple \\(u=9-x^2\\).",
+          "Sustitución secante.",
+          "Fracciones parciales."
+        ],
+        "answer": "0",
+        "hint": "Observa la derivada del radicando.",
+        "explain": "La derivada interior aparece multiplicando, evitando trigonometría innecesaria.",
+        "id": "trigsub-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Elegí la identidad trigonométrica acorde al signo del radicando.",
+      "Incluí el diferencial trigonométrico completo.",
+      "Regresé a la variable original usando el triángulo rectángulo."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "improperint",
+    "title": "Integrales impropias: límites en intervalos infinitos o polos",
+    "subjectIds": [
+      "calculo-diferencial-integral",
+      "calculo-integral",
+      "probabilidad"
+    ],
+    "unitId": "cdi-4",
+    "unitTitle": "Métodos de integración",
+    "competency": "Evaluar convergencia y valor de integrales con límites infinitos o discontinuidades.",
+    "intro": "Una región infinita puede encerrar un área finita si decae suficientemente rápido.",
+    "basic": "Sustituye el infinito por una pared móvil, calcula el área finita y después aleja la pared.",
+    "idea": "Una integral impropia se define mediante un límite. En \\(\\int_1^\\infty x^{-p}\\,dx\\), el área converge a \\(1/(p-1)\\) solo cuando \\(p>1\\); diverge si \\(p\\le1\\).",
+    "simple": "Si una integral presenta una discontinuidad interior, divídela en dos límites independientes.",
+    "alternate": "Cuando no conoces la antiderivada, compara contra una función de convergencia conocida.",
+    "why": "Es la base de la transformada de Laplace, densidades de probabilidad y criterios de series.",
+    "formula": "\\int_1^\\infty \\frac{dx}{x^p}=\\frac{1}{p-1}\\quad(p>1)",
+    "conditions": "Cada extremo impropio exige su propio límite independiente; no combines dos infinitos en un único límite simétrico salvo valor principal explícito.",
+    "example": "Determina el valor de \\(\\int_0^\\infty e^{-2x}\\,dx\\).",
+    "exampleSteps": [
+      [
+        "Reemplaza el infinito",
+        "\\lim_{b\\to\\infty}\\int_0^b e^{-2x}\\,dx"
+      ],
+      [
+        "Integra en el tramo finito",
+        "\\lim_{b\\to\\infty}\\left[-\\frac12 e^{-2x}\\right]_0^b"
+      ],
+      [
+        "Toma el límite",
+        "\\lim_{b\\to\\infty}\\left(\\frac12-\\frac12 e^{-2b}\\right)=\\frac12"
+      ]
+    ],
+    "tag": "CDI · TEMA 4",
+    "duration": 9,
+    "program": "Integrales impropias",
+    "mistake": "Evaluar el teorema fundamental cruzando una asíntota vertical sin dividir el intervalo.",
+    "careerApplications": [
+      "Probabilidad: normalización de distribuciones continuas.",
+      "Ecuaciones diferenciales: existencia de la transformada de Laplace."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula el valor convergente de esta integral impropia.",
+        "formula": "\\int_1^\\infty \\frac{dx}{x^2}",
+        "answer": "1",
+        "hint": "Aplica la regla con \\(p=2\\).",
+        "explain": "\\(\\lim_{b\\to\\infty}(1-1/b)=1\\).",
+        "id": "improperint-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué ocurre con \\(\\int_1^\\infty \\frac{dx}{x}\\)?",
+        "formula": "\\int_1^\\infty \\frac{dx}{x}",
+        "options": [
+          "Diverge a infinito.",
+          "Converge a uno.",
+          "Converge a cero."
+        ],
+        "answer": "0",
+        "hint": "Evalúa el logaritmo natural cuando el límite superior crece sin cota.",
+        "explain": "\\(\\ln(b)\\to\\infty\\), por lo que diverge.",
+        "id": "improperint-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Evalúa la integral exponencial impropia.",
+        "formula": "\\int_0^\\infty 3e^{-3x}\\,dx",
+        "answer": "1",
+        "hint": "Representa el área total de una densidad exponencial.",
+        "explain": "\\([-e^{-3x}]_0^\\infty=0-(-1)=1\\).",
+        "id": "improperint-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué todos los extremos infinitos o polos interiores.",
+      "Reemplacé el punto problemático por un límite explícito.",
+      "Verifiqué que ambos lados converjan por separado."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "subspaces",
+    "title": "Subespacios, núcleo e imagen",
+    "subjectIds": [
+      "algebra-lineal"
+    ],
+    "unitId": "al-1",
+    "unitTitle": "Espacios vectoriales",
+    "competency": "Verificar subespacios vectoriales y relacionar dimensiones mediante el teorema del rango y la nulidad.",
+    "intro": "El núcleo dice qué se anula; la imagen dice qué es realmente alcanzable.",
+    "basic": "Un subespacio es una rebanada plana que siempre pasa por el origen: si sumas dos flechas dentro, no te sales.",
+    "idea": "Un subconjunto no vacío \\(W\\) es subespacio si contiene al cero y es cerrado bajo suma y producto escalar. Para toda matriz \\(A\\) de \\(m\\times n\\), la suma de rango y nulidad iguala el número de columnas \\(n\\).",
+    "simple": "El núcleo coincide con el conjunto solución del sistema homogéneo.",
+    "alternate": "El rango es la cantidad de pivotes en la forma escalonada.",
+    "why": "Describe grados de libertad, redundancia de datos y existencia de soluciones en sistemas lineales.",
+    "formula": "\\operatorname{rango}(A)+\\operatorname{nulidad}(A)=n",
+    "conditions": "La condición del vector cero es necesaria pero no suficiente: un conjunto debe ser cerrado ante combinaciones lineales.",
+    "example": "Una matriz de \\(3\\times5\\) tiene rango \\(3\\). ¿Cuál es la dimensión de su núcleo?",
+    "exampleSteps": [
+      [
+        "Identifica columnas",
+        "n=5"
+      ],
+      [
+        "Aplica rango más nulidad",
+        "3+\\operatorname{nulidad}(A)=5"
+      ],
+      [
+        "Despeja",
+        "\\operatorname{nulidad}(A)=2"
+      ]
+    ],
+    "tag": "ÁLGEBRA LINEAL · ESPACIOS",
+    "duration": 9,
+    "program": "Subespacios, núcleo e imagen",
+    "mistake": "Contar filas en lugar de columnas al aplicar el teorema de la dimensión.",
+    "careerApplications": [
+      "Computación: compresión y espacio nulo en visión artificial.",
+      "Control: controlabilidad e identificabilidad de sistemas."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si un subconjunto no contiene al vector cero, ¿puede ser subespacio?",
+        "formula": "",
+        "options": [
+          "No, jamás.",
+          "Sí, si es cerrado bajo suma.",
+          "Solo en dos dimensiones."
+        ],
+        "answer": "0",
+        "hint": "Multiplica cualquier vector por el escalar cero.",
+        "explain": "Todo subespacio debe contener necesariamente al origen.",
+        "id": "subspaces-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Una matriz \\(4\\times6\\) tiene nulidad \\(2\\). ¿Cuál es su rango?",
+        "formula": "\\operatorname{rango}=6-2",
+        "answer": "4",
+        "hint": "Resta la nulidad al número de columnas.",
+        "explain": "\\(6-2=4\\).",
+        "id": "subspaces-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué significa que \\(\\operatorname{nulidad}(A)=0\\)?",
+        "formula": "Ax=0\\Rightarrow x=0",
+        "options": [
+          "Las columnas son linealmente independientes.",
+          "El sistema siempre tiene infinitas soluciones.",
+          "La matriz debe ser nula."
+        ],
+        "answer": "0",
+        "hint": "El homogéneo solo admite la solución trivial.",
+        "explain": "La única combinación lineal que da cero es la de coeficientes nulos.",
+        "id": "subspaces-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué pertenencia del vector cero.",
+      "Comprobé cerradura bajo combinación lineal arbitraria.",
+      "Usé el número de columnas en el teorema rango-nulidad."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "changebasis",
+    "title": "Cambio de base: un mismo vector en dos miradas",
+    "subjectIds": [
+      "algebra-lineal"
+    ],
+    "unitId": "al-1",
+    "unitTitle": "Espacios vectoriales",
+    "competency": "Traducir coordenadas entre bases distintas y relacionar representaciones matriciales.",
+    "intro": "El vector no cambia cuando giras la cuadrícula; cambian sus coordenadas.",
+    "basic": "Describir la ubicación de un edificio usando calles diagonales en vez de norte-sur produce números distintos para el mismo lugar.",
+    "idea": "Si la matriz \\(P\\) contiene en sus columnas los vectores de la base nueva expresados en la base canónica, entonces \\([v]_{\\text{can}}=P[v]_B\\) y \\([v]_B=P^{-1}[v]_{\\text{can}}\\).",
+    "simple": "Dos matrices que representan el mismo operador en bases distintas son semejantes.",
+    "alternate": "Las matrices semejantes comparten traza, determinante y valores propios.",
+    "why": "Elegir la base propia convierte operadores acoplados en diagonales simples.",
+    "formula": "[v]_{\\text{can}}=P[v]_B,\\qquad [T]_B=P^{-1}[T]_{\\text{can}}P",
+    "conditions": "La matriz de transición es siempre invertible porque sus columnas forman una base.",
+    "example": "Con \\(B=\\{(1,1),(1,-1)\\}\\), halla las coordenadas de \\(v=(4,2)\\).",
+    "exampleSteps": [
+      [
+        "Plantea combinación",
+        "c_1(1,1)+c_2(1,-1)=(4,2)"
+      ],
+      [
+        "Sistema",
+        "c_1+c_2=4,\\quad c_1-c_2=2"
+      ],
+      [
+        "Resuelve",
+        "c_1=3,\\quad c_2=1"
+      ]
+    ],
+    "tag": "ÁLGEBRA LINEAL · BASES",
+    "duration": 8,
+    "program": "Cambio de base",
+    "mistake": "Multiplicar por la matriz de cambio de base en el sentido inverso al solicitado.",
+    "careerApplications": [
+      "Geomática: cambio entre marcos locales y globales.",
+      "Mecánica: ejes principales de inercia."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Si \\(P\\) tiene columnas \\((1,0)\\) y \\((1,1)\\), y \\([v]_B=(2,3)\\), halla la primera componente canónica.",
+        "formula": "v=2(1,0)+3(1,1)",
+        "answer": "5",
+        "hint": "Multiplica cada vector de la base por su coordenada.",
+        "explain": "\\(v=(5,3)\\), así que la primera componente es \\(5\\).",
+        "id": "changebasis-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Dos matrices semejantes \\(A\\) y \\(P^{-1}AP\\) siempre conservan:",
+        "formula": "B=P^{-1}AP",
+        "options": [
+          "Determinante, traza y valores propios.",
+          "Todas sus entradas individuales.",
+          "Los mismos vectores propios."
+        ],
+        "answer": "0",
+        "hint": "Son invariantes del operador lineal.",
+        "explain": "Cambiar de base no altera los invariantes espectrales ni la traza.",
+        "id": "changebasis-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Para la base \\(B=\\{(2,0),(0,3)\\}\\), suma las coordenadas de \\(v=(6,12)\\).",
+        "formula": "v=c_1(2,0)+c_2(0,3)",
+        "answer": "7",
+        "hint": "Divide cada entrada entre la escala de su eje.",
+        "explain": "\\(c_1=3\\) y \\(c_2=4\\); suman \\(7\\).",
+        "id": "changebasis-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Escribí la matriz cuyas columnas son los vectores de la base nueva.",
+      "Comprobé el sentido de la multiplicación probando con un vector de la base.",
+      "Verifiqué la reconstrucción lineal del vector."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "diagonalization",
+    "title": "Diagonalización y matrices simétricas",
+    "subjectIds": [
+      "algebra-lineal",
+      "ecuaciones-diferenciales"
+    ],
+    "unitId": "al-2",
+    "unitTitle": "Teoría espectral",
+    "competency": "Diagonalizar matrices y aprovechar el teorema espectral para matrices reales simétricas.",
+    "intro": "Una matriz diagonal permite calcular potencias mil en un parpadeo.",
+    "basic": "Si solo estiras a lo largo de los ejes, elevar a la quinta potencia es elevar cada número diagonal a la quinta.",
+    "idea": "Una matriz \\(n\\times n\\) es diagonalizable cuando posee \\(n\\) vectores propios linealmente independientes, cumpliendo \\(A=PDP^{-1}\\). Toda matriz real simétrica se diagonaliza ortogonalmente con valores propios reales.",
+    "simple": "Vectores propios de valores propios distintos son automáticamente linealmente independientes.",
+    "alternate": "En una matriz simétrica, vectores propios de valores distintos son además ortogonales.",
+    "why": "Simplifica potencias matriciales, exponenciales para sistemas de ecuaciones diferenciales y modos normales.",
+    "formula": "A=PDP^{-1}\\;\\Longrightarrow\\;A^k=PD^kP^{-1}",
+    "conditions": "La diagonalizabilidad exige que la multiplicidad geométrica iguale a la algebraica en cada valor propio.",
+    "example": "Si \\(D=\\operatorname{diag}(2,-1)\\), calcula la traza de \\(D^3\\).",
+    "exampleSteps": [
+      [
+        "Eleva la diagonal",
+        "D^3=\\operatorname{diag}(8,-1)"
+      ],
+      [
+        "Suma la diagonal",
+        "\\operatorname{tr}(D^3)=8+(-1)=7"
+      ],
+      [
+        "Interpreta",
+        "\\text{Igual a }\\lambda_1^3+\\lambda_2^3"
+      ]
+    ],
+    "tag": "ÁLGEBRA LINEAL · ESPECTRAL",
+    "duration": 9,
+    "program": "Diagonalización",
+    "mistake": "Creer que toda matriz cuadrada es diagonalizable sobre los reales.",
+    "careerApplications": [
+      "Mecánica: vibraciones de varios grados de libertad.",
+      "Computación: análisis de componentes principales."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Qué garantiza que una matriz real sea diagonalizable ortogonalmente?",
+        "formula": "A=A^T",
+        "options": [
+          "Ser simétrica.",
+          "Tener determinante distinto de cero.",
+          "Tener todos sus elementos positivos."
+        ],
+        "answer": "0",
+        "hint": "Recuerda el teorema espectral real.",
+        "explain": "Toda matriz real simétrica posee valores propios reales y una base ortonormal de vectores propios.",
+        "id": "diagonalization-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Si los valores propios de \\(A\\) son \\(3\\) y \\(5\\), ¿cuánto vale la traza de \\(A^2\\)?",
+        "formula": "\\lambda_1^2+\\lambda_2^2",
+        "answer": "34",
+        "hint": "Los valores propios de la matriz al cuadrado son los cuadrados.",
+        "explain": "\\(3^2+5^2=9+25=34\\).",
+        "id": "diagonalization-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Con esos mismos valores propios \\(3\\) y \\(5\\), calcula \\(\\det(A^2)\\).",
+        "formula": "\\det(A)^2",
+        "answer": "225",
+        "hint": "El determinante es el producto de los valores propios.",
+        "explain": "\\(\\det(A)=15\\), así que \\(\\det(A^2)=225\\).",
+        "id": "diagonalization-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué independencia lineal de los vectores propios.",
+      "Ordené las columnas de la matriz de paso igual que los valores en la diagonal.",
+      "Comprobé el producto matricial en un vector propio."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "gramschmidt",
+    "title": "Proceso de Gram-Schmidt: construir bases ortonormales",
+    "subjectIds": [
+      "algebra-lineal"
+    ],
+    "unitId": "al-2",
+    "unitTitle": "Teoría espectral",
+    "competency": "Ortogonalizar y normalizar un conjunto linealmente independiente.",
+    "intro": "Restar la sombra de un vector sobre los anteriores deja solo lo perpendicular.",
+    "basic": "Si dos flechas no son perpendiculares, quítale a la segunda la parte que apunta igual que la primera.",
+    "idea": "Dado un conjunto linealmente independiente, Gram-Schmidt construye secuencialmente vectores ortogonales restando las proyecciones sobre los ya obtenidos, y al final divide cada vector entre su norma.",
+    "simple": "Conviene normalizar hasta el final para evitar raíces en pasos intermedios.",
+    "alternate": "En cómputo numérico se usa Gram-Schmidt modificado por estabilidad.",
+    "why": "Da origen a la factorización QR usada en mínimos cuadrados y valores propios.",
+    "formula": "\\mathbf{u}_k=\\mathbf{v}_k-\\sum_{j=1}^{k-1}\\frac{\\mathbf{v}_k\\cdot\\mathbf{u}_j}{\\mathbf{u}_j\\cdot\\mathbf{u}_j}\\mathbf{u}_j",
+    "conditions": "Los vectores de entrada deben ser linealmente independientes; si uno resulta nulo, era combinación de los anteriores.",
+    "example": "Ortogonaliza \\(\\mathbf{v}_2=(2,3)\\) respecto a \\(\\mathbf{u}_1=(1,0)\\).",
+    "exampleSteps": [
+      [
+        "Calcula la proyección",
+        "\\frac{(2,3)\\cdot(1,0)}{(1,0)\\cdot(1,0)}(1,0)=(2,0)"
+      ],
+      [
+        "Resta la componente paralela",
+        "\\mathbf{u}_2=(2,3)-(2,0)=(0,3)"
+      ],
+      [
+        "Comprueba ortogonalidad",
+        "\\mathbf{u}_1\\cdot\\mathbf{u}_2=0"
+      ]
+    ],
+    "tag": "ÁLGEBRA LINEAL · ORTOGONALIDAD",
+    "duration": 8,
+    "program": "Gram-Schmidt",
+    "mistake": "Restar la proyección sobre un vector original no ortogonal en lugar del vector ya ortogonalizado.",
+    "careerApplications": [
+      "Análisis numérico: factorización QR y mínimos cuadrados.",
+      "Telecomunicaciones: constelaciones ortogonales de señales."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "¿Qué norma tiene todo vector de una base ortonormal?",
+        "formula": "\\|\\mathbf{e}_i\\|",
+        "answer": "1",
+        "hint": "Ortonormal combina ortogonal y unitario.",
+        "explain": "Cada vector se divide entre su longitud para tener norma uno.",
+        "id": "gramschmidt-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Halla la segunda componente de \\(\\mathbf{u}_2=\\mathbf{v}_2-\\operatorname{proy}_{\\mathbf{u}_1}\\mathbf{v}_2\\) con \\(\\mathbf{u}_1=(1,0)\\) y \\(\\mathbf{v}_2=(4,7)\\).",
+        "formula": "\\mathbf{u}_2=(4,7)-(4,0)",
+        "answer": "7",
+        "hint": "La proyección sobre el eje horizontal solo quita la primera componente.",
+        "explain": "\\(\\mathbf{u}_2=(0,7)\\).",
+        "id": "gramschmidt-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si durante Gram-Schmidt aparece un vector cero, ¿qué revela?",
+        "formula": "",
+        "options": [
+          "El conjunto original era linealmente dependiente.",
+          "La base ya está completa.",
+          "Hubo un error de signo obligatorio."
+        ],
+        "answer": "0",
+        "hint": "El vector ya pertenecía al subespacio previo.",
+        "explain": "Que el residuo sea nulo demuestra dependencia lineal.",
+        "id": "gramschmidt-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué que cada nuevo vector tenga producto punto cero con todos los anteriores.",
+      "Mantuve el orden secuencial de las proyecciones.",
+      "Normalicé cada vector al final dividiendo entre su norma."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "quadraticforms",
+    "title": "Formas cuadráticas y clasificación de extremos",
+    "subjectIds": [
+      "algebra-lineal",
+      "calculo-vectorial"
+    ],
+    "unitId": "al-2",
+    "unitTitle": "Teoría espectral",
+    "competency": "Representar una forma cuadrática con matriz simétrica y determinar si es definida positiva.",
+    "intro": "Los términos cruzados se reparten en mitades para leer la curvatura en cualquier dirección.",
+    "basic": "Un cuenco hacia arriba solo toma valores positivos fuera del origen; una silla de montar sube por un lado y baja por otro.",
+    "idea": "Toda forma cuadrática se escribe como \\(Q(\\mathbf{x})=\\mathbf{x}^T A\\mathbf{x}\\) con \\(A\\) simétrica. Es definida positiva si todos sus valores propios son positivos, lo cual en dos variables equivale a \\(a_{11}>0\\) y \\(\\det(A)>0\\).",
+    "simple": "En la matriz simétrica, el coeficiente del término cruzado se divide entre dos en las posiciones fuera de la diagonal.",
+    "alternate": "Es la misma prueba de la matriz hessiana para máximos y mínimos en varias variables.",
+    "why": "Conecta álgebra lineal con optimización multivariable, cónicas rotadas y energía elástica.",
+    "formula": "ax^2+bxy+cy^2=\\begin{pmatrix}x&y\\end{pmatrix}\\begin{pmatrix}a&b/2\\\\b/2&c\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}",
+    "conditions": "La matriz debe ser simétrica para leer correctamente sus valores propios y signos.",
+    "example": "Clasifica \\(Q(x,y)=2x^2+2xy+2y^2\\).",
+    "exampleSteps": [
+      [
+        "Arma la matriz simétrica",
+        "A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}"
+      ],
+      [
+        "Menores principales",
+        "a_{11}=2>0,\\quad \\det(A)=4-1=3>0"
+      ],
+      [
+        "Conclusión",
+        "\\text{Definida positiva}"
+      ]
+    ],
+    "tag": "ÁLGEBRA LINEAL · OPTIMIZACIÓN",
+    "duration": 8,
+    "program": "Formas cuadráticas",
+    "mistake": "Colocar el coeficiente completo del término cruzado fuera de la diagonal sin dividirlo entre dos.",
+    "careerApplications": [
+      "Civil: energía de deformación definida positiva en estructuras.",
+      "Industrial: prueba de segundo orden en optimización multivariable."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "En la matriz simétrica de \\(3x^2+8xy+5y^2\\), ¿qué número ocupa la entrada fuera de la diagonal?",
+        "formula": "a_{12}=a_{21}=\\frac{8}{2}",
+        "answer": "4",
+        "hint": "Divide el coeficiente cruzado entre dos.",
+        "explain": "\\(4xy+4yx=8xy\\), así que la entrada es \\(4\\).",
+        "id": "quadraticforms-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si los valores propios de una forma cuadrática son \\(2\\) y \\(-3\\), ¿cómo se clasifica?",
+        "formula": "",
+        "options": [
+          "Indefinida (punto silla).",
+          "Definida positiva.",
+          "Definida negativa."
+        ],
+        "answer": "0",
+        "hint": "Hay direcciones donde sube y otras donde baja.",
+        "explain": "Signos opuestos en los valores propios producen una forma indefinida.",
+        "id": "quadraticforms-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula el determinante de la matriz simétrica asociada a \\(4x^2+6xy+3y^2\\).",
+        "formula": "\\begin{vmatrix}4&3\\\\3&3\\end{vmatrix}",
+        "answer": "3",
+        "hint": "Divide el coeficiente cruzado entre dos antes de calcular el determinante.",
+        "explain": "\\(4\\cdot3-3\\cdot3=3\\).",
+        "id": "quadraticforms-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Dividí entre dos los coeficientes de términos cruzados.",
+      "Comprobé la simetría de la matriz asociada.",
+      "Aplicó correctamente el criterio de valores propios o menores principales."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "volumesrev",
+    "title": "Volúmenes de revolución: discos y arandelas",
+    "subjectIds": [
+      "calculo-integral",
+      "calculo-diferencial-integral"
+    ],
+    "unitId": "ci-1",
+    "unitTitle": "Aplicaciones de la integral",
+    "competency": "Calcular volúmenes de sólidos obtenidos al girar regiones planas alrededor de un eje.",
+    "intro": "Apilar monedas muy delgadas construye un sólido completo a partir de un área.",
+    "basic": "Si giras un triángulo alrededor de un cateto obtienes un cono; cada rebanada perpendicular al eje es un disco circular.",
+    "idea": "Al girar una región bajo \\(y=R(x)\\) alrededor del eje horizontal, cada disco tiene área \\(\\pi R(x)^2\\). Si existe un hueco interior de radio \\(r(x)\\), se integra la arandela \\(\\pi(R^2-r^2)\\).",
+    "simple": "La resta se hace entre los cuadrados de los radios, no el cuadrado de la resta.",
+    "alternate": "Cuando las rebanadas horizontales son más cómodas, considera el método de cascarones cilíndricos.",
+    "why": "Permite hallar volúmenes, masas y centroides de piezas torneadas o tanques simétricos.",
+    "formula": "V=\\pi\\int_a^b\\bigl(R(x)^2-r(x)^2\\bigr)\\,dx",
+    "conditions": "Los radios se miden perpendicularmente al eje de giro. Si el eje no es un eje coordenado, incluye el desplazamiento \\(|y-y_0|\\).",
+    "example": "Calcula el volumen de un cilindro generado por \\(y=2\\) en \\([0,5]\\).",
+    "exampleSteps": [
+      [
+        "Identifica el radio",
+        "R(x)=2"
+      ],
+      [
+        "Plantea el volumen",
+        "V=\\pi\\int_0^5 2^2\\,dx"
+      ],
+      [
+        "Evalúa",
+        "V=20\\pi"
+      ]
+    ],
+    "tag": "CÁLCULO INTEGRAL · APLICACIONES",
+    "duration": 9,
+    "program": "Volúmenes de revolución",
+    "mistake": "Elevar al cuadrado la diferencia de los radios en vez de restar los cuadrados.",
+    "careerApplications": [
+      "Mecánica: capacidad y volumen de recipientes axiales.",
+      "Civil: volumen de excavaciones cónicas o domos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Al girar \\(y=\\sqrt{x}\\) sobre \\([0,4]\\) en torno al eje horizontal, calcula \\(V/\\pi\\).",
+        "formula": "\\int_0^4 (\\sqrt{x})^2\\,dx",
+        "answer": "8",
+        "hint": "La raíz al cuadrado deja simplemente la variable.",
+        "explain": "\\(\\int_0^4 x\\,dx=[x^2/2]_0^4=8\\).",
+        "id": "volumesrev-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si existe un hueco interior al girar una región, ¿qué expresión da el área transversal de la arandela?",
+        "formula": "",
+        "options": [
+          "\\(\\pi(R^2-r^2)\\)",
+          "\\(\\pi(R-r)^2\\)",
+          "\\(2\\pi(R-r)\\)"
+        ],
+        "answer": "0",
+        "hint": "Resta el área del disco interior al exterior.",
+        "explain": "Es la diferencia entre las áreas de dos círculos concéntricos.",
+        "id": "volumesrev-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Para un cono de radio \\(3\\) y altura \\(6\\), calcula \\(V/\\pi\\).",
+        "formula": "\\frac{1}{3}r^2h",
+        "answer": "18",
+        "hint": "Un tercio del área base por la altura.",
+        "explain": "\\(\\frac{1}{3}(9)(6)=18\\).",
+        "id": "volumesrev-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Dibujé la región y señalé el eje de giro.",
+      "Medí radio exterior e interior como distancias no negativas.",
+      "Resté los cuadrados en lugar de cuadrar la resta."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "arclength",
+    "title": "Longitud de arco y área superficial de revolución",
+    "subjectIds": [
+      "calculo-integral"
+    ],
+    "unitId": "ci-1",
+    "unitTitle": "Aplicaciones de la integral",
+    "competency": "Calcular longitudes de gráficas suaves aplicando el elemento diferencial de arco.",
+    "intro": "Aproximar una curva por pequeños segmentos rectos conduce directo a Pitágoras.",
+    "basic": "Si avanzas un paso pequeño a la derecha y subes un poco, el largo del tramo sigue la hipotenusa.",
+    "idea": "Para una gráfica derivable \\(y=f(x)\\) sobre \\([a,b]\\), el diferencial de arco es \\(ds=\\sqrt{1+(f\\prime(x))^2}\\,dx\\). Integrarlo entrega la longitud exacta de la curva.",
+    "simple": "En una recta de pendiente constante la raíz sale de la integral.",
+    "alternate": "Al girar la curva alrededor del eje horizontal, cada tira superficial tiene área de un tronco cono elemental.",
+    "why": "Es esencial para diseñar cables, carreteras curvas, perfilado de alas y ductos.",
+    "formula": "L=\\int_a^b\\sqrt{1+\\bigl(f\\prime(x)\\bigr)^2}\\,dx",
+    "conditions": "Se exige que \\(f\\prime\\) sea continua en \\([a,b]\\) para que la integral ordinaria esté bien definida.",
+    "example": "Calcula la longitud de \\(y=2x+1\\) entre \\(x=0\\) y \\(x=3\\).",
+    "exampleSteps": [
+      [
+        "Calcula la derivada",
+        "f\\prime(x)=2"
+      ],
+      [
+        "Forma el integrando",
+        "\\sqrt{1+2^2}=\\sqrt{5}"
+      ],
+      [
+        "Integra",
+        "L=3\\sqrt{5}"
+      ]
+    ],
+    "tag": "CÁLCULO INTEGRAL · APLICACIONES",
+    "duration": 8,
+    "program": "Longitud de arco",
+    "mistake": "Olvidar el término uno o el cuadrado de la derivada dentro de la raíz.",
+    "careerApplications": [
+      "Civil: longitud real de cables catenarios y caminos curvos.",
+      "Aeroespacial: perímetro de perfiles aerodinámicos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula la longitud del segmento \\(y=\\frac{3}{4}x+1\\) entre \\(x=0\\) y \\(x=4\\).",
+        "formula": "\\int_0^4\\sqrt{1+(3/4)^2}\\,dx",
+        "answer": "5",
+        "hint": "La raíz de uno más nueve dieciseisavos es cinco cuartos.",
+        "explain": "\\(\\frac{5}{4}\\cdot4=5\\).",
+        "id": "arclength-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la longitud de \\(y=5\\) entre \\(x=2\\) y \\(x=9\\).",
+        "formula": "\\int_2^9\\sqrt{1+0}\\,dx",
+        "answer": "7",
+        "hint": "Es una recta horizontal.",
+        "explain": "La longitud coincide con la diferencia de abscisas: siete.",
+        "id": "arclength-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué teorema justifica usar \\(\\sqrt{dx^2+dy^2}\\) como elemento de arco?",
+        "formula": "",
+        "options": [
+          "Teorema de Pitágoras",
+          "Regla de L’Hôpital",
+          "Teorema del binomio"
+        ],
+        "answer": "0",
+        "hint": "Un segmento infinitesimal forma un triángulo rectángulo con sus proyecciones.",
+        "explain": "Cada pequeño tramo se aproxima por la hipotenusa de sus desplazamientos.",
+        "id": "arclength-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Calculé correctamente la derivada y la elevé al cuadrado.",
+      "Sumé uno antes de sacar la raíz.",
+      "Comprobé que el resultado sea mayor o igual que la distancia en línea recta entre extremos."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "seriestests",
+    "title": "Criterios de convergencia para series infinitas",
+    "subjectIds": [
+      "calculo-integral"
+    ],
+    "unitId": "ci-2",
+    "unitTitle": "Sucesiones y series",
+    "competency": "Decidir convergencia o divergencia con el criterio de la divergencia, razón y series p.",
+    "intro": "Que los términos se acerquen a cero no basta para que la suma infinita sea finita.",
+    "basic": "La serie armónica suma términos cada vez más pequeños, pero aun así crece sin límite.",
+    "idea": "El criterio del término n-ésimo solo prueba divergencia cuando \\(\\lim a_n\\ne0\\). Las series tipo \\(p\\) convergen si \\(p>1\\). El criterio de la razón evalúa \\(L=\\lim|a_{n+1}/a_n|\\): converge si \\(L<1\\), diverge si \\(L>1\\) y no concluye si \\(L=1\\).",
+    "simple": "Usa la razón cuando aparezcan factoriales o potencias; usa comparación para cocientes algebraicos.",
+    "alternate": "Si una serie converge en valor absoluto, entonces converge normalmente.",
+    "why": "Determina el dominio real de validez de las series de potencias y soluciones de ecuaciones diferenciales.",
+    "formula": "L=\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|:\\quad L<1\\ \\text{converge},\\quad L>1\\ \\text{diverge}",
+    "conditions": "Nunca concluyas convergencia solo porque el término general tienda a cero; tampoco decidas con el criterio de la razón cuando el límite da exactamente uno.",
+    "example": "Aplica el criterio de la razón a \\(\\sum \\frac{n}{2^n}\\).",
+    "exampleSteps": [
+      [
+        "Forma el cociente",
+        "\\frac{a_{n+1}}{a_n}=\\frac{n+1}{2n}"
+      ],
+      [
+        "Toma el límite",
+        "L=\\lim_{n\\to\\infty}\\frac{n+1}{2n}=\\frac{1}{2}"
+      ],
+      [
+        "Concluye",
+        "L<1\\Longrightarrow\\text{converge}"
+      ]
+    ],
+    "tag": "CÁLCULO INTEGRAL · SERIES",
+    "duration": 9,
+    "program": "Criterios de convergencia",
+    "mistake": "Afirmar que una serie converge porque su término general tiende a cero.",
+    "careerApplications": [
+      "Análisis numérico: truncamiento confiable de series infinitas.",
+      "Telecomunicaciones: estabilidad de filtros digitales."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "¿Qué puedes concluir de la serie \\(\\sum \\frac{1}{n}\\)?",
+        "formula": "\\sum_{n=1}^{\\infty}\\frac{1}{n}",
+        "options": [
+          "Diverge aunque su término tienda a cero.",
+          "Converge a uno.",
+          "Converge por el criterio de la razón."
+        ],
+        "answer": "0",
+        "hint": "Es la serie armónica con exponente igual a uno.",
+        "explain": "Toda serie p con exponente menor o igual a uno diverge.",
+        "id": "seriestests-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula el límite \\(L\\) del criterio de la razón para \\(\\sum \\frac{3^n}{n!}\\).",
+        "formula": "L=\\lim_{n\\to\\infty}\\frac{3}{n+1}",
+        "answer": "0",
+        "hint": "El factorial crece mucho más rápido que la exponencial.",
+        "explain": "\\(\\lim_{n\\to\\infty}\\frac{3}{n+1}=0<1\\), luego converge.",
+        "id": "seriestests-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si el criterio de la razón devuelve exactamente uno, ¿qué concluyes?",
+        "formula": "L=1",
+        "options": [
+          "El criterio no es concluyente.",
+          "La serie converge condicionalmente.",
+          "La serie diverge siempre."
+        ],
+        "answer": "0",
+        "hint": "Compara la serie armónica con la serie de inversos cuadrados.",
+        "explain": "Ambas dan límite uno y tienen comportamientos opuestos.",
+        "id": "seriestests-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Probé primero la divergencia del término general.",
+      "Elegí el criterio adecuado a la forma algebraica.",
+      "Recordé que el caso límite igual a uno exige otro método."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "taylorseries",
+    "title": "Polinomios y series de Taylor y Maclaurin",
+    "subjectIds": [
+      "calculo-integral",
+      "analisis-numerico"
+    ],
+    "unitId": "ci-2",
+    "unitTitle": "Sucesiones y series",
+    "competency": "Construir polinomios de Taylor para aproximar funciones suaves y acotar el error.",
+    "intro": "Igualar la altura, la pendiente y la curvatura crea un doble polinómico extraordinariamente fiel.",
+    "basic": "La recta tangente imita la función usando una derivada; una parábola añade la curvatura para seguirla mucho más lejos.",
+    "idea": "El polinomio de Taylor de grado \\(n\\) centrado en \\(a\\) ajusta las derivadas hasta el orden \\(n\\) usando los factores \\(1/k!\\). Cuando \\(a=0\\) se llama polinomio de Maclaurin.",
+    "simple": "Los desarrollos clásicos de exponencial, seno y coseno convergen en toda la recta real.",
+    "alternate": "El residuo de Lagrange acota el error máximo usando la derivada siguiente.",
+    "why": "Es la herramienta base de calculadoras científicas, linealizaciones y esquemas numéricos.",
+    "formula": "P_n(x)=\\sum_{k=0}^{n}\\frac{f^{(k)}(a)}{k!}(x-a)^k",
+    "conditions": "La función debe poseer derivadas hasta el orden requerido cerca del centro. La aproximación es más precisa cerca del centro.",
+    "example": "Construye \\(P_2(x)\\) de Maclaurin para \\(e^x\\).",
+    "exampleSteps": [
+      [
+        "Derivadas en cero",
+        "f(0)=f\\prime(0)=f\\prime\\prime(0)=1"
+      ],
+      [
+        "Arma el polinomio",
+        "P_2(x)=1+x+\\frac{x^2}{2}"
+      ],
+      [
+        "Evalúa en 0.2",
+        "P_2(0.2)=1.22"
+      ]
+    ],
+    "tag": "CÁLCULO INTEGRAL · SERIES",
+    "duration": 9,
+    "program": "Taylor y Maclaurin",
+    "mistake": "Omitir el factorial del denominador en los términos de orden dos o superior.",
+    "careerApplications": [
+      "Análisis numérico: derivación de diferencias finitas.",
+      "Física: aproximación de ángulo pequeño y potencial efectivo."
+    ],
+    "questions": [
+      {
+        "type": "expr",
+        "prompt": "Escribe el polinomio de Maclaurin de grado dos de \\(e^x\\).",
+        "formula": "P_2(x)=1+x+\\frac{x^2}{2!}",
+        "answer": "1+x+x^2/2",
+        "hint": "Recuerda dividir el término cuadrático entre dos.",
+        "explain": "\\(1+x+x^2/2\\) ajusta función, primera y segunda derivadas en cero.",
+        "id": "taylorseries-1"
+      },
+      {
+        "type": "expr",
+        "prompt": "Escribe el polinomio de Maclaurin de grado tres de \\(\\sin(x)\\).",
+        "formula": "P_3(x)=x-\\frac{x^3}{3!}",
+        "answer": "x-x^3/6",
+        "hint": "Solo aparecen potencias impares con signos alternos.",
+        "explain": "\\(x-x^3/6\\), porque tres factorial es seis.",
+        "id": "taylorseries-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Aproxima \\(e^{0.1}\\) con \\(P_2(x)=1+x+x^2/2\\).",
+        "formula": "P_2(0.1)",
+        "answer": "1.105",
+        "hint": "Evalúa cada término en una décima.",
+        "explain": "\\(1+0.1+0.005=1.105\\), muy cercano al valor real.",
+        "id": "taylorseries-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Evalué las derivadas exactamente en el centro indicado.",
+      "Incluí el factorial correspondiente en cada término.",
+      "Estimé la magnitud del error al evaluar lejos del centro."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "vectorcurves",
+    "title": "Curvas vectoriales, velocidad y curvatura",
+    "subjectIds": [
+      "calculo-vectorial"
+    ],
+    "unitId": "cv-1",
+    "unitTitle": "Funciones vectoriales",
+    "competency": "Derivar funciones vectoriales y calcular velocidad, aceleración y curvatura.",
+    "intro": "La derivada de la posición apunta a la tangente; su cambio de dirección mide cuánto gira la curva.",
+    "basic": "Un auto puede mantener la misma rapidez y aun así sentir aceleración al doblar en una curva.",
+    "idea": "Dada \\(\\mathbf{r}(t)\\), la velocidad es \\(\\mathbf{v}=\\mathbf{r}\\prime(t)\\) y la aceleración es \\(\\mathbf{a}=\\mathbf{r}\\prime\\prime(t)\\). La curvatura \\(\\kappa=\\|\\mathbf{v}\\times\\mathbf{a}\\|/\\|\\mathbf{v}\\|^3\\) mide la rapidez de giro por unidad de longitud.",
+    "simple": "Para una circunferencia de radio constante, la curvatura es exactamente su recíproco.",
+    "alternate": "En una recta la curvatura es idénticamente cero.",
+    "why": "Describe trayectorias orbitales, trazado carretero y aceleración centrípeta.",
+    "formula": "\\kappa(t)=\\frac{\\|\\mathbf{r}\\prime(t)\\times\\mathbf{r}\\prime\\prime(t)\\|}{\\|\\mathbf{r}\\prime(t)\\|^3}",
+    "conditions": "Requiere rapidez distinta de cero para definir el vector tangente unitario y la curvatura.",
+    "example": "Halla la curvatura de la circunferencia \\(\\mathbf{r}(t)=(2\\cos t,2\\sin t,0)\\).",
+    "exampleSteps": [
+      [
+        "Derivadas",
+        "\\|\\mathbf{v}\\|=2,\\quad \\|\\mathbf{a}\\|=2"
+      ],
+      [
+        "Producto cruz perpendicular",
+        "\\|\\mathbf{v}\\times\\mathbf{a}\\|=4"
+      ],
+      [
+        "Cociente",
+        "\\kappa=\\frac{4}{2^3}=\\frac12"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · CURVAS",
+    "duration": 9,
+    "program": "Curvas vectoriales",
+    "mistake": "Confundir rapidez (escalar) con velocidad (vector).",
+    "careerApplications": [
+      "Aeroespacial: maniobras de giro y aceleración normal.",
+      "Civil: curvas de transición en diseño geométrico vial."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "¿Cuál es la curvatura de una circunferencia de radio \\(5\\,\\mathrm{m}\\)?",
+        "formula": "\\kappa=\\frac{1}{R}",
+        "answer": "0.2",
+        "hint": "Divide uno entre el radio.",
+        "explain": "\\(\\kappa=1/5=0.2\\,\\mathrm{m^{-1}}\\).",
+        "id": "vectorcurves-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Para \\(\\mathbf{r}(t)=(3t,4t,12)\\), calcula la rapidez \\(\\|\\mathbf{r}\\prime(t)\\|\\).",
+        "formula": "\\mathbf{v}=(3,4,0)",
+        "answer": "5",
+        "hint": "La componente constante tiene derivada cero.",
+        "explain": "\\(\\sqrt{3^2+4^2+0^2}=5\\).",
+        "id": "vectorcurves-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si la rapidez de una partícula es constante, ¿cómo son velocidad y aceleración?",
+        "formula": "\\frac{d}{dt}(\\mathbf{v}\\cdot\\mathbf{v})=0",
+        "options": [
+          "Ortogonales",
+          "Paralelas siempre",
+          "Ambas nulas siempre"
+        ],
+        "answer": "0",
+        "hint": "Deriva el producto punto de la velocidad consigo misma.",
+        "explain": "\\(2\\mathbf{v}\\cdot\\mathbf{a}=0\\) implica ortogonalidad.",
+        "id": "vectorcurves-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Derivé cada componente respecto al parámetro.",
+      "Distinguí entre vector velocidad y escalar rapidez.",
+      "Comprobé el exponente tres en el denominador de la curvatura."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "partialderivs",
+    "title": "Derivadas parciales y plano tangente",
+    "subjectIds": [
+      "calculo-vectorial"
+    ],
+    "unitId": "cv-2",
+    "unitTitle": "Diferenciación multivariable",
+    "competency": "Calcular derivadas parciales y construir la aproximación lineal en una superficie.",
+    "intro": "Para estudiar una montaña, mide primero la inclinación al norte y luego al este.",
+    "basic": "Mientras caminas exactamente hacia el este, la coordenada norte no cambia y se comporta como un número fijo.",
+    "idea": "La derivada parcial respecto a una variable mantiene constantes las demás. Cuando las parciales son continuas, la superficie es diferenciable y admite un plano tangente que ofrece la mejor aproximación lineal local.",
+    "simple": "Con el plano tangente puedes estimar cambios pequeños sin evaluar toda la función.",
+    "alternate": "En derivadas mixtas de funciones suficientemente suaves no importa el orden de derivación.",
+    "why": "Sustenta el gradiente, la linealización, la propagación de errores y las ecuaciones en derivadas parciales.",
+    "formula": "z-z_0=f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0)",
+    "conditions": "La mera existencia de parciales no garantiza diferenciabilidad; la continuidad de las parciales sí es condición suficiente.",
+    "example": "Halla el plano tangente de \\(f(x,y)=x^2+y^2\\) en \\((1,2)\\).",
+    "exampleSteps": [
+      [
+        "Calcula parciales",
+        "f_x=2x=2,\\quad f_y=2y=4"
+      ],
+      [
+        "Altura base",
+        "f(1,2)=5"
+      ],
+      [
+        "Ecuación del plano",
+        "z-5=2(x-1)+4(y-2)"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · PARCIALES",
+    "duration": 8,
+    "program": "Derivadas parciales",
+    "mistake": "Derivar la variable que debía mantenerse constante durante la parcial.",
+    "careerApplications": [
+      "Termodinámica: derivadas parciales entre presión, volumen y temperatura.",
+      "Geofísica: pendientes direccionales en superficies topográficas."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Para \\(f(x,y)=x^2y+3y\\), calcula \\(f_x(2,5)\\).",
+        "formula": "f_x=2xy",
+        "answer": "20",
+        "hint": "Trata la segunda variable como constante.",
+        "explain": "\\(2(2)(5)=20\\).",
+        "id": "partialderivs-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Para la misma función, calcula \\(f_y(2,5)\\).",
+        "formula": "f_y=x^2+3",
+        "answer": "7",
+        "hint": "Ahora la primera variable permanece fija.",
+        "explain": "\\(2^2+3=7\\).",
+        "id": "partialderivs-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si \\(f\\) tiene segundas derivadas parciales continuas, ¿qué afirma el teorema de Clairaut?",
+        "formula": "f_{xy}=f_{yx}",
+        "options": [
+          "Las derivadas mixtas coinciden.",
+          "Las parciales son siempre nulas.",
+          "La función es lineal."
+        ],
+        "answer": "0",
+        "hint": "Compara los dos órdenes de derivación.",
+        "explain": "La continuidad de las derivadas mixtas garantiza que el orden no altera el resultado.",
+        "id": "partialderivs-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Mantuve constantes las variables no derivadas.",
+      "Calculé correctamente la altura en el punto de tangencia.",
+      "Separé claramente el incremento en cada dirección."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "multichain",
+    "title": "Regla de la cadena en varias variables",
+    "subjectIds": [
+      "calculo-vectorial"
+    ],
+    "unitId": "cv-2",
+    "unitTitle": "Diferenciación multivariable",
+    "competency": "Derivar funciones compuestas sumando contribuciones por cada ruta del diagrama de árbol.",
+    "intro": "Cuando varias rutas llevan a una misma salida, el cambio total es la suma de todas las rutas.",
+    "basic": "Si la temperatura cambia con el lugar y un dron mueve sus dos coordenadas, el cambio que siente depende tanto de avanzar al este como al norte.",
+    "idea": "Para \\(z=f(x(t),y(t))\\), la derivada total respecto al tiempo suma el producto de cada parcial por la velocidad de su coordenada; es decir, el producto punto del gradiente con la velocidad.",
+    "simple": "Dibuja el diagrama de árbol para no olvidar ninguna rama.",
+    "alternate": "Es la expresión exacta que transforma derivadas entre cartesianas y polares.",
+    "why": "Es indispensable en mecánica de fluidos, termodinámica y retropropagación en aprendizaje automático.",
+    "formula": "\\frac{dz}{dt}=\\frac{\\partial f}{\\partial x}\\frac{dx}{dt}+\\frac{\\partial f}{\\partial y}\\frac{dy}{dt}=\\nabla f\\cdot\\mathbf{r}\\prime(t)",
+    "conditions": "Requiere diferenciabilidad de \\(f\\) y derivabilidad de las trayectorias intermedias.",
+    "example": "Si \\(z=x^2y\\), \\(x=t\\) y \\(y=t^2\\), halla \\(dz/dt\\) en \\(t=1\\).",
+    "exampleSteps": [
+      [
+        "Parciales",
+        "z_x=2xy,\\quad z_y=x^2"
+      ],
+      [
+        "Derivadas de la ruta",
+        "x\\prime=1,\\quad y\\prime=2t"
+      ],
+      [
+        "Evalúa en uno",
+        "2(1)(1)(1)+1(2)=4"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · CADENA",
+    "duration": 8,
+    "program": "Cadena multivariable",
+    "mistake": "Omitir alguna de las rutas intermedias cuando una variable aparece en varios argumentos.",
+    "careerApplications": [
+      "Computación: retropropagación de gradientes en redes neuronales.",
+      "Mecánica: derivada material de temperatura o presión."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Si \\(f(x,y)=x+y^2\\) con \\(x=2t\\) y \\(y=3t\\), calcula \\(df/dt\\) en \\(t=1\\).",
+        "formula": "1(2)+2y(3)",
+        "answer": "20",
+        "hint": "Evaluando en uno se obtiene la segunda variable igual a tres.",
+        "explain": "\\(1\\cdot2+2(3)\\cdot3=20\\).",
+        "id": "multichain-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si una partícula se mueve perpendicularmente al gradiente, ¿cuánto vale \\(df/dt\\)?",
+        "formula": "\\nabla f\\cdot\\mathbf{r}\\prime=0",
+        "options": [
+          "Cero",
+          "Uno",
+          "La norma del gradiente"
+        ],
+        "answer": "0",
+        "hint": "Recuerda que la partícula sigue una curva de nivel.",
+        "explain": "El producto punto de dos vectores perpendiculares es nulo.",
+        "id": "multichain-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Si \\(z=xy\\), \\(x=t+1\\) y \\(y=2t\\), evalúa \\(dz/dt\\) en \\(t=2\\).",
+        "formula": "y(1)+x(2)",
+        "answer": "10",
+        "hint": "En dos se tiene la primera igual a tres y la segunda a cuatro.",
+        "explain": "\\(4\\cdot1+3\\cdot2=10\\).",
+        "id": "multichain-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué todas las ramas del diagrama de árbol.",
+      "Evalué las parciales en el punto correspondiente al parámetro.",
+      "Sumé todas las contribuciones antes de simplificar."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "lagrange",
+    "title": "Multiplicadores de Lagrange: optimizar con restricciones",
+    "subjectIds": [
+      "calculo-vectorial"
+    ],
+    "unitId": "cv-2",
+    "unitTitle": "Diferenciación multivariable",
+    "competency": "Plantear y resolver extremos condicionados cuando los gradientes se vuelven paralelos.",
+    "intro": "El mejor punto sobre una cerca ocurre justo cuando la curva de nivel apenas besa la cerca.",
+    "basic": "Si pudieras moverte a lo largo de la cerca y subir de altura, aún no estarías en la cima.",
+    "idea": "Para optimizar \\(f\\) sujeto a \\(g=c\\), en un óptimo interior regular se cumple \\(\\nabla f=\\lambda\\nabla g\\) junto con la restricción \\(g=c\\). El escalar \\(\\lambda\\) mide la sensibilidad del óptimo al relajar la restricción.",
+    "simple": "Los candidatos incluyen también puntos donde el gradiente de la restricción se anula.",
+    "alternate": "Siempre compara el valor de la función objetivo en todos los candidatos para separar máximo de mínimo.",
+    "why": "Resuelve problemas de costo mínimo, geometría óptima y asignación de recursos con restricciones.",
+    "formula": "\\nabla f(x,y)=\\lambda\\nabla g(x,y),\\qquad g(x,y)=c",
+    "conditions": "Requiere que \\(\\nabla g\\ne\\mathbf{0}\\) en la curva restricción para garantizar el paralelismo.",
+    "example": "Maximiza \\(xy\\) sujeto a \\(x+y=10\\).",
+    "exampleSteps": [
+      [
+        "Gradientes paralelos",
+        "(y,x)=\\lambda(1,1)\\Rightarrow x=y"
+      ],
+      [
+        "Usa la restricción",
+        "2x=10\\Rightarrow x=y=5"
+      ],
+      [
+        "Evalúa objetivo",
+        "f(5,5)=25"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · OPTIMIZACIÓN",
+    "duration": 9,
+    "program": "Multiplicadores de Lagrange",
+    "mistake": "Olvidar incluir la ecuación de restricción o asumir que un único punto crítico es automáticamente máximo.",
+    "careerApplications": [
+      "Industrial: asignación óptima de presupuesto entre recursos.",
+      "Aeroespacial: minimización de masa sujeta a resistencia."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Minimiza \\(x^2+y^2\\) sujeto a \\(x+y=6\\).",
+        "formula": "(2x,2y)=\\lambda(1,1)",
+        "answer": "18",
+        "hint": "Por simetría ambas coordenadas coinciden.",
+        "explain": "En \\((3,3)\\) se alcanza el mínimo \\(3^2+3^2=18\\).",
+        "id": "lagrange-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Geométricamente, ¿qué significa la ecuación de Lagrange?",
+        "formula": "\\nabla f=\\lambda\\nabla g",
+        "options": [
+          "Las curvas de nivel y la restricción son tangentes.",
+          "El gradiente objetivo siempre es cero.",
+          "La restricción es una recta."
+        ],
+        "answer": "0",
+        "hint": "Dos curvas con normales paralelas comparten tangente.",
+        "explain": "Gradientes paralelos equivalen a tangencia entre la curva de nivel y la frontera.",
+        "id": "lagrange-2"
+      },
+      {
+        "type": "number",
+        "prompt": "En \\(f=x^2+y^2\\) sujeto a \\(x+y=6\\), ¿cuánto vale el multiplicador \\(\\lambda\\)?",
+        "formula": "2x=\\lambda",
+        "answer": "6",
+        "hint": "Usa el punto óptimo hallado.",
+        "explain": "Con \\(x=3\\), \\(\\lambda=2(3)=6\\).",
+        "id": "lagrange-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Escribí las ecuaciones de gradiente junto con la restricción.",
+      "Revisé casos donde el gradiente de la restricción pudiera anularse.",
+      "Comparé todos los candidatos para clasificar máximo y mínimo."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "tripleint",
+    "title": "Integrales triples y cambio de variables con jacobiano",
+    "subjectIds": [
+      "calculo-vectorial"
+    ],
+    "unitId": "cv-3",
+    "unitTitle": "Integración múltiple",
+    "competency": "Configurar integrales triples y aplicar el factor jacobiano en coordenadas cilíndricas y esféricas.",
+    "intro": "Sumar densidad sobre un sólido tridimensional convierte un cuerpo irregular en su masa exacta.",
+    "basic": "Un pequeño cubo se deforma en coordenadas curvas; el jacobiano corrige exactamente cuánto creció o se encogió su volumen.",
+    "idea": "El teorema de Fubini permite evaluar una integral triple como tres integrales iteradas. Al cambiar coordenadas se multiplica siempre por el valor absoluto del determinante jacobiano: \\(r\\) en cilíndricas y \\(\\rho^2\\sin\\varphi\\) en esféricas.",
+    "simple": "Con integrando igual a uno, la integral triple devuelve directamente el volumen del sólido.",
+    "alternate": "Revisa primero qué proyección plana es más simple antes de elegir el orden de integración.",
+    "why": "Es esencial para masas, centros de gravedad, momentos de inercia y cargas volumétricas.",
+    "formula": "dV_{\\text{cil}}=r\\,dr\\,d\\theta\\,dz,\\qquad dV_{\\text{esf}}=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta",
+    "conditions": "El factor jacobiano se incluye siempre en valor absoluto para preservar orientación positiva del volumen.",
+    "example": "Calcula el volumen de un cilindro de radio \\(2\\) y altura \\(5\\) en cilíndricas.",
+    "exampleSteps": [
+      [
+        "Límites del sólido",
+        "0\\le\\theta\\le2\\pi,\\quad 0\\le r\\le2,\\quad 0\\le z\\le5"
+      ],
+      [
+        "Integra con jacobiano",
+        "\\int_0^{2\\pi}\\int_0^2\\int_0^5 r\\,dz\\,dr\\,d\\theta"
+      ],
+      [
+        "Resultado",
+        "2\\pi\\cdot2\\cdot5=20\\pi"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · INTEGRALES",
+    "duration": 9,
+    "program": "Integrales triples",
+    "mistake": "Olvidar el factor seno del ángulo polar en coordenadas esféricas.",
+    "careerApplications": [
+      "Mecánica: momentos de inercia de rotores y volantes.",
+      "Petrolera: volumen poroso y masa de fluido en yacimientos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Evalúa \\(\\int_0^2\\int_0^3\\int_0^4 1\\,dz\\,dy\\,dx\\).",
+        "formula": "V=2\\cdot3\\cdot4",
+        "answer": "24",
+        "hint": "Representa el volumen de una caja rectangular.",
+        "explain": "\\(2\\cdot3\\cdot4=24\\).",
+        "id": "tripleint-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Cuál es el factor jacobiano de coordenadas esféricas?",
+        "formula": "dV_{\\text{esf}}",
+        "options": [
+          "\\(\\rho^2\\sin\\varphi\\)",
+          "\\(\\rho\\cos\\varphi\\)",
+          "\\(r\\)"
+        ],
+        "answer": "0",
+        "hint": "Combina dos longitudes radiales y la proyección horizontal.",
+        "explain": "El volumen elemental es \\(\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta\\).",
+        "id": "tripleint-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la masa de un cubo de lado \\(2\\) con densidad constante \\(3\\).",
+        "formula": "m=\\iiint 3\\,dV",
+        "answer": "24",
+        "hint": "Multiplica densidad constante por volumen.",
+        "explain": "\\(3\\cdot2^3=24\\).",
+        "id": "tripleint-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué los límites de cada variable según la geometría del sólido.",
+      "Incluí el valor absoluto del jacobiano.",
+      "Comprobé el signo y las unidades de la magnitud calculada."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "greentheorem",
+    "title": "Teorema de Green: la frontera lee el interior",
+    "subjectIds": [
+      "calculo-vectorial"
+    ],
+    "unitId": "cv-4",
+    "unitTitle": "Teoremas integrales",
+    "competency": "Transformar integrales de línea cerradas en el plano en integrales dobles sobre la región.",
+    "intro": "La rotación total dentro de una región se asoma exactamente como circulación en su borde.",
+    "basic": "Los remolinos vecinos se cancelan en las paredes internas; solo sobreviven las flechas de la orilla.",
+    "idea": "Si \\(C\\) es una curva cerrada simple orientada positivamente que encierra a \\(D\\) y el campo tiene parciales continuas en \\(D\\), la circulación equivale a la integral doble de \\(Q_x-P_y\\).",
+    "simple": "Si el rotacional bidimensional vale cero en toda la región simplemente conexa, la circulación cerrada se anula.",
+    "alternate": "Permite calcular áreas integrando alrededor del perímetro.",
+    "why": "Es la versión plana de Stokes y simplifica integrales de línea complicadas.",
+    "formula": "\\oint_C(P\\,dx+Q\\,dy)=\\iint_D\\left(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\right)dA",
+    "conditions": "Exige orientación antihoraria y ausencia de singularidades del campo en el interior de la región.",
+    "example": "Evalúa \\(\\oint_C(-y\\,dx+x\\,dy)\\) sobre la circunferencia de radio \\(2\\).",
+    "exampleSteps": [
+      [
+        "Calcula el rotacional plano",
+        "Q_x-P_y=1-(-1)=2"
+      ],
+      [
+        "Integra sobre el disco",
+        "\\iint_D 2\\,dA=2\\cdot\\pi(2)^2"
+      ],
+      [
+        "Resultado",
+        "8\\pi"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · TEOREMAS",
+    "duration": 9,
+    "program": "Teorema de Green",
+    "mistake": "Aplicar Green sobre una región que contiene una singularidad del campo sin excluirla.",
+    "careerApplications": [
+      "Mecánica de fluidos: cálculo de circulación y sustentación bidimensional.",
+      "Geomática: planímetros digitales que miden área por frontera."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Para el campo \\(P=-y,\\;Q=x\\), calcula \\(Q_x-P_y\\).",
+        "formula": "\\frac{\\partial x}{\\partial x}-\\frac{\\partial (-y)}{\\partial y}",
+        "answer": "2",
+        "hint": "Deriva cada componente respecto a la variable cruzada.",
+        "explain": "\\(1-(-1)=2\\).",
+        "id": "greentheorem-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si recorres la frontera en sentido horario en lugar de antihorario, ¿qué cambia?",
+        "formula": "",
+        "options": [
+          "El signo de la integral se invierte.",
+          "El valor se duplica.",
+          "No cambia nada."
+        ],
+        "answer": "0",
+        "hint": "La orientación positiva deja la región a la izquierda.",
+        "explain": "Invertir la orientación invierte el signo de la circulación.",
+        "id": "greentheorem-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Con \\(Q_x-P_y=3\\) sobre un cuadrado de lado \\(2\\), calcula la circulación positiva.",
+        "formula": "\\iint_D 3\\,dA",
+        "answer": "12",
+        "hint": "Multiplica la constante por el área del cuadrado.",
+        "explain": "\\(3\\cdot4=12\\).",
+        "id": "greentheorem-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Comprobé que la curva fuese cerrada y orientada positivamente.",
+      "Verifiqué que no existan singularidades dentro de la región.",
+      "Respeté el orden de resta de las derivadas cruzadas."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "stokesgauss",
+    "title": "Teoremas de Stokes y Gauss: rotacional y divergencia",
+    "subjectIds": [
+      "calculo-vectorial",
+      "electricidad-magnetismo"
+    ],
+    "unitId": "cv-4",
+    "unitTitle": "Teoremas integrales",
+    "competency": "Conectar circulación con rotacional y flujo cerrado con divergencia en el espacio.",
+    "intro": "Todo lo que nace dentro sale por la cáscara; todo lo que gira dentro circula por el borde.",
+    "basic": "Si una caja contiene fuentes de agua, el flujo que escapa por las seis caras suma exactamente toda el agua creada adentro.",
+    "idea": "El teorema de Gauss (divergencia) iguala el flujo saliente por una superficie cerrada con la integral triple de la divergencia. Stokes iguala la circulación por el borde de una superficie con el flujo de su rotacional.",
+    "simple": "Los dos teoremas reducen dimensiones o eligen la geometría más simple para integrar.",
+    "alternate": "Son la traducción integral directa de las ecuaciones de Maxwell.",
+    "why": "Son el pilar de electromagnetismo, mecánica de fluidos y transferencia de calor.",
+    "formula": "\\iint_{\\partial V}\\mathbf{F}\\cdot d\\mathbf{S}=\\iiint_V (\\nabla\\cdot\\mathbf{F})\\,dV",
+    "conditions": "Gauss exige superficie cerrada orientada hacia afuera y campo suave en todo el volumen interior; Stokes requiere compatibilidad entre la normal y la orientación del borde (regla de la mano derecha).",
+    "example": "Calcula el flujo de \\(\\mathbf{F}=(x,2y,3z)\\) fuera de un cubo unitario.",
+    "exampleSteps": [
+      [
+        "Calcula divergencia",
+        "\\nabla\\cdot\\mathbf{F}=1+2+3=6"
+      ],
+      [
+        "Integra en el volumen",
+        "\\iiint_V 6\\,dV=6\\cdot1"
+      ],
+      [
+        "Resultado",
+        "6"
+      ]
+    ],
+    "tag": "CÁLCULO VECTORIAL · TEOREMAS",
+    "duration": 9,
+    "program": "Stokes y Gauss",
+    "mistake": "Aplicar Gauss a una superficie abierta sin cerrarla previamente con una tapa.",
+    "careerApplications": [
+      "Eléctrica: ley de Gauss y ley de Ampère-Maxwell.",
+      "Aeroespacial: conservación de masa y flujo de calor."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula la divergencia del campo \\(\\mathbf{F}=(2x,3y,-z)\\).",
+        "formula": "\\nabla\\cdot\\mathbf{F}=\\frac{\\partial F_x}{\\partial x}+\\frac{\\partial F_y}{\\partial y}+\\frac{\\partial F_z}{\\partial z}",
+        "answer": "4",
+        "hint": "Suma las tres derivadas parciales correspondientes.",
+        "explain": "\\(2+3-1=4\\).",
+        "id": "stokesgauss-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si un campo es incompresible (divergencia nula en todo el volumen), ¿cuál es el flujo neto a través de una superficie cerrada?",
+        "formula": "\\nabla\\cdot\\mathbf{F}=0",
+        "options": [
+          "Cero",
+          "Uno",
+          "Infinito"
+        ],
+        "answer": "0",
+        "hint": "Aplica el teorema de Gauss.",
+        "explain": "La integral triple de cero es cero.",
+        "id": "stokesgauss-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Usa Gauss para calcular el flujo de \\(\\mathbf{F}=(x,y,z)\\) fuera de una caja de lados \\(2,3,4\\).",
+        "formula": "\\iiint_V 3\\,dV",
+        "answer": "72",
+        "hint": "La divergencia es constante igual a tres.",
+        "explain": "\\(3\\cdot24=72\\).",
+        "id": "stokesgauss-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Confirmé que la superficie fuera cerrada antes de aplicar Gauss.",
+      "Elegí la normal exterior.",
+      "Verifiqué la continuidad de las derivadas parciales en todo el interior."
+    ],
+    "icon": "book"
+  }
+]

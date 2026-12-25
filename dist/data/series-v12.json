@@ -1,0 +1,3276 @@
+[
+  {
+    "id": "conicvertex",
+    "number": 40,
+    "subjectId": "algebra-ga",
+    "lessonId": "conicgeometry",
+    "topic": "Cónicas y geometría analítica",
+    "title": "Centro y radio de una circunferencia",
+    "source": {
+      "reference": "Álgebra y Geometría Analítica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Reescribe la ecuación \\(x^2-6x+y^2+4y-12=0\\) en forma ordinaria para hallar su centro y su radio.",
+    "known": [
+      {
+        "label": "Ecuación general",
+        "tex": "x^2-6x+y^2+4y-12=0"
+      }
+    ],
+    "asked": "Determinar el centro, el radio y verificar si el origen queda dentro de la circunferencia.",
+    "prerequisites": [
+      "Completar el trinomio cuadrado perfecto",
+      "Distancia entre dos puntos"
+    ],
+    "method": "Agrupar por variable, completar cuadrados y comparar con la forma ordinaria.",
+    "basicIntro": "Completar el cuadrado convierte una suma desordenada en la distancia directa al centro.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Agrupar términos",
+        "explanation": "Separa las variables en dos binomios y mueve la constante al otro miembro.",
+        "formula": "(x^2-6x)+(y^2+4y)=12",
+        "why": "Prepara cada variable para completar su cuadrado.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Qué constante queda en el miembro derecho al despejar?",
+          "formula": "x^2-6x+y^2+4y=?",
+          "options": [
+            "12",
+            "-12",
+            "6"
+          ],
+          "answer": "0",
+          "hint": "Suma doce en ambos lados.",
+          "explain": "Pasa con signo positivo."
+        }
+      },
+      {
+        "title": "Completar en equis",
+        "explanation": "Toma la mitad del coeficiente lineal y elévala al cuadrado.",
+        "formula": "(-6/2)^2=9",
+        "why": "Permite factorizar como binomio al cuadrado.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Qué número se suma para completar el cuadrado de las equis?",
+          "formula": "(-6/2)^2",
+          "answer": "9",
+          "unit": "",
+          "hint": "Divide menos seis entre dos y eleva al cuadrado.",
+          "explain": "Menos tres al cuadrado es nueve."
+        }
+      },
+      {
+        "title": "Completar en ye",
+        "explanation": "Haz lo mismo con el término lineal de la segunda variable.",
+        "formula": "(4/2)^2=4",
+        "why": "Conserva la igualdad sumando el mismo número al otro lado.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Qué número completa el cuadrado de las yes?",
+          "formula": "(4/2)^2",
+          "answer": "4",
+          "unit": "",
+          "hint": "La mitad de cuatro elevada al cuadrado.",
+          "explain": "Dos al cuadrado es cuatro."
+        }
+      },
+      {
+        "title": "Calcular el radio al cuadrado",
+        "explanation": "Suma la constante original con los dos términos añadidos.",
+        "formula": "r^2=12+9+4=25",
+        "why": "El lado derecho representa el cuadrado del radio.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuánto vale el cuadrado del radio?",
+          "formula": "12+9+4",
+          "answer": "25",
+          "unit": "",
+          "hint": "Suma doce, nueve y cuatro.",
+          "explain": "La suma da veinticinco."
+        }
+      },
+      {
+        "title": "Extraer el radio",
+        "explanation": "Toma la raíz cuadrada positiva de veinticinco.",
+        "formula": "r=\\sqrt{25}=5",
+        "why": "Un radio geométrico siempre es positivo.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es el radio de la circunferencia?",
+          "formula": "r=\\sqrt{25}",
+          "answer": "5",
+          "unit": "",
+          "hint": "Raíz positiva de veinticinco.",
+          "explain": "Cinco unidades."
+        }
+      },
+      {
+        "title": "Clasificar el origen",
+        "explanation": "Evalúa la distancia del origen al centro y compárala con el radio.",
+        "formula": "d^2=3^2+(-2)^2=13<25",
+        "why": "Si la distancia es menor que el radio, el punto es interior.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Dónde se ubica el origen respecto a la circunferencia?",
+          "formula": "13 < 25",
+          "options": [
+            "En el interior",
+            "Sobre la frontera",
+            "En el exterior"
+          ],
+          "answer": "0",
+          "hint": "Compara trece contra veinticinco.",
+          "explain": "Como trece es menor que veinticinco, es interior."
+        }
+      }
+    ],
+    "resultTex": "(x-3)^2+(y+2)^2=25,\\quad C(3,-2),\\quad r=5",
+    "interpretation": "El centro se encuentra en tres coma menos dos y su radio mide cinco unidades.",
+    "check": {
+      "text": "Al sustituir el punto tres coma tres en la ecuación ordinaria:",
+      "tex": "(3-3)^2+(3+2)^2=0+25=25"
+    },
+    "commonMistakes": [
+      "Cambiar de signo solo en una variable al leer el centro.",
+      "Olvidar sumar las constantes completadas al miembro derecho."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Cuál es el radio de la circunferencia con forma ordinaria igual a treinta y seis?",
+      "formula": "(x+1)^2+(y-2)^2=36",
+      "answer": "6",
+      "unit": "",
+      "hint": "Extrae la raíz cuadrada positiva.",
+      "explain": "La raíz de treinta y seis es seis."
+    }
+  },
+  {
+    "id": "fouriercoeff",
+    "number": 41,
+    "subjectId": "matematicas-avanzadas",
+    "lessonId": "fourier",
+    "topic": "Series de Fourier",
+    "title": "Coeficiente promedio de una señal periódica",
+    "source": {
+      "reference": "Matemáticas Avanzadas · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Analiza una señal periódica de periodo \\(T=4\\) definida por \\(f(t)=t\\) en \\([0,2)\\) y \\(f(t)=0\\) en \\([2,4)\\).",
+    "known": [
+      {
+        "label": "Periodo",
+        "tex": "T=4"
+      },
+      {
+        "label": "Tramo activo",
+        "tex": "f(t)=t,\\quad 0\\le t<2"
+      }
+    ],
+    "asked": "Calcular el valor medio, reconocer simetrías y evaluar la energía por periodo.",
+    "prerequisites": [
+      "Integral definida",
+      "Definición de valor promedio de una señal"
+    ],
+    "method": "Integrar por tramos sobre un periodo completo y dividir entre el periodo.",
+    "basicIntro": "El término constante de Fourier es exactamente la altura promedio de la señal.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Frecuencia angular fundamental",
+        "explanation": "Usa la relación inversa con el periodo.",
+        "formula": "\\omega_0=\\frac{2\\pi}{T}=\\frac{\\pi}{2}",
+        "why": "Define la separación entre armónicos.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cuánto vale la frecuencia angular fundamental si el periodo es cuatro?",
+          "formula": "\\omega_0=\\frac{2\\pi}{4}",
+          "options": [
+            "\\(\\pi/2\\)",
+            "\\(2\\pi\\)",
+            "\\(4\\pi\\)"
+          ],
+          "answer": "0",
+          "hint": "Divide dos pi entre cuatro.",
+          "explain": "Dos entre cuatro se simplifica a un medio."
+        }
+      },
+      {
+        "title": "Integral en el primer tramo",
+        "explanation": "Evalúa el área bajo la rampa de cero a dos.",
+        "formula": "\\int_0^2 t\\,dt=\\left[\\frac{t^2}{2}\\right]_0^2=2",
+        "why": "Es un triángulo de base dos y altura dos.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el área de la rampa en cero a dos.",
+          "formula": "\\frac{2^2}{2}",
+          "answer": "2",
+          "unit": "",
+          "hint": "Base por altura entre dos.",
+          "explain": "Dos unidades cuadradas."
+        }
+      },
+      {
+        "title": "Integral en el segundo tramo",
+        "explanation": "En el intervalo de dos a cuatro la función es nula.",
+        "formula": "\\int_2^4 0\\,dt=0",
+        "why": "Una función idénticamente cero no aporta área.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es la integral entre dos y cuatro?",
+          "formula": "\\int_2^4 0\\,dt",
+          "answer": "0",
+          "unit": "",
+          "hint": "El integrando es cero.",
+          "explain": "Cero."
+        }
+      },
+      {
+        "title": "Valor promedio de la señal",
+        "explanation": "Divide el área total entre el periodo completo.",
+        "formula": "\\bar f=\\frac{2}{4}=0.5",
+        "why": "Coincide con la componente continua de Fourier.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el valor promedio sobre el periodo cuatro.",
+          "formula": "\\frac{2+0}{4}",
+          "answer": "0.5",
+          "unit": "",
+          "hint": "Divide el área total entre cuatro.",
+          "explain": "Cero punto cinco."
+        }
+      },
+      {
+        "title": "Coeficiente estándar",
+        "explanation": "Recuerda la convención donde el término constante lleva factor un medio.",
+        "formula": "a_0=\\frac{2}{T}\\int_0^T f(t)\\,dt=1",
+        "why": "El promedio es la mitad de este coeficiente.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el coeficiente estándar de Fourier.",
+          "formula": "\\frac{2}{4}\\cdot 2",
+          "answer": "1",
+          "unit": "",
+          "hint": "Es el doble del valor promedio.",
+          "explain": "Vale uno."
+        }
+      },
+      {
+        "title": "Energía del primer tramo",
+        "explanation": "Integra el cuadrado de la rampa de cero a dos.",
+        "formula": "\\int_0^2 t^2\\,dt=\\frac{8}{3}",
+        "why": "La potencia media usa la integral del cuadrado.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el cuadrado de la señal en dos.",
+          "formula": "f(2^-)^2",
+          "answer": "4",
+          "unit": "",
+          "hint": "Eleva dos al cuadrado.",
+          "explain": "Cuatro."
+        }
+      }
+    ],
+    "resultTex": "\\omega_0=\\frac{\\pi}{2},\\quad a_0=1,\\quad \\bar f=0.5",
+    "interpretation": "El promedio de la señal es cero punto cinco y sus armónicos ocurren en múltiplos de pi medios.",
+    "check": {
+      "text": "La mitad del coeficiente constante recupera el promedio:",
+      "tex": "\\frac{a_0}{2}=\\frac{1}{2}=0.5"
+    },
+    "commonMistakes": [
+      "Dividir entre el largo del tramo activo en vez del periodo completo.",
+      "Confundir el valor promedio con el doble de este."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Si una señal de periodo cinco tiene integral total quince, halla su valor medio.",
+      "formula": "15/5",
+      "answer": "3",
+      "unit": "",
+      "hint": "Divide el área total entre el periodo.",
+      "explain": "Tres."
+    }
+  },
+  {
+    "id": "projectilemax",
+    "number": 42,
+    "subjectId": "cinematica-dinamica",
+    "lessonId": "kinematics",
+    "topic": "Cinemática curvilínea",
+    "title": "Tiro parabólico: altura máxima y alcance",
+    "source": {
+      "reference": "Cinemática y Dinámica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un proyectil sale del suelo con componentes iniciales \\(v_{0x}=15\\,\\mathrm{m/s}\\) y \\(v_{0y}=20\\,\\mathrm{m/s}\\). Toma \\(g=10\\,\\mathrm{m/s^2}\\).",
+    "known": [
+      {
+        "label": "Velocidad horizontal",
+        "tex": "v_{0x}=15\\,\\mathrm{m/s}"
+      },
+      {
+        "label": "Velocidad vertical",
+        "tex": "v_{0y}=20\\,\\mathrm{m/s}"
+      },
+      {
+        "label": "Gravedad",
+        "tex": "g=10\\,\\mathrm{m/s^2}"
+      }
+    ],
+    "asked": "Determinar el tiempo de subida, la altura máxima, el tiempo total y el alcance horizontal.",
+    "prerequisites": [
+      "Descomposición vectorial",
+      "Movimiento rectilíneo uniformemente acelerado"
+    ],
+    "method": "Separar los ejes horizontal (velocidad constante) y vertical (aceleración constante).",
+    "basicIntro": "En la cima del vuelo solo se anula la componente vertical de la velocidad.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Rapidez inicial",
+        "explanation": "Aplica Pitágoras con las dos componentes ortogonales.",
+        "formula": "v_0=\\sqrt{15^2+20^2}=25\\,\\mathrm{m/s}",
+        "why": "Relaciona las componentes con el módulo total.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la rapidez inicial.",
+          "formula": "\\sqrt{15^2+20^2}",
+          "answer": "25",
+          "unit": "m/s",
+          "hint": "Terna pitagórica tres, cuatro y cinco escalada por cinco.",
+          "explain": "Veinticinco metros por segundo."
+        }
+      },
+      {
+        "title": "Tiempo de subida",
+        "explanation": "Iguala la velocidad vertical final a cero.",
+        "formula": "t_s=\\frac{v_{0y}}{g}=\\frac{20}{10}=2\\,\\mathrm{s}",
+        "why": "En el punto más alto deja de subir.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos segundos tarda en llegar a la cima?",
+          "formula": "20/10",
+          "answer": "2",
+          "unit": "s",
+          "hint": "Divide la velocidad vertical entre diez.",
+          "explain": "Dos segundos."
+        }
+      },
+      {
+        "title": "Altura máxima",
+        "explanation": "Sustituye el tiempo de subida en la ecuación de posición vertical.",
+        "formula": "y_{\\max}=20(2)-5(2)^2=20\\,\\mathrm{m}",
+        "why": "También se obtiene como el cuadrado de la velocidad entre dos veces la gravedad.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la altura máxima en metros.",
+          "formula": "20\\cdot2-5\\cdot4",
+          "answer": "20",
+          "unit": "m",
+          "hint": "Resta veinte de cuarenta.",
+          "explain": "Veinte metros."
+        }
+      },
+      {
+        "title": "Tiempo total de vuelo",
+        "explanation": "Por simetría entre despegue y aterrizaje al mismo nivel.",
+        "formula": "T=2t_s=4\\,\\mathrm{s}",
+        "why": "Sube y baja en intervalos iguales.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuánto dura el vuelo completo?",
+          "formula": "2\\cdot2",
+          "answer": "4",
+          "unit": "s",
+          "hint": "Duplica el tiempo de subida.",
+          "explain": "Cuatro segundos."
+        }
+      },
+      {
+        "title": "Alcance horizontal",
+        "explanation": "Multiplica la velocidad horizontal constante por el tiempo total.",
+        "formula": "R=v_{0x}T=15\\cdot4=60\\,\\mathrm{m}",
+        "why": "No hay aceleración horizontal en ausencia de arrastre.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el alcance horizontal en metros.",
+          "formula": "15\\cdot4",
+          "answer": "60",
+          "unit": "m",
+          "hint": "Quince por cuatro.",
+          "explain": "Sesenta metros."
+        }
+      },
+      {
+        "title": "Rapidez en la cima",
+        "explanation": "En el punto más alto persiste la componente horizontal.",
+        "formula": "v_{\\text{cima}}=15\\,\\mathrm{m/s}",
+        "why": "La velocidad total no es cero en la cima.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es la rapidez del proyectil en su altura máxima?",
+          "formula": "v_x=15",
+          "answer": "15",
+          "unit": "m/s",
+          "hint": "Solo sobrevive la componente horizontal.",
+          "explain": "Quince metros por segundo."
+        }
+      }
+    ],
+    "resultTex": "t_s=2\\,\\mathrm{s},\\quad y_{\\max}=20\\,\\mathrm{m},\\quad R=60\\,\\mathrm{m}",
+    "interpretation": "El proyectil alcanza veinte metros en dos segundos y aterriza a sesenta metros del punto de lanzamiento.",
+    "check": {
+      "text": "Verificación energética de la altura máxima:",
+      "tex": "\\frac{v_{0y}^2}{2g}=\\frac{400}{20}=20\\,\\mathrm{m}"
+    },
+    "commonMistakes": [
+      "Declarar nula toda la velocidad en la cima.",
+      "Olvidar duplicar el tiempo de subida al calcular el alcance."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Con gravedad diez, si un proyectil sale verticalmente a treinta metros por segundo, ¿cuál es su tiempo total de vuelo?",
+      "formula": "2(30/10)",
+      "answer": "6",
+      "unit": "s",
+      "hint": "Duplica el tiempo de subida.",
+      "explain": "Seis segundos."
+    }
+  },
+  {
+    "id": "scaleplan",
+    "number": 43,
+    "subjectId": "dibujo",
+    "lessonId": "drawingscale",
+    "topic": "Escalas y proyecciones",
+    "title": "Escala de reducción y lectura de planos",
+    "source": {
+      "reference": "Dibujo y Representaciones Gráficas · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un plano arquitectónico está dibujado a escala \\(1:50\\) y una aula mide \\(12\\,\\mathrm{cm}\\) por \\(8\\,\\mathrm{cm}\\) en el papel.",
+    "known": [
+      {
+        "label": "Escala",
+        "tex": "1:50"
+      },
+      {
+        "label": "Dimensiones en papel",
+        "tex": "12\\,\\mathrm{cm}\\times8\\,\\mathrm{cm}"
+      }
+    ],
+    "asked": "Determinar las dimensiones reales en metros, el área real y la longitud en papel de una puerta.",
+    "prerequisites": [
+      "Razones y proporciones",
+      "Conversión entre centímetros y metros"
+    ],
+    "method": "Multiplicar medidas de papel por el factor de escala para obtener medidas reales.",
+    "basicIntro": "En escala uno a cincuenta, cada centímetro dibujado representa medio metro real.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Factor lineal",
+        "explanation": "Un centímetro en el plano equivale a cincuenta centímetros reales.",
+        "formula": "50\\,\\mathrm{cm}=0.5\\,\\mathrm{m}",
+        "why": "Evita errores de conversión en las multiplicaciones.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos metros reales equivale un centímetro en escala uno a cincuenta?",
+          "formula": "50/100",
+          "answer": "0.5",
+          "unit": "m",
+          "hint": "Divide cincuenta entre cien.",
+          "explain": "Cero punto cinco metros."
+        }
+      },
+      {
+        "title": "Largo real",
+        "explanation": "Multiplica doce centímetros por cero punto cinco metros.",
+        "formula": "L=12\\cdot0.5=6\\,\\mathrm{m}",
+        "why": "Convierte la cota larga del aula.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el largo real del aula en metros.",
+          "formula": "12\\cdot0.5",
+          "answer": "6",
+          "unit": "m",
+          "hint": "La mitad de doce.",
+          "explain": "Seis metros."
+        }
+      },
+      {
+        "title": "Ancho real",
+        "explanation": "Multiplica ocho centímetros por el mismo factor.",
+        "formula": "W=8\\cdot0.5=4\\,\\mathrm{m}",
+        "why": "Asegura proporcionalidad idéntica en ambos ejes.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el ancho real del aula en metros.",
+          "formula": "8\\cdot0.5",
+          "answer": "4",
+          "unit": "m",
+          "hint": "La mitad de ocho.",
+          "explain": "Cuatro metros."
+        }
+      },
+      {
+        "title": "Área real",
+        "explanation": "Multiplica el largo real por el ancho real.",
+        "formula": "A=6\\cdot4=24\\,\\mathrm{m^2}",
+        "why": "El área escala con el cuadrado del factor lineal.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el área real del aula en metros cuadrados.",
+          "formula": "6\\cdot4",
+          "answer": "24",
+          "unit": "m^2",
+          "hint": "Seis por cuatro.",
+          "explain": "Veinticuatro metros cuadrados."
+        }
+      },
+      {
+        "title": "Puerta en el plano",
+        "explanation": "Una puerta real de un metro equivale a cuántos centímetros dibujados.",
+        "formula": "1\\,\\mathrm{m}/0.5=2\\,\\mathrm{cm}",
+        "why": "Operación inversa para trazar elementos.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos centímetros mide en el plano una puerta de un metro?",
+          "formula": "100/50",
+          "answer": "2",
+          "unit": "cm",
+          "hint": "Divide cien centímetros entre cincuenta.",
+          "explain": "Dos centímetros."
+        }
+      },
+      {
+        "title": "Escala de áreas",
+        "explanation": "Comprueba la razón entre área real y área del dibujo en centímetros cuadrados.",
+        "formula": "A_{\\text{dib}}=96\\,\\mathrm{cm^2}\\implies k_A=50^2=2500",
+        "why": "Las áreas cambian con el cuadrado de la escala.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Por qué factor se multiplica cualquier área al pasar del papel a la realidad?",
+          "formula": "50^2",
+          "answer": "2500",
+          "unit": "",
+          "hint": "Eleva cincuenta al cuadrado.",
+          "explain": "Dos mil quinientos."
+        }
+      }
+    ],
+    "resultTex": "6\\,\\mathrm{m}\\times4\\,\\mathrm{m},\\quad A=24\\,\\mathrm{m^2}",
+    "interpretation": "El aula real mide seis por cuatro metros, con veinticuatro metros cuadrados de superficie.",
+    "check": {
+      "text": "Conversión desde el área en papel usando el cuadrado del factor:",
+      "tex": "96\\cdot2500=240000\\,\\mathrm{cm^2}=24\\,\\mathrm{m^2}"
+    },
+    "commonMistakes": [
+      "Multiplicar el área del papel por cincuenta en vez de cincuenta al cuadrado.",
+      "Mezclar metros y centímetros al escribir la razón."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "A escala uno a veinte, una viga de dos metros mide en el plano cuántos centímetros.",
+      "formula": "200/20",
+      "answer": "10",
+      "unit": "cm",
+      "hint": "Convierte dos metros a centímetros y divide entre veinte.",
+      "explain": "Diez centímetros."
+    }
+  },
+  {
+    "id": "snellprism",
+    "number": 44,
+    "subjectId": "acustica-optica",
+    "lessonId": "refraccion",
+    "topic": "Óptica geométrica",
+    "title": "Refracción y ángulo crítico en vidrio",
+    "source": {
+      "reference": "Acústica y Óptica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un haz pasa de vidrio (\\(n_1=1.5\\)) hacia aire (\\(n_2=1.0\\)). Analiza el cambio de rapidez y la reflexión interna total.",
+    "known": [
+      {
+        "label": "Índice del vidrio",
+        "tex": "n_1=1.5"
+      },
+      {
+        "label": "Índice del aire",
+        "tex": "n_2=1.0"
+      }
+    ],
+    "asked": "Determinar el seno del ángulo crítico, la rapidez relativa de la luz y el comportamiento ante distintos ángulos.",
+    "prerequisites": [
+      "Ley de Snell",
+      "Definición de índice de refracción"
+    ],
+    "method": "Igualar el ángulo transmitido a noventa grados para obtener la condición límite.",
+    "basicIntro": "La luz se dobla al cambiar de medio porque cambia su rapidez de propagación.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Dirección del desvío",
+        "explanation": "Al salir de un medio más denso ópticamente a uno menos denso, el rayo se aleja de la normal.",
+        "formula": "n_1>n_2\\implies\\theta_2>\\theta_1",
+        "why": "Solo en este sentido existe reflexión interna total.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cómo se desvía el rayo al pasar de vidrio a aire?",
+          "formula": "n_1=1.5\\to n_2=1.0",
+          "options": [
+            "Se aleja de la normal",
+            "Se acerca a la normal",
+            "No cambia nunca"
+          ],
+          "answer": "0",
+          "hint": "El índice baja.",
+          "explain": "El ángulo respecto a la normal aumenta."
+        }
+      },
+      {
+        "title": "Seno del ángulo crítico",
+        "explanation": "Aplica Snell fijando el ángulo transmitido en noventa grados.",
+        "formula": "\\sin\\theta_c=\\frac{n_2}{n_1}=\\frac{1}{1.5}=\\frac{2}{3}",
+        "why": "Marca la frontera de transmisión.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el seno del ángulo crítico en decimal aproximado.",
+          "formula": "1/1.5",
+          "answer": "0.6666666666666666",
+          "unit": "",
+          "hint": "Divide uno entre uno punto cinco.",
+          "explain": "Dos tercios."
+        }
+      },
+      {
+        "title": "Rapidez en el vidrio",
+        "explanation": "Usa la fracción respecto a la rapidez de la luz en el vacío.",
+        "formula": "v/c=1/n_1=2/3",
+        "why": "La frecuencia no cambia al entrar al vidrio.",
+        "question": {
+          "type": "number",
+          "prompt": "Si la luz viaja a trescientos mil kilómetros por segundo en el vacío, calcula su rapidez en el vidrio (en miles de km por s).",
+          "formula": "300/1.5",
+          "answer": "200",
+          "unit": "km/s",
+          "hint": "Divide trescientos entre uno punto cinco.",
+          "explain": "Doscientos mil kilómetros por segundo."
+        }
+      },
+      {
+        "title": "Longitud de onda en vidrio",
+        "explanation": "La longitud de onda se acorta en el mismo factor que la rapidez.",
+        "formula": "\\lambda_v=\\lambda_0/1.5",
+        "why": "El color físico depende de la frecuencia, que permanece invariante.",
+        "question": {
+          "type": "number",
+          "prompt": "Si la longitud de onda en aire es de seiscientos nanómetros, ¿cuál es en el vidrio?",
+          "formula": "600/1.5",
+          "answer": "400",
+          "unit": "nm",
+          "hint": "Divide seiscientos entre uno punto cinco.",
+          "explain": "Cuatrocientos nanómetros."
+        }
+      },
+      {
+        "title": "Condición de guía en fibra",
+        "explanation": "Si el ángulo de incidencia supera al crítico, toda la energía se refleja.",
+        "formula": "\\theta_1>\\theta_c\\implies\\text{reflexión interna total}",
+        "why": "Principio físico de las fibras ópticas.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Qué ocurre si el rayo incide a sesenta grados (mayor que cuarenta y dos grados)?",
+          "formula": "\\sin60^\\circ>\\frac{2}{3}",
+          "options": [
+            "Se refleja totalmente dentro del vidrio",
+            "Se absorbe por completo",
+            "Sale recto al aire"
+          ],
+          "answer": "0",
+          "hint": "Compara seno de sesenta contra dos tercios.",
+          "explain": "Ocurre reflexión interna total."
+        }
+      },
+      {
+        "title": "Frecuencia invariante",
+        "explanation": "Al cambiar de medio, la frecuencia permanece fija.",
+        "formula": "f_1=f_2",
+        "why": "Conserva la continuidad temporal en la interfaz.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Qué magnitud permanece igual al cruzar del vidrio al aire?",
+          "formula": "v=\\lambda f",
+          "options": [
+            "La frecuencia",
+            "La rapidez",
+            "La longitud de onda"
+          ],
+          "answer": "0",
+          "hint": "La rapidez y la longitud cambian juntas.",
+          "explain": "La frecuencia se conserva."
+        }
+      }
+    ],
+    "resultTex": "\\sin\\theta_c=\\frac{2}{3}\\approx0.667,\\quad v=\\frac{2}{3}c",
+    "interpretation": "Por encima de unos cuarenta y dos grados el haz queda confinado por reflexión interna total.",
+    "check": {
+      "text": "Producto de índice por seno en el límite crítico:",
+      "tex": "1.5\\cdot\\frac{2}{3}=1.0=1.0\\cdot\\sin90^\\circ"
+    },
+    "commonMistakes": [
+      "Invertir el cociente en el ángulo crítico y obtener un seno mayor que uno.",
+      "Afirmar que cambia la frecuencia al refractarse."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Qué rapidez relativa (en miles de kilómetros por segundo) tiene la luz en agua con índice uno punto trescientos treinta y tres? (usa doscientos veinticinco si redondeas).",
+      "formula": "300/1.333",
+      "answer": "225.056",
+      "unit": "km/s",
+      "hint": "Divide trescientos entre uno punto tres tres tres.",
+      "explain": "Cerca de doscientos veinticinco mil kilómetros por segundo."
+    }
+  },
+  {
+    "id": "capenergy",
+    "number": 45,
+    "subjectId": "electromagnetismo-optica",
+    "lessonId": "capacitancia",
+    "topic": "Capacitancia y energía electrostática",
+    "title": "Banco de capacitores y energía almacenada",
+    "source": {
+      "reference": "Electromagnetismo y Óptica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un capacitor de \\(4\\,\\mu\\mathrm{F}\\) y otro de \\(6\\,\\mu\\mathrm{F}\\) se conectan en paralelo a una fuente de \\(10\\,\\mathrm{V}\\).",
+    "known": [
+      {
+        "label": "Capacitancias",
+        "tex": "C_1=4\\,\\mu\\mathrm{F},\\quad C_2=6\\,\\mu\\mathrm{F}"
+      },
+      {
+        "label": "Voltaje",
+        "tex": "V=10\\,\\mathrm{V}"
+      }
+    ],
+    "asked": "Determinar la capacitancia equivalente, la carga total y la energía almacenada.",
+    "prerequisites": [
+      "Capacitancia en paralelo",
+      "Energía en un campo eléctrico"
+    ],
+    "method": "Sumar capacitancias en paralelo y aplicar la relación carga-voltaje y energía.",
+    "basicIntro": "En paralelo ambos capacitores comparten el voltaje y se suman sus áreas efectivas.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Capacitancia equivalente",
+        "explanation": "En paralelo se suman directamente.",
+        "formula": "C_{eq}=4+6=10\\,\\mu\\mathrm{F}",
+        "why": "El arreglo guarda más carga al mismo voltaje.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la capacitancia equivalente en microfaradios.",
+          "formula": "4+6",
+          "answer": "10",
+          "unit": "uF",
+          "hint": "Suma cuatro y seis.",
+          "explain": "Diez microfaradios."
+        }
+      },
+      {
+        "title": "Carga del primero",
+        "explanation": "Multiplica capacitancia por voltaje.",
+        "formula": "Q_1=4\\cdot10=40\\,\\mu\\mathrm{C}",
+        "why": "Cada rama soporta los diez volts completos.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la carga del primer capacitor en microcoulombs.",
+          "formula": "4\\cdot10",
+          "answer": "40",
+          "unit": "uC",
+          "hint": "Cuatro por diez.",
+          "explain": "Cuarenta microcoulombs."
+        }
+      },
+      {
+        "title": "Carga total",
+        "explanation": "Suma las cargas de las dos ramas.",
+        "formula": "Q_T=10\\cdot10=100\\,\\mu\\mathrm{C}",
+        "why": "Coincide con la suma individual.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la carga total en microcoulombs.",
+          "formula": "10\\cdot10",
+          "answer": "100",
+          "unit": "uC",
+          "hint": "Diez por diez.",
+          "explain": "Cien microcoulombs."
+        }
+      },
+      {
+        "title": "Energía almacenada",
+        "explanation": "Usa un medio de capacitancia por voltaje al cuadrado.",
+        "formula": "U=\\frac12(10)(10^2)=500\\,\\mu\\mathrm{J}",
+        "why": "Representa el trabajo eléctrico recuperable.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la energía total almacenada en microjoules.",
+          "formula": "0.5\\cdot10\\cdot100",
+          "answer": "500",
+          "unit": "uJ",
+          "hint": "Mitad de mil.",
+          "explain": "Quinientos microjoules."
+        }
+      },
+      {
+        "title": "Comparación en serie",
+        "explanation": "Si estuvieran en serie la capacitancia equivalente sería menor que cualquiera.",
+        "formula": "C_s=\\frac{4\\cdot6}{4+6}=2.4\\,\\mu\\mathrm{F}",
+        "why": "Contraste esencial entre ambas conexiones.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la capacitancia equivalente si estuvieran en serie (en microfaradios).",
+          "formula": "24/10",
+          "answer": "2.4",
+          "unit": "uF",
+          "hint": "Producto entre suma.",
+          "explain": "Dos punto cuatro microfaradios."
+        }
+      },
+      {
+        "title": "Efecto del voltaje",
+        "explanation": "Si se duplica el voltaje, la energía se multiplica por cuatro.",
+        "formula": "U\\propto V^2",
+        "why": "Dependencia cuadrática de la energía almacenada.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cómo cambia la energía si duplicas el voltaje manteniendo el capacitor?",
+          "formula": "(2V)^2=4V^2",
+          "options": [
+            "Se cuadruplica",
+            "Se duplica",
+            "Se mantiene igual"
+          ],
+          "answer": "0",
+          "hint": "Eleva dos al cuadrado.",
+          "explain": "La energía es proporcional al cuadrado del voltaje."
+        }
+      }
+    ],
+    "resultTex": "C_{eq}=10\\,\\mu\\mathrm{F},\\quad Q_T=100\\,\\mu\\mathrm{C},\\quad U=500\\,\\mu\\mathrm{J}",
+    "interpretation": "El banco en paralelo almacena cien microcoulombs y quinientos microjoules.",
+    "check": {
+      "text": "Comprobación alternativa de la energía con carga y voltaje:",
+      "tex": "U=\\frac12 Q_T V=\\frac12(100)(10)=500\\,\\mu\\mathrm{J}"
+    },
+    "commonMistakes": [
+      "Sumar inversos en paralelo en vez de serie.",
+      "Olvidar el factor un medio en la energía."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Cuántos microjoules almacena un capacitor de dos microfaradios a cinco volts?",
+      "formula": "0.5\\cdot2\\cdot25",
+      "answer": "25",
+      "unit": "uJ",
+      "hint": "Un medio por dos por veinticinco.",
+      "explain": "Veinticinco microjoules."
+    }
+  },
+  {
+    "id": "bohrjump",
+    "number": 46,
+    "subjectId": "fisica-cuantica",
+    "lessonId": "hidrogeno",
+    "topic": "Cuantización atómica",
+    "title": "Transiciones discretas del átomo de hidrógeno",
+    "source": {
+      "reference": "Física Cuántica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Usa el modelo de Bohr \\(E_n=-13.6/n^2\\,\\mathrm{eV}\\) para analizar la transición de \\(n=2\\) a \\(n=1\\).",
+    "known": [
+      {
+        "label": "Nivel base",
+        "tex": "E_1=-13.6\\,\\mathrm{eV}"
+      },
+      {
+        "label": "Nivel excitado",
+        "tex": "E_2=-3.4\\,\\mathrm{eV}"
+      }
+    ],
+    "asked": "Determinar la energía de cada nivel y del fotón emitido al regresar al estado base.",
+    "prerequisites": [
+      "Conservación de la energía",
+      "Relación energía-frecuencia de un fotón"
+    ],
+    "method": "Restar energía inicial menos energía final para hallar la energía emitida.",
+    "basicIntro": "Un átomo solo puede ganar o perder paquetes exactos de energía entre escalones permitidos.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Energía del segundo nivel",
+        "explanation": "Divide menos trece punto seis entre dos al cuadrado.",
+        "formula": "E_2=-13.6/4=-3.4\\,\\mathrm{eV}",
+        "why": "Nivel menos ligado que el estado base.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la energía del nivel dos en electronvolts.",
+          "formula": "-13.6/4",
+          "answer": "-3.4",
+          "unit": "eV",
+          "hint": "Divide entre cuatro conservando el signo.",
+          "explain": "Menos tres punto cuatro electronvolts."
+        }
+      },
+      {
+        "title": "Energía del fotón",
+        "explanation": "Resta el estado final del inicial.",
+        "formula": "\\Delta E=-3.4-(-13.6)=10.2\\,\\mathrm{eV}",
+        "why": "El fotón emitido se lleva exactamente esta diferencia.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la energía del fotón emitido en electronvolts.",
+          "formula": "-3.4+13.6",
+          "answer": "10.2",
+          "unit": "eV",
+          "hint": "Suma trece punto seis a menos tres punto cuatro.",
+          "explain": "Diez punto dos electronvolts."
+        }
+      },
+      {
+        "title": "Proceso físico",
+        "explanation": "Al bajar de nivel, el átomo libera un fotón.",
+        "formula": "n=2\\to n=1\\implies\\text{emisión}",
+        "why": "Subir requiere absorción; bajar produce emisión.",
+        "question": {
+          "type": "choice",
+          "prompt": "Cuando un electrón pasa del nivel dos al uno, ¿qué sucede?",
+          "formula": "E_2>E_1",
+          "options": [
+            "Emite un fotón de energía fija",
+            "Absorbe un fotón",
+            "Pierde su carga"
+          ],
+          "answer": "0",
+          "hint": "El electrón pasa a menor energía.",
+          "explain": "La diferencia sale en forma de luz ultravioleta."
+        }
+      },
+      {
+        "title": "Energía de ionización",
+        "explanation": "Energía necesaria para llevar el electrón desde el nivel base al infinito.",
+        "formula": "E_{\\text{ion}}=13.6\\,\\mathrm{eV}",
+        "why": "Corresponde a anular la energía potencial de enlace.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos electronvolts ionizan al hidrógeno desde su estado base?",
+          "formula": "0-(-13.6)",
+          "answer": "13.6",
+          "unit": "eV",
+          "hint": "Magnitud de la energía base.",
+          "explain": "Trece punto seis electronvolts."
+        }
+      },
+      {
+        "title": "Tercer nivel",
+        "explanation": "Evalúa la energía con el divisor nueve.",
+        "formula": "E_3=-13.6/9\\approx-1.51\\,\\mathrm{eV}",
+        "why": "Los niveles se juntan cada vez más al crecer el número cuántico.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la magnitud aproximada del nivel tres (redondea a dos decimales).",
+          "formula": "13.6/9",
+          "answer": "1.511111111111111",
+          "unit": "eV",
+          "hint": "Divide trece punto seis entre nueve.",
+          "explain": "Aproximadamente uno punto cincuenta y un electronvolts."
+        }
+      },
+      {
+        "title": "Línea visible de Balmer",
+        "explanation": "Transiciones hacia el segundo nivel emiten en el rango visible.",
+        "formula": "E_3-E_2=1.89\\,\\mathrm{eV}",
+        "why": "Genera la línea roja característica del hidrógeno.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la diferencia aproximada entre el nivel tres y dos (usa dos decimales).",
+          "formula": "3.4-1.51",
+          "answer": "1.89",
+          "unit": "eV",
+          "hint": "Resta uno punto cincuenta y uno a tres punto cuatro.",
+          "explain": "Uno punto ochenta y nueve electronvolts."
+        }
+      }
+    ],
+    "resultTex": "\\Delta E_{2\\to1}=10.2\\,\\mathrm{eV},\\quad E_{\\text{ion}}=13.6\\,\\mathrm{eV}",
+    "interpretation": "El salto del nivel dos al uno emite un fotón ultravioleta exacto de diez punto dos electronvolts.",
+    "check": {
+      "text": "Suma de energía del estado base más el salto:",
+      "tex": "-13.6+10.2=-3.4=E_2"
+    },
+    "commonMistakes": [
+      "Dividir entre n en vez de n al cuadrado.",
+      "Invertir absorción y emisión."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Cuántos electronvolts se requieren para excitar del nivel uno al nivel dos?",
+      "formula": "13.6-3.4",
+      "answer": "10.2",
+      "unit": "eV",
+      "hint": "Misma diferencia que en la emisión.",
+      "explain": "Diez punto dos electronvolts."
+    }
+  },
+  {
+    "id": "uncertlab",
+    "number": 47,
+    "subjectId": "fisica-experimental",
+    "lessonId": "errorprop",
+    "topic": "Medición e incertidumbre",
+    "title": "Reporte completo de un bloque rectangular",
+    "source": {
+      "reference": "Física Experimental · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Se mide un rectángulo con lados \\(a=10.0\\pm0.3\\,\\mathrm{cm}\\) y \\(b=5.0\\pm0.2\\,\\mathrm{cm}\\).",
+    "known": [
+      {
+        "label": "Largo",
+        "tex": "a=10.0\\pm0.3\\,\\mathrm{cm}"
+      },
+      {
+        "label": "Ancho",
+        "tex": "b=5.0\\pm0.2\\,\\mathrm{cm}"
+      }
+    ],
+    "asked": "Propagar la incertidumbre del área y de la suma de los lados.",
+    "prerequisites": [
+      "Error relativo",
+      "Suma en cuadratura de incertidumbres independientes"
+    ],
+    "method": "Sumar en cuadratura absolutas para sumas y relativas para productos.",
+    "basicIntro": "Una medición científica sin incertidumbre está incompleta.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Área nominal",
+        "explanation": "Multiplica las dos medias.",
+        "formula": "A=10.0\\cdot5.0=50\\,\\mathrm{cm^2}",
+        "why": "Valor central antes de reportar el margen.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el área nominal en centímetros cuadrados.",
+          "formula": "10\\cdot5",
+          "answer": "50",
+          "unit": "cm^2",
+          "hint": "Diez por cinco.",
+          "explain": "Cincuenta centímetros cuadrados."
+        }
+      },
+      {
+        "title": "Incertidumbre relativa de a",
+        "explanation": "Divide la incertidumbre entre el valor nominal.",
+        "formula": "u_a/a=0.3/10=0.03",
+        "why": "Expresa un tres por ciento.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el error relativo porcentual de a.",
+          "formula": "(0.3/10)\\cdot100",
+          "answer": "3",
+          "unit": "%",
+          "hint": "Divide cero punto tres entre diez y multiplica por cien.",
+          "explain": "Tres por ciento."
+        }
+      },
+      {
+        "title": "Incertidumbre relativa de b",
+        "explanation": "Haz lo mismo con el ancho.",
+        "formula": "u_b/b=0.2/5=0.04",
+        "why": "Expresa un cuatro por ciento.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el error relativo porcentual de b.",
+          "formula": "(0.2/5)\\cdot100",
+          "answer": "4",
+          "unit": "%",
+          "hint": "Divide cero punto dos entre cinco y por cien.",
+          "explain": "Cuatro por ciento."
+        }
+      },
+      {
+        "title": "Relativa combinada del área",
+        "explanation": "Combina tres y cuatro por ciento en cuadratura.",
+        "formula": "\\sqrt{3^2+4^2}=5\\%",
+        "why": "Terna pitagórica clásica.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el error relativo porcentual combinado del área.",
+          "formula": "\\sqrt{3^2+4^2}",
+          "answer": "5",
+          "unit": "%",
+          "hint": "Raíz de nueve más dieciséis.",
+          "explain": "Cinco por ciento."
+        }
+      },
+      {
+        "title": "Incertidumbre absoluta del área",
+        "explanation": "Multiplica cinco por ciento por cincuenta.",
+        "formula": "u_A=0.05\\cdot50=2.5\\,\\mathrm{cm^2}",
+        "why": "Convierte el porcentaje a unidades de área.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la incertidumbre absoluta del área en centímetros cuadrados.",
+          "formula": "0.05\\cdot50",
+          "answer": "2.5",
+          "unit": "cm^2",
+          "hint": "Cinco por ciento de cincuenta.",
+          "explain": "Dos punto cinco centímetros cuadrados."
+        }
+      },
+      {
+        "title": "Error en la diferencia",
+        "explanation": "Al restar dos mediciones independientes sus incertidumbres siguen sumándose en cuadratura.",
+        "formula": "u_{a-b}=\\sqrt{0.3^2+0.2^2}",
+        "why": "La duda nunca se cancela al restar.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si calculas la resta de las dos longitudes, ¿qué pasa con las incertidumbres?",
+          "formula": "a-b",
+          "options": [
+            "Se suman en cuadratura",
+            "Se restan",
+            "Se anulan"
+          ],
+          "answer": "0",
+          "hint": "Los errores aleatorios se acumulan siempre.",
+          "explain": "Nunca se cancelan."
+        }
+      }
+    ],
+    "resultTex": "A=50.0\\pm2.5\\,\\mathrm{cm^2}",
+    "interpretation": "El área se estima en cincuenta centímetros cuadrados con cinco por ciento de incertidumbre relativa.",
+    "check": {
+      "text": "Verificación directa de cuadratura:",
+      "tex": "\\sqrt{(0.03)^2+(0.04)^2}=0.05"
+    },
+    "commonMistakes": [
+      "Restar incertidumbres cuando se restan mediciones.",
+      "Sumar porcentajes linealmente en vez de cuadratura."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Si el lado de un cuadrado tiene error relativo de dos por ciento, ¿cuál es el de su área?",
+      "formula": "2\\cdot2",
+      "answer": "4",
+      "unit": "%",
+      "hint": "Multiplica por el exponente dos.",
+      "explain": "Cuatro por ciento."
+    }
+  },
+  {
+    "id": "photoelec",
+    "number": 48,
+    "subjectId": "fisica-moderna",
+    "lessonId": "fotones",
+    "topic": "Efecto fotoeléctrico",
+    "title": "Función trabajo y energía cinética máxima",
+    "source": {
+      "reference": "Física Moderna · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Fotones de energía \\(5.2\\,\\mathrm{eV}\\) inciden sobre una superficie metálica con función trabajo \\(\\phi=2.2\\,\\mathrm{eV}\\).",
+    "known": [
+      {
+        "label": "Energía del fotón",
+        "tex": "hf=5.2\\,\\mathrm{eV}"
+      },
+      {
+        "label": "Función trabajo",
+        "tex": "\\phi=2.2\\,\\mathrm{eV}"
+      }
+    ],
+    "asked": "Determinar si ocurre emisión, la energía cinética máxima y el potencial de frenado.",
+    "prerequisites": [
+      "Conservación de la energía",
+      "Relación de Einstein del efecto fotoeléctrico"
+    ],
+    "method": "Comparar la energía del fotón contra la función trabajo y restar.",
+    "basicIntro": "Un solo fotón arranca un solo electrón si supera el umbral mínimo del metal.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Verificar el umbral",
+        "explanation": "Como cinco punto dos supera a dos punto dos, hay emisión.",
+        "formula": "hf>\\phi",
+        "why": "Si no supera el umbral no salen electrones aunque aumentes la intensidad.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Ocurre emisión fotoeléctrica en este metal?",
+          "formula": "5.2 > 2.2",
+          "options": [
+            "Sí, hay emisión inmediata",
+            "No, falta intensidad",
+            "Solo después de una hora"
+          ],
+          "answer": "0",
+          "hint": "Compara energía del fotón contra la función trabajo.",
+          "explain": "Supera el umbral."
+        }
+      },
+      {
+        "title": "Energía cinética máxima",
+        "explanation": "Resta la función trabajo a la energía del fotón.",
+        "formula": "K_{\\max}=5.2-2.2=3.0\\,\\mathrm{eV}",
+        "why": "La energía sobrante se vuelve movimiento.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la energía cinética máxima en electronvolts.",
+          "formula": "5.2-2.2",
+          "answer": "3",
+          "unit": "eV",
+          "hint": "Cinco punto dos menos dos punto dos.",
+          "explain": "Tres electronvolts."
+        }
+      },
+      {
+        "title": "Potencial de frenado",
+        "explanation": "En volts equivale numéricamente a los electronvolts de energía cinética.",
+        "formula": "V_0=3.0\\,\\mathrm{V}",
+        "why": "Detiene incluso a los electrones más rápidos.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el potencial de frenado en volts.",
+          "formula": "K_{\\max}/e",
+          "answer": "3",
+          "unit": "V",
+          "hint": "Un electronvolt por cada volt.",
+          "explain": "Tres volts."
+        }
+      },
+      {
+        "title": "Efecto de mayor intensidad",
+        "explanation": "Aumentar la intensidad luminosa añade más fotones por segundo, pero no aumenta la energía de cada uno.",
+        "formula": "K_{\\max}\\text{ constante}",
+        "why": "Clave cuántica frente a la física clásica.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si duplicas la intensidad de la misma luz, ¿qué aumenta?",
+          "formula": "hf\\text{ fijo}",
+          "options": [
+            "El número de electrones por segundo",
+            "La energía cinética máxima",
+            "La función trabajo"
+          ],
+          "answer": "0",
+          "hint": "Más fotones, misma energía individual.",
+          "explain": "Aumenta la corriente fotoeléctrica."
+        }
+      },
+      {
+        "title": "Fotón por debajo del umbral",
+        "explanation": "Un fotón de uno punto cinco electronvolts no logra arrancar electrones.",
+        "formula": "1.5<2.2",
+        "why": "Ninguna cantidad de fotones débiles libera electrones en este régimen.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Salen electrones con fotones de uno punto cinco electronvolts?",
+          "formula": "1.5 < 2.2",
+          "options": [
+            "No salen electrones",
+            "Salen con energía negativa",
+            "Salen más lentos"
+          ],
+          "answer": "0",
+          "hint": "Está debajo del umbral.",
+          "explain": "No ocurre efecto fotoeléctrico."
+        }
+      },
+      {
+        "title": "Energía sobrante con otra luz",
+        "explanation": "Calcula el resultado si inciden fotones de cuatro electronvolts.",
+        "formula": "4.0-2.2=1.8\\,\\mathrm{eV}",
+        "why": "Relación lineal con pendiente igual a la constante de Planck.",
+        "question": {
+          "type": "number",
+          "prompt": "Si el fotón vale cuatro electronvolts, ¿cuál es la nueva energía cinética máxima?",
+          "formula": "4.0-2.2",
+          "answer": "1.8",
+          "unit": "eV",
+          "hint": "Resta dos punto dos a cuatro.",
+          "explain": "Uno punto ocho electronvolts."
+        }
+      }
+    ],
+    "resultTex": "K_{\\max}=3.0\\,\\mathrm{eV},\\quad V_0=3.0\\,\\mathrm{V}",
+    "interpretation": "Los fotoelectrones salen con hasta tres electronvolts y se frenan con tres volts.",
+    "check": {
+      "text": "Balance energético total:",
+      "tex": "\\phi+K_{\\max}=2.2+3.0=5.2\\,\\mathrm{eV}"
+    },
+    "commonMistakes": [
+      "Sumar la función trabajo en lugar de restarla.",
+      "Pensar que la intensidad determina la energía máxima de cada electrón."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Con función trabajo de tres electronvolts y fotones de seis punto cinco electronvolts, halla la energía cinética máxima.",
+      "formula": "6.5-3.0",
+      "answer": "3.5",
+      "unit": "eV",
+      "hint": "Resta tres a seis punto cinco.",
+      "explain": "Tres punto cinco electronvolts."
+    }
+  },
+  {
+    "id": "idealwork",
+    "number": 49,
+    "subjectId": "fisico-quimica",
+    "lessonId": "primeraley",
+    "topic": "Termodinámica química",
+    "title": "Primera ley y expansión a presión constante",
+    "source": {
+      "reference": "Fisicoquímica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un gas se expande a presión constante \\(P=200\\,\\mathrm{kPa}\\) desde \\(0.01\\,\\mathrm{m^3}\\) hasta \\(0.04\\,\\mathrm{m^3}\\) absorbiendo \\(10\\,\\mathrm{kJ}\\) de calor.",
+    "known": [
+      {
+        "label": "Presión",
+        "tex": "P=200\\,\\mathrm{kPa}"
+      },
+      {
+        "label": "Cambio de volumen",
+        "tex": "\\Delta V=0.03\\,\\mathrm{m^3}"
+      },
+      {
+        "label": "Calor absorbido",
+        "tex": "Q=10\\,\\mathrm{kJ}"
+      }
+    ],
+    "asked": "Determinar el trabajo realizado por el gas y el cambio en su energía interna.",
+    "prerequisites": [
+      "Trabajo de expansión isobárica",
+      "Primera ley de la termodinámica"
+    ],
+    "method": "Calcular trabajo como presión por cambio de volumen y restarlo al calor absorbido.",
+    "basicIntro": "El calor que entra al gas se reparte entre empujar el pistón y calentar las moléculas.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Cambio de volumen",
+        "explanation": "Resta el volumen inicial al final.",
+        "formula": "\\Delta V=0.04-0.01=0.03\\,\\mathrm{m^3}",
+        "why": "Un signo positivo indica expansión.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el cambio de volumen en metros cúbicos.",
+          "formula": "0.04-0.01",
+          "answer": "0.03",
+          "unit": "m^3",
+          "hint": "Cero punto cero cuatro menos cero punto cero uno.",
+          "explain": "Cero punto cero tres metros cúbicos."
+        }
+      },
+      {
+        "title": "Trabajo de expansión",
+        "explanation": "Multiplica presión por cambio de volumen.",
+        "formula": "W=200\\cdot0.03=6\\,\\mathrm{kJ}",
+        "why": "El kilopascal por metro cúbico equivale exactamente a kilojoule.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el trabajo realizado por el gas en kilojoules.",
+          "formula": "200\\cdot0.03",
+          "answer": "6",
+          "unit": "kJ",
+          "hint": "Doscientos por cero punto cero tres.",
+          "explain": "Seis kilojoules."
+        }
+      },
+      {
+        "title": "Signo del calor",
+        "explanation": "Como el gas absorbe calor, entra energía al sistema.",
+        "formula": "Q=+10\\,\\mathrm{kJ}",
+        "why": "Convención estándar en primera ley.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Qué signo corresponde al calor absorbido por el gas?",
+          "formula": "Q",
+          "options": [
+            "Positivo",
+            "Negativo",
+            "Cero"
+          ],
+          "answer": "0",
+          "hint": "Energía que ingresa al sistema.",
+          "explain": "Calor entrante es positivo."
+        }
+      },
+      {
+        "title": "Cambio de energía interna",
+        "explanation": "Resta el trabajo realizado al calor recibido.",
+        "formula": "\\Delta U=Q-W=10-6=4\\,\\mathrm{kJ}",
+        "why": "Es la energía que realmente queda almacenada en el gas.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el cambio de energía interna en kilojoules.",
+          "formula": "10-6",
+          "answer": "4",
+          "unit": "kJ",
+          "hint": "Diez menos seis.",
+          "explain": "Cuatro kilojoules."
+        }
+      },
+      {
+        "title": "Interpretación térmica",
+        "explanation": "Como la energía interna subió, en un gas ideal la temperatura aumenta.",
+        "formula": "\\Delta U>0\\implies\\Delta T>0",
+        "why": "Relación directa entre energía interna y temperatura.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Qué le ocurre a la temperatura de un gas ideal si su energía interna aumenta?",
+          "formula": "\\Delta U=+4\\,\\mathrm{kJ}",
+          "options": [
+            "Aumenta",
+            "Disminuye",
+            "Permanece constante"
+          ],
+          "answer": "0",
+          "hint": "Energía interna crece con la temperatura.",
+          "explain": "Se calienta."
+        }
+      },
+      {
+        "title": "Caso a volumen constante",
+        "explanation": "Sin cambio de volumen el trabajo es nulo.",
+        "formula": "\\Delta V=0\\implies W=0",
+        "why": "Todo el calor iría a energía interna.",
+        "question": {
+          "type": "number",
+          "prompt": "Si se transfieren diez kilojoules a volumen constante, ¿cuánto cambia la energía interna?",
+          "formula": "10-0",
+          "answer": "10",
+          "unit": "kJ",
+          "hint": "El trabajo vale cero.",
+          "explain": "Diez kilojoules."
+        }
+      }
+    ],
+    "resultTex": "W=6\\,\\mathrm{kJ},\\quad \\Delta U=4\\,\\mathrm{kJ}",
+    "interpretation": "De diez kilojoules recibidos, seis realizan expansión mecánica y cuatro elevan la energía interna.",
+    "check": {
+      "text": "Balance de la primera ley:",
+      "tex": "Q=\\Delta U+W=4+6=10\\,\\mathrm{kJ}"
+    },
+    "commonMistakes": [
+      "Confundir litros con metros cúbicos al calcular trabajo.",
+      "Sumar trabajo y calor con signos inconsistentes."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Si un gas recibe doce kilojoules y realiza cinco kilojoules de trabajo, halla el cambio en su energía interna.",
+      "formula": "12-5",
+      "answer": "7",
+      "unit": "kJ",
+      "hint": "Resta trabajo al calor.",
+      "explain": "Siete kilojoules."
+    }
+  },
+  {
+    "id": "inclineblock",
+    "number": 50,
+    "subjectId": "fundamentos-fisica",
+    "lessonId": "forcebalance",
+    "topic": "Leyes de Newton",
+    "title": "Bloque en plano inclinado sin fricción",
+    "source": {
+      "reference": "Fundamentos de Física · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un bloque de \\(5\\,\\mathrm{kg}\\) se suelta sobre una rampa sin fricción inclinada \\(30^\\circ\\). Toma \\(g=10\\,\\mathrm{m/s^2}\\).",
+    "known": [
+      {
+        "label": "Masa",
+        "tex": "m=5\\,\\mathrm{kg}"
+      },
+      {
+        "label": "Ángulo",
+        "tex": "\\theta=30^\\circ"
+      },
+      {
+        "label": "Gravedad",
+        "tex": "g=10\\,\\mathrm{m/s^2}"
+      }
+    ],
+    "asked": "Determinar el peso, la componente paralela, la aceleración y la rapidez tras dos segundos.",
+    "prerequisites": [
+      "Descomposición de fuerzas",
+      "Segunda ley de Newton"
+    ],
+    "method": "Elegir ejes alineados con la rampa para aislar la componente que acelera.",
+    "basicIntro": "La rampa reparte el peso en una parte que empuja hacia abajo y otra que presiona la superficie.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Peso total",
+        "explanation": "Multiplica masa por gravedad.",
+        "formula": "mg=5\\cdot10=50\\,\\mathrm{N}",
+        "why": "Siempre apunta verticalmente hacia abajo.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el peso total del bloque en newtons.",
+          "formula": "5\\cdot10",
+          "answer": "50",
+          "unit": "N",
+          "hint": "Cinco por diez.",
+          "explain": "Cincuenta newtons."
+        }
+      },
+      {
+        "title": "Componente paralela",
+        "explanation": "Proyecta usando el seno del ángulo.",
+        "formula": "P_\\parallel=50\\sin30^\\circ=25\\,\\mathrm{N}",
+        "why": "Única fuerza neta a lo largo del plano sin fricción.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la fuerza paralela a la rampa en newtons.",
+          "formula": "50\\cdot0.5",
+          "answer": "25",
+          "unit": "N",
+          "hint": "El seno de treinta grados es cero punto cinco.",
+          "explain": "Veinticinco newtons."
+        }
+      },
+      {
+        "title": "Aceleración",
+        "explanation": "Divide fuerza neta entre masa.",
+        "formula": "a=25/5=5\\,\\mathrm{m/s^2}",
+        "why": "Observa que no depende de la masa del bloque.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la aceleración del bloque.",
+          "formula": "25/5",
+          "answer": "5",
+          "unit": "m/s^2",
+          "hint": "Veinticinco entre cinco.",
+          "explain": "Cinco metros por segundo cuadrado."
+        }
+      },
+      {
+        "title": "Independencia de la masa",
+        "explanation": "Si se duplica la masa se duplica fuerza y resistencia inercial.",
+        "formula": "a=g\\sin\\theta",
+        "why": "La aceleración es puramente geométrica.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si colocas un bloque de diez kilogramos en la misma rampa, ¿qué aceleración tendrá?",
+          "formula": "g\\sin30^\\circ",
+          "options": [
+            "La misma de cinco",
+            "El doble",
+            "La mitad"
+          ],
+          "answer": "0",
+          "hint": "La masa se cancela en la segunda ley.",
+          "explain": "Cinco metros por segundo cuadrado."
+        }
+      },
+      {
+        "title": "Rapidez a los dos segundos",
+        "explanation": "Multiplica aceleración por tiempo al partir del reposo.",
+        "formula": "v=5\\cdot2=10\\,\\mathrm{m/s}",
+        "why": "Velocidad linealmente creciente.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la rapidez tras dos segundos desde el reposo.",
+          "formula": "5\\cdot2",
+          "answer": "10",
+          "unit": "m/s",
+          "hint": "Cinco por dos.",
+          "explain": "Diez metros por segundo."
+        }
+      },
+      {
+        "title": "Distancia recorrida",
+        "explanation": "Usa un medio de aceleración por tiempo al cuadrado.",
+        "formula": "s=\\frac12(5)(2^2)=10\\,\\mathrm{m}",
+        "why": "Desplazamiento sobre la rampa.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos metros baja el bloque en esos dos segundos?",
+          "formula": "0.5\\cdot5\\cdot4",
+          "answer": "10",
+          "unit": "m",
+          "hint": "Un medio por cinco por cuatro.",
+          "explain": "Diez metros."
+        }
+      }
+    ],
+    "resultTex": "P_\\parallel=25\\,\\mathrm{N},\\quad a=5\\,\\mathrm{m/s^2},\\quad s=10\\,\\mathrm{m}",
+    "interpretation": "El bloque desciende diez metros en dos segundos acelerando a cinco metros por segundo cuadrado.",
+    "check": {
+      "text": "Verificación de independencia de masa:",
+      "tex": "a=g\\sin30^\\circ=10(0.5)=5\\,\\mathrm{m/s^2}"
+    },
+    "commonMistakes": [
+      "Usar coseno en lugar de seno para la componente paralela.",
+      "Suponer que la fuerza normal iguala al peso completo."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "En una rampa sin fricción con ángulo de treinta grados y gravedad diez, calcula la rapidez tras cuatro segundos desde el reposo.",
+      "formula": "5\\cdot4",
+      "answer": "20",
+      "unit": "m/s",
+      "hint": "Aceleración cinco por cuatro segundos.",
+      "explain": "Veinte metros por segundo."
+    }
+  },
+  {
+    "id": "thinlens",
+    "number": 51,
+    "subjectId": "fundamentos-optica",
+    "lessonId": "lentes",
+    "topic": "Lentes delgadas",
+    "title": "Formación de imagen con lente convergente",
+    "source": {
+      "reference": "Fundamentos de Óptica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un objeto se coloca a \\(30\\,\\mathrm{cm}\\) de una lente convergente de distancia focal \\(f=10\\,\\mathrm{cm}\\).",
+    "known": [
+      {
+        "label": "Distancia objeto",
+        "tex": "d_o=30\\,\\mathrm{cm}"
+      },
+      {
+        "label": "Distancia focal",
+        "tex": "f=10\\,\\mathrm{cm}"
+      }
+    ],
+    "asked": "Determinar la posición de la imagen, el aumento lateral y su orientación.",
+    "prerequisites": [
+      "Ecuación de lentes delgadas",
+      "Convención de signos en óptica"
+    ],
+    "method": "Despejar el inverso de la distancia imagen y calcular el aumento.",
+    "basicIntro": "Cuando el objeto está más allá del doble de la focal, la lente forma una imagen real reducida.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Inverso de la distancia imagen",
+        "explanation": "Resta el inverso de treinta al inverso de diez.",
+        "formula": "\\frac{1}{d_i}=\\frac{1}{10}-\\frac{1}{30}=\\frac{2}{30}",
+        "why": "Fracción intermedia antes de invertir.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cuál es la fracción simplificada para el inverso de la distancia imagen?",
+          "formula": "\\frac{3-1}{30}",
+          "options": [
+            "\\(1/15\\)",
+            "\\(1/20\\)",
+            "\\(1/40\\)"
+          ],
+          "answer": "0",
+          "hint": "Dos treintavos se simplifica entre dos.",
+          "explain": "Un quinceavo."
+        }
+      },
+      {
+        "title": "Posición de la imagen",
+        "explanation": "Toma el recíproco del resultado.",
+        "formula": "d_i=15\\,\\mathrm{cm}",
+        "why": "Positivo indica imagen real del otro lado de la lente.",
+        "question": {
+          "type": "number",
+          "prompt": "¿A cuántos centímetros de la lente se forma la imagen?",
+          "formula": "30/2",
+          "answer": "15",
+          "unit": "cm",
+          "hint": "Invierte un quinceavo.",
+          "explain": "Quince centímetros."
+        }
+      },
+      {
+        "title": "Tipo de imagen",
+        "explanation": "Una distancia imagen positiva en lente delgada corresponde a rayos que realmente convergen.",
+        "formula": "d_i>0\\implies\\text{real}",
+        "why": "Puede proyectarse sobre una pantalla.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cómo se clasifica esta imagen?",
+          "formula": "d_i=+15\\,\\mathrm{cm}",
+          "options": [
+            "Real",
+            "Virtual",
+            "Inexistente"
+          ],
+          "answer": "0",
+          "hint": "Los rayos se cruzan físicamente.",
+          "explain": "Imagen real."
+        }
+      },
+      {
+        "title": "Aumento lateral",
+        "explanation": "Usa el negativo de la razón entre distancia imagen y distancia objeto.",
+        "formula": "m=-\\frac{15}{30}=-0.5",
+        "why": "El signo menos indica inversión vertical.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el aumento lateral con su signo.",
+          "formula": "-15/30",
+          "answer": "-0.5",
+          "unit": "",
+          "hint": "Menos quince entre treinta.",
+          "explain": "Menos cero punto cinco."
+        }
+      },
+      {
+        "title": "Altura de la imagen",
+        "explanation": "Si el objeto mide seis centímetros, multiplica por el aumento.",
+        "formula": "h_i=-0.5\\cdot6=-3\\,\\mathrm{cm}",
+        "why": "Mide la mitad y queda invertida.",
+        "question": {
+          "type": "number",
+          "prompt": "Si el objeto mide seis centímetros, ¿cuál es la magnitud de la altura de la imagen?",
+          "formula": "0.5\\cdot6",
+          "answer": "3",
+          "unit": "cm",
+          "hint": "La mitad de seis.",
+          "explain": "Tres centímetros."
+        }
+      },
+      {
+        "title": "Caso al doble de la focal",
+        "explanation": "Si el objeto está a veinte centímetros, la imagen aparece a la misma distancia.",
+        "formula": "d_o=2f\\implies d_i=2f",
+        "why": "Simetría de aumento menos uno.",
+        "question": {
+          "type": "number",
+          "prompt": "Si acercas el objeto a veinte centímetros de la misma lente, ¿dónde se forma la imagen?",
+          "formula": "1/(1/10-1/20)",
+          "answer": "20",
+          "unit": "cm",
+          "hint": "Veinte es el doble del foco.",
+          "explain": "Veinte centímetros."
+        }
+      }
+    ],
+    "resultTex": "d_i=15\\,\\mathrm{cm},\\quad m=-0.5",
+    "interpretation": "Se forma una imagen real, invertida y a la mitad de tamaño, quince centímetros detrás de la lente.",
+    "check": {
+      "text": "Verificación en la ecuación de Gauss:",
+      "tex": "\\frac{1}{30}+\\frac{1}{15}=\\frac{3}{30}=\\frac{1}{10}"
+    },
+    "commonMistakes": [
+      "Olvidar invertir la fracción al final y responder un quinceavo.",
+      "Confundir el signo negativo del aumento con una imagen virtual."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Con foco de doce centímetros y objeto a veinticuatro centímetros, halla la posición de la imagen.",
+      "formula": "1/(1/12-1/24)",
+      "answer": "24",
+      "unit": "cm",
+      "hint": "El objeto está al doble de la focal.",
+      "explain": "Veinticuatro centímetros."
+    }
+  },
+  {
+    "id": "diffusionrate",
+    "number": 52,
+    "subjectId": "biofisica",
+    "lessonId": "membranas",
+    "topic": "Transporte de membrana",
+    "title": "Difusión pasiva por ley de Fick",
+    "source": {
+      "reference": "Biofísica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Una molécula atraviesa una membrana de área \\(2\\,\\mathrm{cm^2}\\) y espesor \\(0.1\\,\\mathrm{cm}\\) con gradiente de concentración \\(\\Delta C=5\\,\\mathrm{mol/cm^3}\\) y coeficiente \\(D=0.02\\,\\mathrm{cm^2/s}\\).",
+    "known": [
+      {
+        "label": "Difusividad",
+        "tex": "D=0.02\\,\\mathrm{cm^2/s}"
+      },
+      {
+        "label": "Gradiente",
+        "tex": "\\Delta C/\\Delta x=50\\,\\mathrm{mol/cm^4}"
+      }
+    ],
+    "asked": "Determinar la magnitud del flujo total y cómo responde al cambio de espesor.",
+    "prerequisites": [
+      "Gradiente de concentración",
+      "Ley de Fick en una dimensión"
+    ],
+    "method": "Multiplicar difusividad, área y gradiente para hallar la rapidez de transporte.",
+    "basicIntro": "Las moléculas se mueven netamente desde zonas más concentradas hacia zonas menos concentradas.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Gradiente de concentración",
+        "explanation": "Divide la diferencia de concentración entre el espesor.",
+        "formula": "\\Delta C/\\Delta x=5/0.1=50",
+        "why": "Mide qué tan empinada es la caída a través de la membrana.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la magnitud del gradiente (cinco entre cero punto uno).",
+          "formula": "5/0.1",
+          "answer": "50",
+          "unit": "",
+          "hint": "Dividir entre cero punto uno equivale a multiplicar por diez.",
+          "explain": "Cincuenta."
+        }
+      },
+      {
+        "title": "Flujo por unidad de área",
+        "explanation": "Multiplica la difusividad por el gradiente.",
+        "formula": "J=0.02\\cdot50=1",
+        "why": "Flujo neto por cada centímetro cuadrado.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la magnitud de la densidad de flujo.",
+          "formula": "0.02\\cdot50",
+          "answer": "1",
+          "unit": "",
+          "hint": "Cero punto cero dos por cincuenta.",
+          "explain": "Uno."
+        }
+      },
+      {
+        "title": "Flujo total a través del área",
+        "explanation": "Multiplica la densidad de flujo por los dos centímetros cuadrados.",
+        "formula": "I=J\\cdot A=1\\cdot2=2",
+        "why": "Más área superficial permite mayor intercambio celular.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el flujo total multiplicando por el área dos.",
+          "formula": "1\\cdot2",
+          "answer": "2",
+          "unit": "",
+          "hint": "Uno por dos.",
+          "explain": "Dos."
+        }
+      },
+      {
+        "title": "Sentido del transporte",
+        "explanation": "La difusión pasiva nunca requiere gasto energético celular.",
+        "formula": "\\text{Alta}\\to\\text{baja concentración}",
+        "why": "A favor del gradiente.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿En qué dirección ocurre la difusión pasiva neta?",
+          "formula": "J=-D\\nabla C",
+          "options": [
+            "De mayor a menor concentración",
+            "De menor a mayor concentración",
+            "Solo en dirección vertical"
+          ],
+          "answer": "0",
+          "hint": "Signo negativo en Fick.",
+          "explain": "Baja la concentración."
+        }
+      },
+      {
+        "title": "Efecto de duplicar el espesor",
+        "explanation": "Si la membrana es el doble de gruesa, el gradiente y el flujo se reducen a la mitad.",
+        "formula": "J\\propto 1/\\Delta x",
+        "why": "Por eso los alvéolos y capilares son muy delgados.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si duplicas el espesor de la membrana manteniendo todo igual, ¿qué ocurre con el flujo?",
+          "formula": "\\Delta x\\to2\\Delta x",
+          "options": [
+            "Se reduce a la mitad",
+            "Se duplica",
+            "No cambia"
+          ],
+          "answer": "0",
+          "hint": "Espesor está en el denominador.",
+          "explain": "Baja a la mitad."
+        }
+      },
+      {
+        "title": "Estado de equilibrio",
+        "explanation": "Cuando ambas concentraciones se igualan, el flujo neto es cero.",
+        "formula": "\\Delta C=0\\implies J=0",
+        "why": "Las moléculas siguen agitándose pero se compensan.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es el flujo neto si ambos lados tienen exactamente la misma concentración?",
+          "formula": "0",
+          "answer": "0",
+          "unit": "",
+          "hint": "Sin gradiente no hay flujo neto.",
+          "explain": "Cero."
+        }
+      }
+    ],
+    "resultTex": "J=1,\\quad I=2",
+    "interpretation": "El transporte aumenta proporcionalmente con el área y disminuye con el espesor de la membrana.",
+    "check": {
+      "text": "Cálculo directo del flujo total:",
+      "tex": "D\\cdot A\\cdot\\frac{\\Delta C}{\\Delta x}=0.02\\cdot2\\cdot50=2"
+    },
+    "commonMistakes": [
+      "Olvidar el signo negativo que marca sentido de alta a baja concentración.",
+      "Multiplicar por el espesor en lugar de dividir."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Si el flujo actual es seis y se triplica el espesor de la membrana, ¿cuál será el nuevo flujo?",
+      "formula": "6/3",
+      "answer": "2",
+      "unit": "",
+      "hint": "Divide entre tres.",
+      "explain": "Dos."
+    }
+  },
+  {
+    "id": "bandgap",
+    "number": 53,
+    "subjectId": "fisica-estado-solido",
+    "lessonId": "bandas",
+    "topic": "Bandas de energía",
+    "title": "Brecha prohibida en silicio y semiconductores",
+    "source": {
+      "reference": "Física del Estado Sólido · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Compara la brecha prohibida del silicio (\\(E_g\\approx1.1\\,\\mathrm{eV}\\)) frente a un aislante (\\(E_g\\approx6\\,\\mathrm{eV}\\)) ante fotones de \\(1.8\\,\\mathrm{eV}\\).",
+    "known": [
+      {
+        "label": "Brecha del silicio",
+        "tex": "E_g(\\mathrm{Si})=1.1\\,\\mathrm{eV}"
+      },
+      {
+        "label": "Fotón incidente",
+        "tex": "E_f=1.8\\,\\mathrm{eV}"
+      }
+    ],
+    "asked": "Determinar absorción óptica, energía sobrante y comportamiento de conductividad térmica.",
+    "prerequisites": [
+      "Banda de valencia y de conducción",
+      "Energía de un fotón"
+    ],
+    "method": "Comparar la energía de excitación con la brecha prohibida del material.",
+    "basicIntro": "Un electrón solo conduce corriente si logra saltar hacia la banda de conducción.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Condición de absorción en silicio",
+        "explanation": "Compara la energía del fotón contra uno punto uno electronvolts.",
+        "formula": "1.8>1.1",
+        "why": "Supera la brecha y promueve electrones.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Absorbe el silicio un fotón de uno punto ocho electronvolts?",
+          "formula": "1.8 > 1.1",
+          "options": [
+            "Sí, genera un par electrón-hueco",
+            "No, lo refleja siempre",
+            "Se vuelve superconductor"
+          ],
+          "answer": "0",
+          "hint": "Compara con uno punto uno.",
+          "explain": "Sí lo absorbe."
+        }
+      },
+      {
+        "title": "Energía excedente",
+        "explanation": "Calcula la energía liberada como vibración térmica o cinética tras el salto.",
+        "formula": "1.8-1.1=0.7\\,\\mathrm{eV}",
+        "why": "Diferencia entre el fotón y la brecha.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la energía sobrante en electronvolts.",
+          "formula": "1.8-1.1",
+          "answer": "0.7",
+          "unit": "eV",
+          "hint": "Uno punto ocho menos uno punto uno.",
+          "explain": "Cero punto siete electronvolts."
+        }
+      },
+      {
+        "title": "Comportamiento del aislante",
+        "explanation": "El fotón no alcanza los seis electronvolts del aislante.",
+        "formula": "1.8<6",
+        "why": "El material resulta transparente a esa luz.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Puede ese mismo fotón excitar al aislante de seis electronvolts?",
+          "formula": "1.8 < 6",
+          "options": [
+            "No, es insuficiente",
+            "Sí, con gran margen",
+            "Lo convierte en metal"
+          ],
+          "answer": "0",
+          "hint": "Menor que la brecha.",
+          "explain": "No se absorbe."
+        }
+      },
+      {
+        "title": "Efecto de la temperatura",
+        "explanation": "Al calentar un semiconductor intrínseco aumenta su número de portadores.",
+        "formula": "T\\uparrow\\implies\\sigma\\uparrow",
+        "why": "Opuesto al comportamiento típico de un metal puro.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cómo cambia la conductividad de un semiconductor intrínseco al aumentar moderadamente su temperatura?",
+          "formula": "n_i\\propto e^{-E_g/(2k_BT)}",
+          "options": [
+            "Aumenta",
+            "Disminuye a cero",
+            "No depende nunca"
+          ],
+          "answer": "0",
+          "hint": "Más electrones saltan la brecha.",
+          "explain": "Aumenta la conductividad."
+        }
+      },
+      {
+        "title": "Doble carga en conducción",
+        "explanation": "Cada excitación deja un hueco positivo libre en la banda de valencia.",
+        "formula": "1\\text{ fotón}\\to1e^-+1h^+",
+        "why": "Ambos contribuyen a la corriente.",
+        "question": {
+          "type": "number",
+          "prompt": "Si se absorben diez fotones eficaces, ¿cuántos electrones y huecos en total se crean?",
+          "formula": "10+10",
+          "answer": "20",
+          "unit": "",
+          "hint": "Diez electrones más diez huecos.",
+          "explain": "Veinte portadores."
+        }
+      },
+      {
+        "title": "Brecha típica del germanio",
+        "explanation": "El germanio tiene una brecha menor cercana a cero punto sesenta y siete electronvolts.",
+        "formula": "E_g(\\mathrm{Ge})<E_g(\\mathrm{Si})",
+        "why": "Conduce más térmicamente a temperatura ambiente.",
+        "question": {
+          "type": "choice",
+          "prompt": "Con menor brecha prohibida, ¿qué material genera más portadores térmicos a igual temperatura?",
+          "formula": "0.67 < 1.1",
+          "options": [
+            "Germanio",
+            "Silicio",
+            "Diamante"
+          ],
+          "answer": "0",
+          "hint": "Menor barrera energética.",
+          "explain": "Germanio."
+        }
+      }
+    ],
+    "resultTex": "\\Delta E=0.7\\,\\mathrm{eV}\\quad (\\text{silicio absorbe; aislante no})",
+    "interpretation": "El silicio genera pares electrón-hueco con luz visible; el aislante permanece transparente.",
+    "check": {
+      "text": "Balance del salto en silicio:",
+      "tex": "E_g+\\Delta E=1.1+0.7=1.8\\,\\mathrm{eV}"
+    },
+    "commonMistakes": [
+      "Confundir tendencia térmica de semiconductores con la de metales.",
+      "Suponer que toda luz visible atraviesa el silicio."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Cuánta energía excedente en electronvolts queda si un fotón de dos punto cinco electronvolts incide en silicio?",
+      "formula": "2.5-1.1",
+      "answer": "1.4",
+      "unit": "eV",
+      "hint": "Resta uno punto uno.",
+      "explain": "Uno punto cuatro electronvolts."
+    }
+  },
+  {
+    "id": "expdecaymod",
+    "number": 54,
+    "subjectId": "modelado-fenomenos-fisicos",
+    "lessonId": "decaimiento",
+    "topic": "Modelado exponencial",
+    "title": "Enfriamiento y vida media de un fenómeno físico",
+    "source": {
+      "reference": "Introducción al Modelado de Fenómenos Físicos · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Una magnitud decae reduciéndose a la mitad cada \\(4\\,\\mathrm{min}\\) desde un valor inicial de \\(160\\) unidades.",
+    "known": [
+      {
+        "label": "Valor inicial",
+        "tex": "N_0=160"
+      },
+      {
+        "label": "Vida media",
+        "tex": "t_{1/2}=4\\,\\mathrm{min}"
+      }
+    ],
+    "asked": "Determinar el número de vidas medias, el valor restante y comprobar el modelo exponencial.",
+    "prerequisites": [
+      "Potencias enteras",
+      "Modelo de decaimiento exponencial"
+    ],
+    "method": "Contar intervalos de vida media y multiplicar repetidamente por un medio.",
+    "basicIntro": "En un proceso exponencial, la fracción perdida en cada intervalo igual es siempre la misma.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Intervalos tras ocho minutos",
+        "explanation": "Divide el tiempo entre la vida media.",
+        "formula": "8/4=2",
+        "why": "Han ocurrido dos reducciones a la mitad.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántas vidas medias han pasado en ocho minutos?",
+          "formula": "8/4",
+          "answer": "2",
+          "unit": "",
+          "hint": "Ocho entre cuatro.",
+          "explain": "Dos."
+        }
+      },
+      {
+        "title": "Valor a los ocho minutos",
+        "explanation": "Divide dos veces entre dos.",
+        "formula": "160\\cdot(1/2)^2=40",
+        "why": "Queda la cuarta parte del valor inicial.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuánto vale la magnitud tras ocho minutos?",
+          "formula": "160/4",
+          "answer": "40",
+          "unit": "",
+          "hint": "Ciento sesenta entre cuatro.",
+          "explain": "Cuarenta."
+        }
+      },
+      {
+        "title": "Valor a los doce minutos",
+        "explanation": "Tres vidas medias implican multiplicar por un octavo.",
+        "formula": "160/8=20",
+        "why": "Cada cuatro minutos se vuelve a dividir entre dos.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuánto vale tras doce minutos?",
+          "formula": "160/8",
+          "answer": "20",
+          "unit": "",
+          "hint": "La mitad de cuarenta.",
+          "explain": "Veinte."
+        }
+      },
+      {
+        "title": "Fracción restante en cuatro vidas medias",
+        "explanation": "Eleva un medio a la cuarta potencia.",
+        "formula": "(1/2)^4=1/16",
+        "why": "Equivale a seis punto veinticinco por ciento.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Qué porcentaje queda tras dieciséis minutos?",
+          "formula": "(1/16)\\cdot100",
+          "answer": "6.25",
+          "unit": "%",
+          "hint": "Divide cien entre dieciséis.",
+          "explain": "Seis punto veinticinco por ciento."
+        }
+      },
+      {
+        "title": "Análisis dimensional del exponente",
+        "explanation": "El exponente de una función exponencial debe carecer de dimensiones.",
+        "formula": "[kt]=1\\implies [k]=\\mathrm{min}^{-1}",
+        "why": "Indispensable en todo modelado físico.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si el tiempo se mide en minutos, ¿qué unidades tiene la constante de decaimiento?",
+          "formula": "e^{-kt}",
+          "options": [
+            "Minutos a la menos uno",
+            "Minutos",
+            "Metros"
+          ],
+          "answer": "0",
+          "hint": "El producto debe ser adimensional.",
+          "explain": "Inverso de minutos."
+        }
+      },
+      {
+        "title": "Carácter asintótico",
+        "explanation": "El modelo nunca alcanza exactamente cero en tiempo finito.",
+        "formula": "N(t)>0\\ \\forall t",
+        "why": "Siempre queda una fracción positiva por pequeña que sea.",
+        "question": {
+          "type": "choice",
+          "prompt": "Según el modelo ideal, ¿alcanza exactamente cero en un tiempo finito?",
+          "formula": "160e^{-kt}",
+          "options": [
+            "No, tiende asintóticamente a cero",
+            "Sí, a los dos tiempos medios",
+            "Se vuelve negativo"
+          ],
+          "answer": "0",
+          "hint": "Una exponencial real es siempre positiva.",
+          "explain": "Se aproxima a cero sin tocarlo."
+        }
+      }
+    ],
+    "resultTex": "N(8)=40,\\quad N(12)=20,\\quad [k]=\\mathrm{min}^{-1}",
+    "interpretation": "Cada cuatro minutos la cantidad se divide entre dos de manera consistente y adimensional en el exponente.",
+    "check": {
+      "text": "Verificación de la razón constante:",
+      "tex": "\\frac{N(12)}{N(8)}=\\frac{20}{40}=\\frac{1}{2}"
+    },
+    "commonMistakes": [
+      "Restar una cantidad fija en lugar de dividir por un factor constante.",
+      "Asignar unidades de tiempo directamente al exponente."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Una magnitud de doscientos baja a la mitad cada cinco minutos. ¿Cuánto queda tras diez minutos?",
+      "formula": "200/4",
+      "answer": "50",
+      "unit": "",
+      "hint": "Dos vidas medias.",
+      "explain": "Cincuenta."
+    }
+  },
+  {
+    "id": "gaussflux",
+    "number": 55,
+    "subjectId": "fundamentos-tem",
+    "lessonId": "gauss",
+    "topic": "Ley de Gauss",
+    "title": "Flujo eléctrico y carga encerrada",
+    "source": {
+      "reference": "Fundamentos de Teoría Electromagnética · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un campo uniforme \\(E=50\\,\\mathrm{N/C}\\) atraviesa perpendicularmente una cara plana de área \\(0.4\\,\\mathrm{m^2}\\).",
+    "known": [
+      {
+        "label": "Campo eléctrico",
+        "tex": "E=50\\,\\mathrm{N/C}"
+      },
+      {
+        "label": "Área",
+        "tex": "A=0.4\\,\\mathrm{m^2}"
+      }
+    ],
+    "asked": "Determinar el flujo máximo, su variación con el ángulo y el significado de la ley de Gauss.",
+    "prerequisites": [
+      "Producto punto",
+      "Concepto de flujo vectorial"
+    ],
+    "method": "Multiplicar campo, área y coseno del ángulo respecto a la normal.",
+    "basicIntro": "El flujo cuenta cuántas líneas de campo cruzan una superficie.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Flujo perpendicular",
+        "explanation": "Al ser paralelo a la normal, el coseno vale uno.",
+        "formula": "\\Phi=EA=50\\cdot0.4=20",
+        "why": "Valor máximo posible para esa área.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el flujo eléctrico máximo.",
+          "formula": "50\\cdot0.4",
+          "answer": "20",
+          "unit": "",
+          "hint": "Cincuenta por cero punto cuatro.",
+          "explain": "Veinte."
+        }
+      },
+      {
+        "title": "Inclinación de sesenta grados",
+        "explanation": "Multiplica por coseno de sesenta grados (cero punto cinco).",
+        "formula": "\\Phi=20\\cdot0.5=10",
+        "why": "Solo cuenta la componente normal.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el flujo si la normal forma sesenta grados con el campo.",
+          "formula": "20\\cdot0.5",
+          "answer": "10",
+          "unit": "",
+          "hint": "La mitad de veinte.",
+          "explain": "Diez."
+        }
+      },
+      {
+        "title": "Flujo rasante",
+        "explanation": "Si el campo es paralelo a la superficie, forma noventa grados con la normal.",
+        "formula": "\\cos90^\\circ=0\\implies\\Phi=0",
+        "why": "Ninguna línea atraviesa la cara.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es el flujo si el campo roza paralelamente la superficie?",
+          "formula": "20\\cdot0",
+          "answer": "0",
+          "unit": "",
+          "hint": "Coseno de noventa es cero.",
+          "explain": "Cero."
+        }
+      },
+      {
+        "title": "Superficie cerrada sin carga",
+        "explanation": "En campo uniforme, lo que entra por un lado sale por el otro.",
+        "formula": "q_{\\text{enc}}=0\\implies\\Phi_{\\text{neto}}=0",
+        "why": "Consecuencia directa de la ley de Gauss.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es el flujo neto a través de un cubo cerrado en un campo uniforme sin cargas dentro?",
+          "formula": "0",
+          "answer": "0",
+          "unit": "",
+          "hint": "Flujo entrante cancela al saliente.",
+          "explain": "Cero."
+        }
+      },
+      {
+        "title": "Carga externa",
+        "explanation": "Las cargas fuera de la superficie gaussiana no cambian el flujo neto total.",
+        "formula": "\\Phi_{\\text{neto}}=\\frac{q_{\\text{enc}}}{\\varepsilon_0}",
+        "why": "Aunque sí pueden alterar el campo local en cada punto.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si colocas una carga positiva fuera de una esfera cerrada vacía, ¿cuál es su flujo neto?",
+          "formula": "q_{\\text{enc}}=0",
+          "options": [
+            "Cero",
+            "Positivo",
+            "Negativo"
+          ],
+          "answer": "0",
+          "hint": "Solo cuenta la carga encerrada.",
+          "explain": "Cero."
+        }
+      },
+      {
+        "title": "Escalamiento de radio",
+        "explanation": "Duplicar el radio de una esfera centrada en una carga puntual conserva el flujo neto.",
+        "formula": "\\Phi=q/\\varepsilon_0",
+        "why": "Aumenta el área por cuatro pero el campo baja por cuatro.",
+        "question": {
+          "type": "choice",
+          "prompt": "Si duplicas el radio de una esfera centrada en una carga puntual, ¿cómo cambia el flujo neto?",
+          "formula": "4r^2\\cdot\\frac{1}{4r^2}",
+          "options": [
+            "No cambia",
+            "Se cuadruplica",
+            "Se reduce a la mitad"
+          ],
+          "answer": "0",
+          "hint": "La carga encerrada es idéntica.",
+          "explain": "El flujo permanece constante."
+        }
+      }
+    ],
+    "resultTex": "\\Phi_{\\max}=20\\,\\mathrm{N\\cdot m^2/C},\\quad \\Phi_{60^\\circ}=10",
+    "interpretation": "El flujo depende del ángulo respecto a la normal y el flujo neto cerrado depende únicamente de la carga interior.",
+    "check": {
+      "text": "Razón entre flujo a sesenta grados y máximo:",
+      "tex": "\\frac{10}{20}=\\cos60^\\circ=0.5"
+    },
+    "commonMistakes": [
+      "Medir el ángulo respecto al plano en vez de la normal.",
+      "Incluir cargas externas en la carga encerrada."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Calcula el flujo de un campo uniforme de ochenta sobre un área perpendicular de cero punto veinticinco metros cuadrados.",
+      "formula": "80\\cdot0.25",
+      "answer": "20",
+      "unit": "",
+      "hint": "Un cuarto de ochenta.",
+      "explain": "Veinte."
+    }
+  },
+  {
+    "id": "efieldpoint",
+    "number": 56,
+    "subjectId": "sistemas-tem",
+    "lessonId": "campoelectrico",
+    "topic": "Campo eléctrico",
+    "title": "Superposición de campos eléctricos en una línea",
+    "source": {
+      "reference": "Sistemas de Teoría Electromagnética · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Calcula el campo eléctrico de una carga puntual \\(q=4\\,\\mathrm{nC}\\) a \\(r=2\\,\\mathrm{m}\\) (usa \\(k=9\\times10^9\\)) y analiza la ley del inverso del cuadrado.",
+    "known": [
+      {
+        "label": "Constante eléctrica",
+        "tex": "k=9\\times10^9"
+      },
+      {
+        "label": "Carga",
+        "tex": "q=4\\times10^{-9}\\,\\mathrm{C}"
+      }
+    ],
+    "asked": "Determinar la intensidad del campo, su variación con la distancia y la fuerza sobre una carga de prueba.",
+    "prerequisites": [
+      "Ley de Coulomb",
+      "Principio de superposición"
+    ],
+    "method": "Evaluar la magnitud radial y escalar usando la inversa del cuadrado.",
+    "basicIntro": "El campo eléctrico indica cuánta fuerza sentiría cada coulomb colocado en ese punto.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Producto k por q",
+        "explanation": "Los exponentes de diez a la nueve y menos nueve se cancelan.",
+        "formula": "kq=9\\cdot4=36",
+        "why": "Simplificación directa de unidades.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el producto de la constante eléctrica por la carga.",
+          "formula": "9\\cdot4",
+          "answer": "36",
+          "unit": "",
+          "hint": "Nueve por cuatro.",
+          "explain": "Treinta y seis."
+        }
+      },
+      {
+        "title": "Cuadrado de la distancia",
+        "explanation": "Eleva dos metros al cuadrado.",
+        "formula": "r^2=4\\,\\mathrm{m^2}",
+        "why": "El campo decae rápidamente con el radio.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el cuadrado de la distancia dos metros.",
+          "formula": "2^2",
+          "answer": "4",
+          "unit": "m^2",
+          "hint": "Dos al cuadrado.",
+          "explain": "Cuatro."
+        }
+      },
+      {
+        "title": "Magnitud del campo",
+        "explanation": "Divide treinta y seis entre cuatro.",
+        "formula": "E=36/4=9\\,\\mathrm{N/C}",
+        "why": "Intensidad en ese punto del espacio.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el campo eléctrico en newtons por coulomb.",
+          "formula": "36/4",
+          "answer": "9",
+          "unit": "N/C",
+          "hint": "Treinta y seis entre cuatro.",
+          "explain": "Nueve newtons por coulomb."
+        }
+      },
+      {
+        "title": "Al alejarse el doble",
+        "explanation": "Duplicar el radio reduce el campo a la cuarta parte.",
+        "formula": "E(4\\,\\mathrm{m})=9/4=2.25",
+        "why": "Consecuencia de la simetría esférica.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuánto vale el campo a cuatro metros de la misma carga?",
+          "formula": "9/4",
+          "answer": "2.25",
+          "unit": "N/C",
+          "hint": "Divide nueve entre cuatro.",
+          "explain": "Dos punto veinticinco."
+        }
+      },
+      {
+        "title": "Fuerza sobre carga de prueba",
+        "explanation": "Multiplica el campo por la carga colocada.",
+        "formula": "F=q_0E",
+        "why": "En el punto medio de dos cargas iguales del mismo signo el campo es cero.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos newtons siente una carga de dos coulombs en un campo de nueve?",
+          "formula": "2\\cdot9",
+          "answer": "18",
+          "unit": "N",
+          "hint": "Dos por nueve.",
+          "explain": "Dieciocho newtons."
+        }
+      },
+      {
+        "title": "Anulación por simetría",
+        "explanation": "En el punto medio entre dos cargas idénticas los vectores son opuestos.",
+        "formula": "E_1-E_2=0",
+        "why": "La suma vectorial se cancela.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál es el campo neto exactamente a la mitad entre dos cargas positivas idénticas?",
+          "formula": "0",
+          "answer": "0",
+          "unit": "N/C",
+          "hint": "Campos iguales y opuestos.",
+          "explain": "Cero."
+        }
+      }
+    ],
+    "resultTex": "E(2\\,\\mathrm{m})=9\\,\\mathrm{N/C},\\quad E(4\\,\\mathrm{m})=2.25\\,\\mathrm{N/C}",
+    "interpretation": "El campo apunta radialmente hacia afuera de la carga positiva y disminuye con el cuadrado de la distancia.",
+    "check": {
+      "text": "Razón de campos al duplicar el radio:",
+      "tex": "\\frac{E(4)}{E(2)}=\\frac{2.25}{9}=\\frac{1}{4}"
+    },
+    "commonMistakes": [
+      "Dividir entre la distancia lineal en vez de su cuadrado.",
+      "Sumar magnitudes ignorando direcciones opuestas."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Una carga de dos nanocoulombs produce a un metro qué campo (usa k igual a nueve por diez a la nueve).",
+      "formula": "18/1",
+      "answer": "18",
+      "unit": "N/C",
+      "hint": "Multiplica nueve por dos.",
+      "explain": "Dieciocho newtons por coulomb."
+    }
+  },
+  {
+    "id": "gascombine",
+    "number": 57,
+    "subjectId": "sistemas-quimicos",
+    "lessonId": "gasideal",
+    "topic": "Gases ideales",
+    "title": "Transformación isotérmica y escala kelvin",
+    "source": {
+      "reference": "Sistemas Químicos en Ingeniería · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Un gas ideal ocupa \\(6\\,\\mathrm{L}\\) a \\(2\\,\\mathrm{atm}\\) y temperatura constante de \\(300\\,\\mathrm{K}\\). Se comprime hasta \\(2\\,\\mathrm{L}\\).",
+    "known": [
+      {
+        "label": "Estado inicial",
+        "tex": "P_1=2\\,\\mathrm{atm},\\quad V_1=6\\,\\mathrm{L}"
+      },
+      {
+        "label": "Volumen final",
+        "tex": "V_2=2\\,\\mathrm{L}"
+      }
+    ],
+    "asked": "Determinar la nueva presión y comprobar el requisito de temperatura absoluta.",
+    "prerequisites": [
+      "Ley de Boyle",
+      "Conversión entre Celsius y kelvin"
+    ],
+    "method": "Conservar el producto presión por volumen cuando la temperatura y moles permanecen fijos.",
+    "basicIntro": "Comprimir un gas sin cambiar su temperatura concentra los choques moleculares en menos espacio.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Constante isotérmica",
+        "explanation": "Multiplica presión y volumen iniciales.",
+        "formula": "P_1V_1=2\\cdot6=12",
+        "why": "Se conserva en toda la compresión.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el producto inicial presión por volumen.",
+          "formula": "2\\cdot6",
+          "answer": "12",
+          "unit": "",
+          "hint": "Dos por seis.",
+          "explain": "Doce."
+        }
+      },
+      {
+        "title": "Presión final",
+        "explanation": "Divide doce entre dos litros.",
+        "formula": "P_2=12/2=6\\,\\mathrm{atm}",
+        "why": "Al reducir el volumen a un tercio la presión se triplica.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la presión final en atmósferas.",
+          "formula": "12/2",
+          "answer": "6",
+          "unit": "atm",
+          "hint": "Doce entre dos.",
+          "explain": "Seis atmósferas."
+        }
+      },
+      {
+        "title": "Escala absoluta",
+        "explanation": "La ecuación de gas ideal siempre exige kelvin.",
+        "formula": "T(\\mathrm{K})=T(^\\circ\\mathrm{C})+273",
+        "why": "Cero Celsius no significa ausencia de energía cinética.",
+        "question": {
+          "type": "number",
+          "prompt": "A cuántos kelvin equivale aproximadamente veintisiete grados Celsius (usa doscientos setenta y tres).",
+          "formula": "27+273",
+          "answer": "300",
+          "unit": "K",
+          "hint": "Suma doscientos setenta y tres.",
+          "explain": "Trescientos kelvin."
+        }
+      },
+      {
+        "title": "Expansión al doble",
+        "explanation": "Si el volumen inicial se duplica a temperatura constante, la presión cae a la mitad.",
+        "formula": "P=12/12=1\\,\\mathrm{atm}",
+        "why": "Proporcionalidad inversa.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuál sería la presión si el gas se expandiera a doce litros?",
+          "formula": "12/12",
+          "answer": "1",
+          "unit": "atm",
+          "hint": "Doce entre doce.",
+          "explain": "Una atmósfera."
+        }
+      },
+      {
+        "title": "Calentamiento isocórico",
+        "explanation": "Si se duplica la temperatura en kelvin a volumen fijo, la presión se duplica.",
+        "formula": "P\\propto T",
+        "why": "Ley de Gay-Lussac.",
+        "question": {
+          "type": "number",
+          "prompt": "Si un gas a dos atmósferas y trescientos kelvin se calienta a seiscientos kelvin a volumen constante, ¿qué presión alcanza?",
+          "formula": "2\\cdot(600/300)",
+          "answer": "4",
+          "unit": "atm",
+          "hint": "Duplica la presión.",
+          "explain": "Cuatro atmósferas."
+        }
+      },
+      {
+        "title": "Límite de validez",
+        "explanation": "El modelo ideal falla a presiones muy altas o temperaturas muy bajas.",
+        "formula": "\\text{Baja }P,\\;\\text{alta }T",
+        "why": "Allí importan el volumen propio y las atracciones intermoleculares.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿En qué condiciones se comporta más idealmente un gas real?",
+          "formula": "PV=nRT",
+          "options": [
+            "Baja presión y alta temperatura",
+            "Muy alta presión y muy baja temperatura",
+            "En estado sólido"
+          ],
+          "answer": "0",
+          "hint": "Moléculas lejanas y rápidas.",
+          "explain": "Las interacciones se vuelven despreciables."
+        }
+      }
+    ],
+    "resultTex": "P_2=6\\,\\mathrm{atm},\\quad P_1V_1=P_2V_2=12",
+    "interpretation": "Al comprimir isotérmicamente a un tercio del volumen, la presión se triplica.",
+    "check": {
+      "text": "Igualdad del producto de estado:",
+      "tex": "2\\cdot6=6\\cdot2=12\\,\\mathrm{atm\\cdot L}"
+    },
+    "commonMistakes": [
+      "Usar grados Celsius en la ecuación de gas ideal.",
+      "Invertir la proporcionalidad de la ley de Boyle."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Un gas a cuatro atmósferas y tres litros se expande isotérmicamente a seis litros. Halla la nueva presión.",
+      "formula": "12/6",
+      "answer": "2",
+      "unit": "atm",
+      "hint": "Doce entre seis.",
+      "explain": "Dos atmósferas."
+    }
+  },
+  {
+    "id": "mineralmol",
+    "number": 58,
+    "subjectId": "quimica-ciencias-tierra",
+    "lessonId": "mol",
+    "topic": "Estequiometría mineral",
+    "title": "Composición molar de un carbonato",
+    "source": {
+      "reference": "Química de Ciencias de la Tierra · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Analiza una muestra pura de calcita (\\(\\mathrm{CaCO_3}\\)) con masa molar \\(100\\,\\mathrm{g/mol}\\) y masa total \\(250\\,\\mathrm{g}\\).",
+    "known": [
+      {
+        "label": "Masa molar",
+        "tex": "M=100\\,\\mathrm{g/mol}"
+      },
+      {
+        "label": "Masa de muestra",
+        "tex": "m=250\\,\\mathrm{g}"
+      }
+    ],
+    "asked": "Determinar los moles de calcita, el oxígeno contenido y la masa de calcio presente.",
+    "prerequisites": [
+      "Masa molar",
+      "Relación entre gramos y moles"
+    ],
+    "method": "Convertir masa a moles y usar subíndices químicos como razones molares.",
+    "basicIntro": "El mol traduce gramos medibles en la balanza a conteos exactos de átomos y fórmulas.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Moles de calcita",
+        "explanation": "Divide masa entre masa molar.",
+        "formula": "n=250/100=2.5\\,\\mathrm{mol}",
+        "why": "Base de todo cálculo estequiométrico.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula cuántos moles hay en doscientos cincuenta gramos de calcita.",
+          "formula": "250/100",
+          "answer": "2.5",
+          "unit": "mol",
+          "hint": "Doscientos cincuenta entre cien.",
+          "explain": "Dos punto cinco moles."
+        }
+      },
+      {
+        "title": "Moles de átomos de oxígeno",
+        "explanation": "Cada unidad de carbonato contiene tres oxígenos.",
+        "formula": "n_O=3\\cdot2.5=7.5\\,\\mathrm{mol}",
+        "why": "Multiplica por el subíndice tres.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos moles de oxígeno contiene la muestra?",
+          "formula": "3\\cdot2.5",
+          "answer": "7.5",
+          "unit": "mol",
+          "hint": "Tres por dos punto cinco.",
+          "explain": "Siete punto cinco moles."
+        }
+      },
+      {
+        "title": "Masa de oxígeno",
+        "explanation": "Multiplica por dieciséis gramos por mol.",
+        "formula": "m_O=7.5\\cdot16=120\\,\\mathrm{g}",
+        "why": "Aporte del oxígeno al mineral.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la masa de oxígeno en gramos.",
+          "formula": "7.5\\cdot16",
+          "answer": "120",
+          "unit": "g",
+          "hint": "Siete punto cinco por dieciséis.",
+          "explain": "Ciento veinte gramos."
+        }
+      },
+      {
+        "title": "Masa de calcio",
+        "explanation": "Con masa molar cuarenta gramos por mol.",
+        "formula": "m_{Ca}=2.5\\cdot40=100\\,\\mathrm{g}",
+        "why": "Un mol de calcio por cada mol de calcita.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la masa de calcio en gramos.",
+          "formula": "2.5\\cdot40",
+          "answer": "100",
+          "unit": "g",
+          "hint": "Dos punto cinco por cuarenta.",
+          "explain": "Cien gramos."
+        }
+      },
+      {
+        "title": "Conservación para carbono",
+        "explanation": "Resta calcio y oxígeno a la masa total.",
+        "formula": "m_C=250-100-120=30\\,\\mathrm{g}",
+        "why": "Coincide con dos punto cinco moles por doce.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula la masa de carbono en gramos.",
+          "formula": "250-220",
+          "answer": "30",
+          "unit": "g",
+          "hint": "Doscientos cincuenta menos doscientos veinte.",
+          "explain": "Treinta gramos."
+        }
+      },
+      {
+        "title": "Porcentaje másico de calcio",
+        "explanation": "Divide cuarenta entre cien gramos por mol.",
+        "formula": "\\%Ca=40\\%",
+        "why": "Propiedad intensiva del mineral puro.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el porcentaje en masa del calcio en la calcita.",
+          "formula": "(40/100)\\cdot100",
+          "answer": "40",
+          "unit": "%",
+          "hint": "Cuarenta sobre cien.",
+          "explain": "Cuarenta por ciento."
+        }
+      }
+    ],
+    "resultTex": "n=2.5\\,\\mathrm{mol},\\quad m_{Ca}=100\\,\\mathrm{g},\\quad m_O=120\\,\\mathrm{g},\\quad m_C=30\\,\\mathrm{g}",
+    "interpretation": "Los tres elementos suman exactamente los doscientos cincuenta gramos de la muestra.",
+    "check": {
+      "text": "Balance de conservación de masa:",
+      "tex": "100+120+30=250\\,\\mathrm{g}"
+    },
+    "commonMistakes": [
+      "Olvidar multiplicar por el subíndice tres del oxígeno.",
+      "Confundir masa molar con masa de muestra."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Cuántos gramos pesan tres moles de carbono (doce gramos por mol)?",
+      "formula": "3\\cdot12",
+      "answer": "36",
+      "unit": "g",
+      "hint": "Tres por doce.",
+      "explain": "Treinta y seis gramos."
+    }
+  },
+  {
+    "id": "stoichlimit",
+    "number": 59,
+    "subjectId": "quimica-inorganica",
+    "lessonId": "estequiometria",
+    "topic": "Estequiometría inorgánica",
+    "title": "Reactivo limitante y rendimiento en síntesis",
+    "source": {
+      "reference": "Química Inorgánica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "En la síntesis \\(2\\mathrm{H_2}+\\mathrm{O_2}\\to2\\mathrm{H_2O}\\) reaccionan \\(6\\,\\mathrm{mol}\\) de hidrógeno con \\(2\\,\\mathrm{mol}\\) de oxígeno.",
+    "known": [
+      {
+        "label": "Hidrógeno inicial",
+        "tex": "6\\,\\mathrm{mol}"
+      },
+      {
+        "label": "Oxígeno inicial",
+        "tex": "2\\,\\mathrm{mol}"
+      }
+    ],
+    "asked": "Identificar el reactivo limitante, el agua formada y el excedente sin reaccionar.",
+    "prerequisites": [
+      "Balanceo de ecuaciones",
+      "Razones molares"
+    ],
+    "method": "Dividir los moles disponibles entre su coeficiente para encontrar quién se agota primero.",
+    "basicIntro": "El reactivo limitante marca el techo de producto aunque sobre del otro.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Cociente para hidrógeno",
+        "explanation": "Divide seis entre el coeficiente dos.",
+        "formula": "6/2=3",
+        "why": "Permite tres lotes de reacción.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula los lotes que permite el hidrógeno.",
+          "formula": "6/2",
+          "answer": "3",
+          "unit": "",
+          "hint": "Seis entre dos.",
+          "explain": "Tres."
+        }
+      },
+      {
+        "title": "Cociente para oxígeno",
+        "explanation": "Divide dos entre el coeficiente uno.",
+        "formula": "2/1=2",
+        "why": "Solo permite dos lotes.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula los lotes que permite el oxígeno.",
+          "formula": "2/1",
+          "answer": "2",
+          "unit": "",
+          "hint": "Dos entre uno.",
+          "explain": "Dos."
+        }
+      },
+      {
+        "title": "Identificar el limitante",
+        "explanation": "El menor cociente se agota primero.",
+        "formula": "2<3\\implies\\mathrm{O_2}\\text{ limitante}",
+        "why": "Determina todo el producto formado.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cuál es el reactivo limitante?",
+          "formula": "6/2\\text{ vs }2/1",
+          "options": [
+            "Oxígeno",
+            "Hidrógeno",
+            "Agua"
+          ],
+          "answer": "0",
+          "hint": "El de menor número de lotes.",
+          "explain": "El oxígeno se agota primero."
+        }
+      },
+      {
+        "title": "Moles de agua producidos",
+        "explanation": "Multiplica los dos lotes por el coeficiente dos del agua.",
+        "formula": "n_{\\mathrm{H_2O}}=2\\cdot2=4\\,\\mathrm{mol}",
+        "why": "Máximo rendimiento teórico.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos moles de agua se producen como máximo?",
+          "formula": "2\\cdot2",
+          "answer": "4",
+          "unit": "mol",
+          "hint": "Dos por dos.",
+          "explain": "Cuatro moles."
+        }
+      },
+      {
+        "title": "Hidrógeno consumido",
+        "explanation": "Se gastan dos moles de hidrógeno por cada mol de oxígeno.",
+        "formula": "2\\cdot2=4\\,\\mathrm{mol}",
+        "why": "Se consume junto con todo el oxígeno.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos moles de hidrógeno quedan sin reaccionar?",
+          "formula": "6-4",
+          "answer": "2",
+          "unit": "mol",
+          "hint": "Seis iniciales menos cuatro gastados.",
+          "explain": "Dos moles."
+        }
+      },
+      {
+        "title": "Rendimiento porcentual",
+        "explanation": "Si experimentalmente se obtienen tres moles de agua, divide entre cuatro.",
+        "formula": "(3/4)\\cdot100=75\\%",
+        "why": "Compara lo real contra lo teórico.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el rendimiento porcentual si se obtienen tres moles de agua.",
+          "formula": "(3/4)\\cdot100",
+          "answer": "75",
+          "unit": "%",
+          "hint": "Tres entre cuatro por cien.",
+          "explain": "Setenta y cinco por ciento."
+        }
+      }
+    ],
+    "resultTex": "\\text{Limitante: }\\mathrm{O_2},\\quad n_{\\mathrm{H_2O}}=4\\,\\mathrm{mol},\\quad \\text{sobra }2\\,\\mathrm{mol}\\;\\mathrm{H_2}",
+    "interpretation": "Aunque hay más moles de hidrógeno, la estequiometría uno a dos hace que el oxígeno sea el reactivo limitante.",
+    "check": {
+      "text": "Conservación de átomos de hidrógeno:",
+      "tex": "4\\text{ (en agua)}+2\\text{ (sobrante)}=6\\,\\mathrm{mol}\\;\\mathrm{H_2}"
+    },
+    "commonMistakes": [
+      "Elegir el limitante solo por tener menor masa o moles sin dividir entre coeficientes.",
+      "Calcular el producto desde el reactivo en exceso."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "Con la misma ecuación, si hay cinco moles de oxígeno y ocho de hidrógeno, ¿cuántos moles de agua se forman?",
+      "formula": "8",
+      "answer": "8",
+      "unit": "mol",
+      "hint": "Aquí el hidrógeno limita (cuatro lotes por dos).",
+      "explain": "Ocho moles."
+    }
+  },
+  {
+    "id": "phscale",
+    "number": 60,
+    "subjectId": "biologia",
+    "lessonId": "acidez",
+    "topic": "Equilibrio ácido-base",
+    "title": "Escala logarítmica de acidez y amortiguamiento",
+    "source": {
+      "reference": "Biología · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Compara dos disoluciones biológicas con concentraciones de protones \\([\\mathrm{H^+}]=10^{-5}\\,\\mathrm{M}\\) y \\([\\mathrm{H^+}]=10^{-7}\\,\\mathrm{M}\\).",
+    "known": [
+      {
+        "label": "Muestra A",
+        "tex": "10^{-5}\\,\\mathrm{M}"
+      },
+      {
+        "label": "Muestra B",
+        "tex": "10^{-7}\\,\\mathrm{M}"
+      }
+    ],
+    "asked": "Determinar el pH de cada muestra, su acidez relativa y la concentración de hidroxilos.",
+    "prerequisites": [
+      "Logaritmo base diez",
+      "Producto iónico del agua"
+    ],
+    "method": "Aplicar el negativo del logaritmo decimal y la escala complementaria de potencias.",
+    "basicIntro": "Cada unidad que baja en la escala multiplica por diez la acidez real.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Valor de la muestra A",
+        "explanation": "Toma el negativo del exponente.",
+        "formula": "-\\log(10^{-5})=5",
+        "why": "Disolución ligeramente ácida.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el valor ácido de la muestra A.",
+          "formula": "-\\log(10^{-5})",
+          "answer": "5",
+          "unit": "",
+          "hint": "El exponente con signo positivo.",
+          "explain": "Cinco."
+        }
+      },
+      {
+        "title": "Valor de la muestra B",
+        "explanation": "Corresponde a agua pura a veinticinco grados.",
+        "formula": "-\\log(10^{-7})=7",
+        "why": "Punto neutro.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el valor de la muestra B.",
+          "formula": "-\\log(10^{-7})",
+          "answer": "7",
+          "unit": "",
+          "hint": "El exponente con signo positivo.",
+          "explain": "Siete."
+        }
+      },
+      {
+        "title": "Factor de acidez",
+        "explanation": "Una diferencia de dos unidades equivale a diez al cuadrado.",
+        "formula": "10^{7-5}=100",
+        "why": "La escala es logarítmica, no lineal.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántas veces es más ácida la muestra A que la B?",
+          "formula": "10^2",
+          "answer": "100",
+          "unit": "",
+          "hint": "Diez elevado a la diferencia dos.",
+          "explain": "Cien veces."
+        }
+      },
+      {
+        "title": "Suma complementaria",
+        "explanation": "En agua pura a veinticinco grados la suma de ambos índices es catorce.",
+        "formula": "5+9=14",
+        "why": "Complemento para iones hidroxilo.",
+        "question": {
+          "type": "number",
+          "prompt": "Para la muestra A, calcula el índice complementario de iones hidroxilo.",
+          "formula": "14-5",
+          "answer": "9",
+          "unit": "",
+          "hint": "Catorce menos cinco.",
+          "explain": "Nueve."
+        }
+      },
+      {
+        "title": "Carácter de una sangre básica",
+        "explanation": "Valores superiores a siete indican menor concentración de protones.",
+        "formula": "7.4>7",
+        "why": "Rango fisiológico estrecho.",
+        "question": {
+          "type": "choice",
+          "prompt": "Una disolución biológica de siete punto cuatro es:",
+          "formula": "7.4 > 7",
+          "options": [
+            "Ligeramente básica",
+            "Fuertemente ácida",
+            "Completamente neutra"
+          ],
+          "answer": "0",
+          "hint": "Por arriba de siete.",
+          "explain": "Ligeramente básica."
+        }
+      },
+      {
+        "title": "Diferencia de una unidad",
+        "explanation": "Subir de seis a cinco multiplica por diez.",
+        "formula": "10^1=10",
+        "why": "Por eso los sistemas amortiguadores protegen a las células.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántas veces cambia la acidez al pasar de seis a cinco?",
+          "formula": "10^1",
+          "answer": "10",
+          "unit": "",
+          "hint": "Diez a la uno.",
+          "explain": "Diez veces."
+        }
+      }
+    ],
+    "resultTex": "\\mathrm{pH}_A=5,\\quad \\mathrm{pH}_B=7,\\quad \\text{razón}=100",
+    "interpretation": "Una diferencia de solo dos unidades en la escala logarítmica multiplica por cien la concentración de protones.",
+    "check": {
+      "text": "Producto de las potencias:",
+      "tex": "10^{-5}/10^{-7}=10^2=100"
+    },
+    "commonMistakes": [
+      "Decir que dos unidades implican el doble en vez de cien veces.",
+      "Pensar que un número más alto significa más acidez."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "¿Cuántas veces es más ácida una muestra de tres respecto a una de seis?",
+      "formula": "10^3",
+      "answer": "1000",
+      "unit": "",
+      "hint": "Diez al cubo.",
+      "explain": "Mil veces."
+    }
+  },
+  {
+    "id": "alkenebal",
+    "number": 61,
+    "subjectId": "quimica-organica",
+    "lessonId": "estequiometria",
+    "topic": "Reacciones orgánicas",
+    "title": "Combustión completa de un hidrocarburo",
+    "source": {
+      "reference": "Química Orgánica · Competencia equivalente",
+      "kind": "original-equivalent"
+    },
+    "prompt": "Balancea la combustión completa del etileno: \\(\\mathrm{C_2H_4}+a\\,\\mathrm{O_2}\\to b\\,\\mathrm{CO_2}+c\\,\\mathrm{H_2O}\\).",
+    "known": [
+      {
+        "label": "Reactivo orgánico",
+        "tex": "1\\,\\mathrm{mol}\\;\\mathrm{C_2H_4}"
+      }
+    ],
+    "asked": "Determinar todos los coeficientes estequiométricos y verificar la conservación de cada elemento.",
+    "prerequisites": [
+      "Conteo de átomos por fórmula",
+      "Conservación de materia"
+    ],
+    "method": "Balancear primero carbono, luego hidrógeno y finalmente oxígeno.",
+    "basicIntro": "En combustión completa todo carbono pasa a dióxido y todo hidrógeno a agua.",
+    "diagram": null,
+    "observation": null,
+    "steps": [
+      {
+        "title": "Balancear carbono",
+        "explanation": "Dos carbonos en el etileno exigen dos moléculas de dióxido.",
+        "formula": "b=2",
+        "why": "Ajuste directo en el producto principal.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el coeficiente del dióxido de carbono.",
+          "formula": "2",
+          "answer": "2",
+          "unit": "",
+          "hint": "Hay dos carbonos en el etileno.",
+          "explain": "Dos."
+        }
+      },
+      {
+        "title": "Balancear hidrógeno",
+        "explanation": "Cuatro hidrógenos forman dos moléculas de agua.",
+        "formula": "c=4/2=2",
+        "why": "Cada agua aporta dos hidrógenos.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el coeficiente del agua.",
+          "formula": "4/2",
+          "answer": "2",
+          "unit": "",
+          "hint": "Cuatro entre dos.",
+          "explain": "Dos."
+        }
+      },
+      {
+        "title": "Contar oxígenos en productos",
+        "explanation": "Suma los dos de cada dióxido y el de cada agua.",
+        "formula": "2(2)+2(1)=6",
+        "why": "Total de átomos de oxígeno requeridos.",
+        "question": {
+          "type": "number",
+          "prompt": "¿Cuántos átomos de oxígeno hay en total en los productos?",
+          "formula": "4+2",
+          "answer": "6",
+          "unit": "",
+          "hint": "Cuatro más dos.",
+          "explain": "Seis."
+        }
+      },
+      {
+        "title": "Balancear oxígeno diatómico",
+        "explanation": "Divide seis átomos entre dos por molécula.",
+        "formula": "a=6/2=3",
+        "why": "Deja la ecuación con enteros mínimos.",
+        "question": {
+          "type": "number",
+          "prompt": "Calcula el coeficiente del oxígeno gaseoso.",
+          "formula": "6/2",
+          "answer": "3",
+          "unit": "",
+          "hint": "Seis entre dos.",
+          "explain": "Tres."
+        }
+      },
+      {
+        "title": "Doble lote de combustión",
+        "explanation": "Si reaccionan dos moles de etileno se duplican todos los productos.",
+        "formula": "2\\cdot2=4\\,\\mathrm{mol}\\;\\mathrm{CO_2}",
+        "why": "Proporcionalidad directa.",
+        "question": {
+          "type": "number",
+          "prompt": "Si se queman dos moles de etileno, ¿cuántos moles de oxígeno se necesitan?",
+          "formula": "2\\cdot3",
+          "answer": "6",
+          "unit": "mol",
+          "hint": "Dos por tres.",
+          "explain": "Seis moles."
+        }
+      },
+      {
+        "title": "Tipo de reacción",
+        "explanation": "La combustión completa libera energía térmica.",
+        "formula": "\\Delta H<0",
+        "why": "Reacción exotérmica fundamental en energía.",
+        "question": {
+          "type": "choice",
+          "prompt": "¿Cómo se clasifica energéticamente la combustión completa de un alqueno?",
+          "formula": "\\Delta H < 0",
+          "options": [
+            "Exotérmica",
+            "Endotérmica",
+            "Sin cambio térmico"
+          ],
+          "answer": "0",
+          "hint": "Libera calor hacia el entorno.",
+          "explain": "Exotérmica."
+        }
+      }
+    ],
+    "resultTex": "\\mathrm{C_2H_4}+3\\mathrm{O_2}\\to2\\mathrm{CO_2}+2\\mathrm{H_2O}",
+    "interpretation": "Un mol de etileno requiere tres moles de oxígeno y produce dos moles de dióxido y dos de agua.",
+    "check": {
+      "text": "Verificación de oxígenos en ambos lados:",
+      "tex": "3\\cdot2=2\\cdot2+2\\cdot1=6"
+    },
+    "commonMistakes": [
+      "Balancear el oxígeno antes que el carbono e hidrógeno.",
+      "Olvidar que la molécula de oxígeno es diatómica."
+    ],
+    "similar": {
+      "type": "number",
+      "prompt": "En la combustión completa de metano (un carbono, cuatro hidrógenos), ¿cuántas moléculas de oxígeno se requieren?",
+      "formula": "2",
+      "answer": "2",
+      "unit": "",
+      "hint": "Un dióxido y dos aguas suman cuatro oxígenos.",
+      "explain": "Dos."
+    }
+  }
+]

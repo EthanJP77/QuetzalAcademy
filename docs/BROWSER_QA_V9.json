@@ -1,0 +1,564 @@
+{
+  "layouts": [
+    {
+      "route": "home",
+      "heading": "Cada idea abreun nuevo camino.",
+      "mainChars": 896,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "subjects",
+      "heading": "Un lugar para cada idea.",
+      "mainChars": 5247,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "practice",
+      "heading": "Las ideas se afianzancuando las intentas.",
+      "mainChars": 1579,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "tools",
+      "heading": "Tu mesa de trabajo.",
+      "mainChars": 602,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "formulas",
+      "heading": "Formulario",
+      "mainChars": 8709,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "library",
+      "heading": "Biblioteca de fuentes",
+      "mainChars": 3879,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "labs",
+      "heading": "Laboratorio",
+      "mainChars": 1539,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "calc",
+      "heading": "Calculadora científica",
+      "mainChars": 698,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "progress",
+      "heading": "Tu esfuerzo toma forma.",
+      "mainChars": 2164,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "lesson/chain",
+      "heading": "Regla de la cadena",
+      "mainChars": 1887,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "course/calculo-diferencial-integral/learn",
+      "heading": "Cálculo diferencial e integral",
+      "mainChars": 2295,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "series",
+      "heading": "Series de ejercicios",
+      "mainChars": 2651,
+      "mathErrors": 0,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "route": "home",
+      "heading": "Cada idea abreun nuevo camino.",
+      "mainChars": 896,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "subjects",
+      "heading": "Un lugar para cada idea.",
+      "mainChars": 5247,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "practice",
+      "heading": "Las ideas se afianzancuando las intentas.",
+      "mainChars": 1579,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "tools",
+      "heading": "Tu mesa de trabajo.",
+      "mainChars": 601,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "formulas",
+      "heading": "Formulario",
+      "mainChars": 8708,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "library",
+      "heading": "Biblioteca de fuentes",
+      "mainChars": 3878,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "labs",
+      "heading": "Laboratorio",
+      "mainChars": 1538,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "calc",
+      "heading": "Calculadora científica",
+      "mainChars": 697,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "progress",
+      "heading": "Tu esfuerzo toma forma.",
+      "mainChars": 2164,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "lesson/chain",
+      "heading": "Regla de la cadena",
+      "mainChars": 1887,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "course/calculo-diferencial-integral/learn",
+      "heading": "Cálculo diferencial e integral",
+      "mainChars": 2295,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "series",
+      "heading": "Series de ejercicios",
+      "mainChars": 2651,
+      "mathErrors": 0,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "route": "home",
+      "heading": "Cada idea abreun nuevo camino.",
+      "mainChars": 896,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "subjects",
+      "heading": "Un lugar para cada idea.",
+      "mainChars": 5247,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "practice",
+      "heading": "Las ideas se afianzancuando las intentas.",
+      "mainChars": 1579,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "tools",
+      "heading": "Tu mesa de trabajo.",
+      "mainChars": 601,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "formulas",
+      "heading": "Formulario",
+      "mainChars": 8708,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "library",
+      "heading": "Biblioteca de fuentes",
+      "mainChars": 3878,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "labs",
+      "heading": "Laboratorio",
+      "mainChars": 1538,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "calc",
+      "heading": "Calculadora científica",
+      "mainChars": 697,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "progress",
+      "heading": "Tu esfuerzo toma forma.",
+      "mainChars": 2164,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "lesson/chain",
+      "heading": "Regla de la cadena",
+      "mainChars": 1887,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "course/calculo-diferencial-integral/learn",
+      "heading": "Cálculo diferencial e integral",
+      "mainChars": 2295,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "series",
+      "heading": "Series de ejercicios",
+      "mainChars": 2651,
+      "mathErrors": 0,
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "route": "home",
+      "heading": "Cada idea abreun nuevo camino.",
+      "mainChars": 896,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "subjects",
+      "heading": "Un lugar para cada idea.",
+      "mainChars": 5247,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "practice",
+      "heading": "Las ideas se afianzancuando las intentas.",
+      "mainChars": 1579,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "tools",
+      "heading": "Tu mesa de trabajo.",
+      "mainChars": 601,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "formulas",
+      "heading": "Formulario",
+      "mainChars": 8708,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "library",
+      "heading": "Biblioteca de fuentes",
+      "mainChars": 3878,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "labs",
+      "heading": "Laboratorio",
+      "mainChars": 1538,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "calc",
+      "heading": "Calculadora científica",
+      "mainChars": 697,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "progress",
+      "heading": "Tu esfuerzo toma forma.",
+      "mainChars": 2164,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "lesson/chain",
+      "heading": "Regla de la cadena",
+      "mainChars": 1887,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "course/calculo-diferencial-integral/learn",
+      "heading": "Cálculo diferencial e integral",
+      "mainChars": 2295,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "series",
+      "heading": "Series de ejercicios",
+      "mainChars": 2651,
+      "mathErrors": 0,
+      "scrollWidth": 412,
+      "width": 412
+    },
+    {
+      "route": "home",
+      "heading": "Cada idea abreun nuevo camino.",
+      "mainChars": 896,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "subjects",
+      "heading": "Un lugar para cada idea.",
+      "mainChars": 5247,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "practice",
+      "heading": "Las ideas se afianzancuando las intentas.",
+      "mainChars": 1579,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "tools",
+      "heading": "Tu mesa de trabajo.",
+      "mainChars": 601,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "formulas",
+      "heading": "Formulario",
+      "mainChars": 8708,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "library",
+      "heading": "Biblioteca de fuentes",
+      "mainChars": 3878,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "labs",
+      "heading": "Laboratorio",
+      "mainChars": 1538,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "calc",
+      "heading": "Calculadora científica",
+      "mainChars": 697,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "progress",
+      "heading": "Tu esfuerzo toma forma.",
+      "mainChars": 2164,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "lesson/chain",
+      "heading": "Regla de la cadena",
+      "mainChars": 1887,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "course/calculo-diferencial-integral/learn",
+      "heading": "Cálculo diferencial e integral",
+      "mainChars": 2295,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    },
+    {
+      "route": "series",
+      "heading": "Series de ejercicios",
+      "mainChars": 2651,
+      "mathErrors": 0,
+      "scrollWidth": 753,
+      "width": 753
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "limit",
+      "before": "0.5",
+      "after": "0.51",
+      "errors": 0
+    },
+    {
+      "id": "composition",
+      "before": "1",
+      "after": "1.1",
+      "errors": 0
+    },
+    {
+      "id": "matrix",
+      "before": "30",
+      "after": "35",
+      "errors": 0
+    },
+    {
+      "id": "motion",
+      "before": "1",
+      "after": "1.02",
+      "errors": 0
+    },
+    {
+      "id": "circuit",
+      "before": "4",
+      "after": "5",
+      "errors": 0
+    },
+    {
+      "id": "revolution",
+      "before": "2",
+      "after": "2.05",
+      "errors": 0
+    }
+  ],
+  "models": [
+    {
+      "id": "limit",
+      "graphChanged": true
+    },
+    {
+      "id": "composition",
+      "graphChanged": true
+    },
+    {
+      "id": "matrix",
+      "graphChanged": true
+    },
+    {
+      "id": "motion",
+      "graphChanged": true
+    },
+    {
+      "id": "circuit",
+      "graphChanged": true
+    },
+    {
+      "id": "revolution",
+      "graphChanged": true
+    }
+  ],
+  "observedFlows": [
+    "career-plan-lesson",
+    "zero-guided-lesson-three-questions",
+    "six-keyboard-open-hide-cycles",
+    "shadowwalk-6steps-with-retry-hint-calculator",
+    "cementcone-6steps-zero",
+    "kiteflight-6steps-solo",
+    "gardenfence-6steps-solo",
+    "earned-rank-Bronce-II-130XP",
+    "calculator-6.5-DEG-memory",
+    "exam-reload-20percent-2of10-review"
+  ],
+  "texCorpus": {
+    "uniqueExpressions": 1920,
+    "errors": 0
+  }
+}

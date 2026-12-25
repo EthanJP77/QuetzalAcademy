@@ -1,0 +1,1934 @@
+[
+  {
+    "id": "relmotion",
+    "title": "Cinemática relativa y composición de velocidades",
+    "subjectIds": [
+      "fundamentos-fisica",
+      "fisica",
+      "cinematica-dinamica"
+    ],
+    "unitId": "fis-1",
+    "unitTitle": "Mecánica y experimentación",
+    "competency": "Transformar velocidades entre marcos de referencia inerciales mediante suma vectorial.",
+    "intro": "La rapidez que mides depende de quién está quieto en tu marco de observación.",
+    "basic": "Si caminas hacia adelante dentro de un tren en movimiento, alguien en el andén ve la suma de tu paso y la rapidez del tren.",
+    "idea": "Para marcos inerciales, la velocidad de un objeto respecto al suelo iguala la velocidad del objeto respecto al marco móvil más la velocidad del marco respecto al suelo: \\(\\mathbf{v}_{A/T}=\\mathbf{v}_{A/B}+\\mathbf{v}_{B/T}\\).",
+    "simple": "Los subíndices encadenados permiten comprobar que no invertiste un signo.",
+    "alternate": "En cruce perpendicular (como un bote en un río), la rapidez resultante sigue el teorema de Pitágoras.",
+    "why": "Es indispensable para navegación aérea, marítima y análisis de corrientes.",
+    "formula": "\\mathbf{v}_{A/T}=\\mathbf{v}_{A/B}+\\mathbf{v}_{B/T}",
+    "conditions": "Válido para rapideces mucho menores que la de la luz (límite galileano).",
+    "example": "Un bote navega perpendicular a un río a \\(4\\,\\mathrm{m/s}\\) mientras la corriente lo arrastra a \\(3\\,\\mathrm{m/s}\\). Halla la rapidez respecto a la orilla.",
+    "exampleSteps": [
+      [
+        "Componentes ortogonales",
+        "\\mathbf{v}=(3,4)\\,\\mathrm{m/s}"
+      ],
+      [
+        "Norma vectorial",
+        "v=\\sqrt{3^2+4^2}"
+      ],
+      [
+        "Resultado",
+        "5\\,\\mathrm{m/s}"
+      ]
+    ],
+    "tag": "FÍSICA · CINEMÁTICA",
+    "duration": 7,
+    "program": "Movimiento relativo",
+    "mistake": "Sumar magnitudes directamente cuando las velocidades forman un ángulo distinto de cero.",
+    "careerApplications": [
+      "Aeroespacial: cálculo de rumbo con viento cruzado.",
+      "Geomática: corrección de corrientes en navegación."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Un avión vuela a \\(80\\,\\mathrm{m/s}\\) al norte con viento perpendicular de \\(60\\,\\mathrm{m/s}\\) al este. Calcula su rapidez respecto al suelo.",
+        "formula": "\\sqrt{80^2+60^2}",
+        "answer": "100",
+        "hint": "Son vectores perpendiculares.",
+        "explain": "\\(\\sqrt{6400+3600}=100\\,\\mathrm{m/s}\\).",
+        "id": "relmotion-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Dos trenes avanzan en sentidos opuestos a \\(20\\,\\mathrm{m/s}\\) y \\(15\\,\\mathrm{m/s}\\). ¿Cuál es la rapidez relativa de acercamiento?",
+        "formula": "20+15",
+        "answer": "35",
+        "hint": "Al ir de frente las magnitudes se suman.",
+        "explain": "\\(20-(-15)=35\\,\\mathrm{m/s}\\).",
+        "id": "relmotion-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si dos autos viajan en la misma dirección y a igual rapidez, ¿cuál es su velocidad relativa?",
+        "formula": "",
+        "options": [
+          "Cero",
+          "El doble",
+          "La mitad"
+        ],
+        "answer": "0",
+        "hint": "La distancia entre ellos no cambia.",
+        "explain": "La resta de dos vectores iguales es el vector nulo.",
+        "id": "relmotion-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué explícitamente el marco de referencia de cada vector.",
+      "Sumé componentes por separado en lugar de magnitudes.",
+      "Comprobé el sentido de los signos en movimiento opuesto."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "rotationaldyn",
+    "title": "Dinámica rotacional y rodamiento sin deslizamiento",
+    "subjectIds": [
+      "fundamentos-fisica",
+      "fisica",
+      "mecanica"
+    ],
+    "unitId": "fis-1",
+    "unitTitle": "Mecánica y experimentación",
+    "competency": "Combinar energía cinética traslacional y rotacional en cuerpos que ruedan sin patinar.",
+    "intro": "Una rueda que baja una pendiente reparte su energía entre avanzar y girar.",
+    "basic": "Un bloque deslizándose sin fricción llega más rápido abajo que una rueda, porque la rueda gasta parte de la energía en girar.",
+    "idea": "Al rodar sin deslizamiento, \\(v=\\omega R\\). La energía cinética total suma \\(\\frac12 mv^2+\\frac12 I\\omega^2\\), por lo que objetos con menor inercia relativa aceleran más rápido por una rampa.",
+    "simple": "Una esfera sólida baja antes que un cilindro sólido, y ambos bajan antes que un aro hueco.",
+    "alternate": "En rodamiento puro la fricción estática no realiza trabajo porque el punto de contacto está momentáneamente en reposo.",
+    "why": "Explica transmisiones, neumáticos y volantes de almacenamiento energético.",
+    "formula": "K=\\frac{1}{2}mv^2+\\frac{1}{2}I\\omega^2,\\qquad v=\\omega R",
+    "conditions": "Exige ausencia de deslizamiento entre el cuerpo y la superficie de contacto.",
+    "example": "Una rueda de radio \\(0.5\\,\\mathrm{m}\\) rueda sin patinar a \\(4\\,\\mathrm{m/s}\\). Halla su velocidad angular.",
+    "exampleSteps": [
+      [
+        "Condición de rodamiento",
+        "\\omega=v/R"
+      ],
+      [
+        "Sustituye",
+        "4/0.5=8"
+      ],
+      [
+        "Unidades",
+        "8\\,\\mathrm{rad/s}"
+      ]
+    ],
+    "tag": "FÍSICA · ROTACIÓN",
+    "duration": 8,
+    "program": "Rodamiento",
+    "mistake": "Olvidar incluir la energía cinética rotacional al aplicar conservación de energía.",
+    "careerApplications": [
+      "Mecánica: aceleración de ruedas y tambores.",
+      "Aeroespacial: ruedas de reacción en satélites."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si sueltas desde la misma altura una esfera sólida y un aro hueco del mismo radio y masa, ¿cuál llega primero?",
+        "formula": "",
+        "options": [
+          "La esfera sólida.",
+          "El aro hueco.",
+          "Llegan exactamente al mismo tiempo."
+        ],
+        "answer": "0",
+        "hint": "Compara cuánta masa se concentra lejos del centro.",
+        "explain": "La esfera tiene menor factor de inercia, así que dedica más energía a trasladarse.",
+        "id": "rotationaldyn-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Un cilindro de radio \\(0.2\\,\\mathrm{m}\\) gira sin patinar a \\(\\omega=15\\,\\mathrm{rad/s}\\). Halla la rapidez de su centro.",
+        "formula": "v=\\omega R",
+        "answer": "3",
+        "hint": "Multiplica velocidad angular por radio.",
+        "explain": "\\(15\\cdot0.2=3\\,\\mathrm{m/s}\\).",
+        "id": "rotationaldyn-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "En rodamiento puro sin deslizamiento, ¿cuál es la velocidad instantánea del punto de contacto con el piso?",
+        "formula": "",
+        "options": [
+          "Cero",
+          "El doble de la rapidez del centro",
+          "Igual a la rapidez del centro"
+        ],
+        "answer": "0",
+        "hint": "La traslación hacia adelante y la rotación hacia atrás se cancelan abajo.",
+        "explain": "El punto en contacto no patina respecto al suelo.",
+        "id": "rotationaldyn-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Incluí tanto energía de traslación como de rotación.",
+      "Apliqué la restricción cinemática de no deslizamiento.",
+      "Elegí el coeficiente de inercia correspondiente a la geometría."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "gravitation",
+    "title": "Gravitación universal y órbitas circulares",
+    "subjectIds": [
+      "fundamentos-fisica",
+      "fisica",
+      "mecanica"
+    ],
+    "unitId": "fis-1",
+    "unitTitle": "Mecánica y experimentación",
+    "competency": "Aplicar la ley del inverso del cuadrado para campos gravitacionales y rapidez orbital.",
+    "intro": "Una órbita circular es una caída continua en la que la superficie de la Tierra se curva al mismo ritmo.",
+    "basic": "La atracción gravitacional cae con el cuadrado de la distancia: si te alejas el doble, sientes la cuarta parte de la fuerza.",
+    "idea": "Igualando la atracción gravitacional \\(GMm/r^2\\) con la fuerza centrípeta \\(mv^2/r\\) se obtiene la rapidez orbital \\(v=\\sqrt{GM/r}\\), independiente de la masa del satélite.",
+    "simple": "Los satélites más altos orbitan más lento y tardan más en completar una vuelta.",
+    "alternate": "La tercera ley de Kepler afirma que el cuadrado del periodo es proporcional al cubo del radio.",
+    "why": "Es la base de telecomunicaciones satelitales, GPS y navegación espacial.",
+    "formula": "F=\\frac{GMm}{r^2},\\qquad v_{\\text{orb}}=\\sqrt{\\frac{GM}{r}}",
+    "conditions": "Válido para cuerpos esféricamente simétricos fuera de su radio y en ausencia de arrastre atmosférico.",
+    "example": "Si un satélite duplica su radio orbital, ¿cómo cambia la fuerza gravitacional?",
+    "exampleSteps": [
+      [
+        "Ley del inverso del cuadrado",
+        "F\\propto 1/r^2"
+      ],
+      [
+        "Sustituye el factor",
+        "1/2^2=1/4"
+      ],
+      [
+        "Conclusión",
+        "\\text{Se reduce a la cuarta parte}"
+      ]
+    ],
+    "tag": "FÍSICA · GRAVITACIÓN",
+    "duration": 8,
+    "program": "Gravitación y órbitas",
+    "mistake": "Medir la distancia desde la superficie planetaria en vez de hacerlo desde el centro de masa.",
+    "careerApplications": [
+      "Aeroespacial: diseño de órbitas bajas y geoestacionarias.",
+      "Geomática: constelaciones GNSS."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si duplicas la masa de un satélite manteniendo su órbita circular, ¿cómo cambia su rapidez orbital?",
+        "formula": "v=\\sqrt{GM/r}",
+        "options": [
+          "No cambia.",
+          "Se duplica.",
+          "Se reduce a la mitad."
+        ],
+        "answer": "0",
+        "hint": "La masa del satélite se cancela en la segunda ley.",
+        "explain": "La rapidez orbital depende únicamente de la masa central y el radio.",
+        "id": "gravitation-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Si la distancia entre dos masas se triplica, ¿por qué factor se divide la fuerza gravitacional?",
+        "formula": "3^2",
+        "answer": "9",
+        "hint": "Eleva tres al cuadrado.",
+        "explain": "La fuerza decrece proporcionalmente al cuadrado de la distancia.",
+        "id": "gravitation-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Según Kepler, si el radio orbital se multiplica por \\(4\\), ¿por cuánto se multiplica el periodo?",
+        "formula": "T\\propto r^{3/2}",
+        "answer": "8",
+        "hint": "Saca raíz cuadrada de cuatro y elévala al cubo.",
+        "explain": "\\(4^{3/2}=2^3=8\\).",
+        "id": "gravitation-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Medí el radio desde el centro del cuerpo atractor.",
+      "Verifiqué la independencia respecto a la masa orbitante.",
+      "Comprobé el exponente correcto en Kepler y en la ley de fuerza."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "fluids",
+    "title": "Estática y dinámica de fluidos: presión, empuje y Bernoulli",
+    "subjectIds": [
+      "fundamentos-fisica",
+      "fisica"
+    ],
+    "unitId": "fis-2",
+    "unitTitle": "Fluidos y experimentación",
+    "competency": "Calcular presión hidrostática, fuerza de empuje y balance energético en flujos ideales.",
+    "intro": "La presión aumenta con la profundidad y disminuye donde un fluido ideal se acelera.",
+    "basic": "Flotar ocurre cuando el peso del líquido desalojado alcanza para sostener tu propio peso.",
+    "idea": "En reposo, la presión hidrostática crece como \\(P=P_0+\\rho g h\\). El principio de Arquímedes fija un empuje igual al peso del volumen desalojado. En flujo estacionario ideal, Bernoulli conserva \\(P+\\frac12\\rho v^2+\\rho gh\\).",
+    "simple": "La ecuación de continuidad exige que al estrecharse una tubería aumente la rapidez del fluido.",
+    "alternate": "Bernoulli no aplica directamente cuando hay fricción intensa, bombas o turbulencia fuerte.",
+    "why": "Es la base de hidráulica, aerodinámica y hemodinámica biomédica.",
+    "formula": "P+\\frac{1}{2}\\rho v^2+\\rho g h=\\text{cte},\\qquad A_1v_1=A_2v_2",
+    "conditions": "Bernoulli supone fluido incompresible, no viscoso, estacionario y a lo largo de una misma línea de corriente.",
+    "example": "Un tubo reduce su área a la mitad. Si la rapidez inicial es \\(2\\,\\mathrm{m/s}\\), halla la rapidez final.",
+    "exampleSteps": [
+      [
+        "Continuidad",
+        "A_1(2)=(A_1/2)v_2"
+      ],
+      [
+        "Cancela área",
+        "v_2=4"
+      ],
+      [
+        "Unidades",
+        "4\\,\\mathrm{m/s}"
+      ]
+    ],
+    "tag": "FÍSICA · FLUIDOS",
+    "duration": 9,
+    "program": "Fluidos y Bernoulli",
+    "mistake": "Aplicar presión hidrostática usando la longitud inclinada del tubo en lugar de la profundidad vertical.",
+    "careerApplications": [
+      "Civil: redes de agua potable y compuertas.",
+      "Aeroespacial: sustentación básica de perfiles."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula la presión manométrica a \\(5\\,\\mathrm{m}\\) de profundidad en agua (\\(\\rho=1000\\,\\mathrm{kg/m^3},\\;g=10\\,\\mathrm{m/s^2}\\)) en kilopascales.",
+        "formula": "P=\\rho g h",
+        "answer": "50",
+        "hint": "Divide los pascales obtenidos entre mil.",
+        "explain": "\\(1000\\cdot10\\cdot5=50000\\,\\mathrm{Pa}=50\\,\\mathrm{kPa}\\).",
+        "id": "fluids-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Por continuidad, si \\(A_1=6\\,\\mathrm{cm^2}\\), \\(v_1=2\\,\\mathrm{m/s}\\) y \\(A_2=3\\,\\mathrm{cm^2}\\), halla \\(v_2\\).",
+        "formula": "A_1v_1=A_2v_2",
+        "answer": "4",
+        "hint": "Al reducir el área a la mitad se duplica la rapidez.",
+        "explain": "\\(12/3=4\\,\\mathrm{m/s}\\).",
+        "id": "fluids-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "En una tubería horizontal ideal que se estrecha, ¿qué ocurre con la presión al aumentar la rapidez?",
+        "formula": "",
+        "options": [
+          "Disminuye",
+          "Aumenta",
+          "No cambia"
+        ],
+        "answer": "0",
+        "hint": "La suma de presión y energía cinética por volumen se conserva.",
+        "explain": "Parte de la energía de presión se transforma en energía cinética.",
+        "id": "fluids-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué que la profundidad fuese estrictamente vertical.",
+      "Comprobé las hipótesis de fluido ideal antes de aplicar Bernoulli.",
+      "Convertí todas las unidades al Sistema Internacional."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "errorprop",
+    "title": "Propagación de incertidumbres experimentales",
+    "subjectIds": [
+      "fisica-experimental",
+      "fundamentos-fisica",
+      "biofisica"
+    ],
+    "unitId": "fis-2",
+    "unitTitle": "Fluidos y experimentación",
+    "competency": "Combinar incertidumbres independientes en sumas, productos y potencias.",
+    "intro": "Todo resultado calculado hereda y combina la incertidumbre de las mediciones que lo alimentan.",
+    "basic": "Si mides mal el lado de una mesa y además el ancho, el área también lleva un margen de duda.",
+    "idea": "Para mediciones independientes: en sumas y restas se suman en cuadratura las incertidumbres absolutas; en productos y cocientes se suman en cuadratura las incertidumbres relativas.",
+    "simple": "La variable con mayor incertidumbre relativa domina casi todo el error final.",
+    "alternate": "En una potencia, la incertidumbre relativa se multiplica por el valor absoluto del exponente.",
+    "why": "Permite reportar mediciones de laboratorio con honestidad científica y cifras significativas reales.",
+    "formula": "u_{a\\pm b}=\\sqrt{u_a^2+u_b^2},\\qquad \\frac{u_{ab}}{|ab|}=\\sqrt{\\left(\\frac{u_a}{a}\\right)^2+\\left(\\frac{u_b}{b}\\right)^2}",
+    "conditions": "Exige variables no correlacionadas y errores pequeños respecto al valor medido.",
+    "example": "Si dos longitudes tienen incertidumbres de \\(3\\,\\mathrm{mm}\\) y \\(4\\,\\mathrm{mm}\\), halla la incertidumbre de su suma.",
+    "exampleSteps": [
+      [
+        "Suma en cuadratura",
+        "\\sqrt{3^2+4^2}"
+      ],
+      [
+        "Simplifica",
+        "\\sqrt{25}=5"
+      ],
+      [
+        "Reporte",
+        "\\pm 5\\,\\mathrm{mm}"
+      ]
+    ],
+    "tag": "FÍSICA EXPERIMENTAL · ERROR",
+    "duration": 8,
+    "program": "Propagación de incertidumbre",
+    "mistake": "Restar incertidumbres cuando se restan dos mediciones en lugar de sumarlas en cuadratura.",
+    "careerApplications": [
+      "Geomática: propagación de errores en triangulaciones.",
+      "Sistemas biomédicos: calibración de sensores clínicos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Se restan dos mediciones independientes con incertidumbres \\(3\\) y \\(4\\). ¿Cuál es la incertidumbre de la resta?",
+        "formula": "\\sqrt{3^2+4^2}",
+        "answer": "5",
+        "hint": "Las incertidumbres nunca se cancelan al restar.",
+        "explain": "\\(\\sqrt{9+16}=5\\).",
+        "id": "errorprop-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Si una longitud tiene error relativo de \\(2\\%\\), ¿cuál es el error relativo porcentual del área de un cuadrado (\\(A=L^2\\))?",
+        "formula": "2\\cdot2\\%",
+        "answer": "4",
+        "hint": "Multiplica el error relativo por el exponente.",
+        "explain": "El exponente dos duplica la incertidumbre relativa: \\(4\\%\\).",
+        "id": "errorprop-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si dos magnitudes tienen incertidumbre relativa de tres y cuatro por ciento, ¿cuál domina la incertidumbre de su producto?",
+        "formula": "",
+        "options": [
+          "La combinación en cuadratura da cinco por ciento.",
+          "Siete por ciento.",
+          "Uno por ciento."
+        ],
+        "answer": "0",
+        "hint": "Suma los cuadrados y saca raíz cuadrada.",
+        "explain": "\\(\\sqrt{3^2+4^2}=5\\%\\).",
+        "id": "errorprop-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Identifiqué si la operación era suma o producto.",
+      "Nunca resté incertidumbres al restar variables.",
+      "Redondeé el resultado de forma consistente con su incertidumbre."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "leastsquares",
+    "title": "Ajuste por mínimos cuadrados y linealización",
+    "subjectIds": [
+      "fisica-experimental",
+      "estadistica",
+      "analisis-numerico"
+    ],
+    "unitId": "fis-2",
+    "unitTitle": "Fluidos y experimentación",
+    "competency": "Linealizar leyes experimentales y evaluar residuos respecto a una recta de ajuste.",
+    "intro": "Convertir una curva física en recta te permite leer constantes directamente de la pendiente.",
+    "basic": "Si sabes que la potencia depende de una potencia de la distancia, tomar logaritmos vuelve los datos una línea recta.",
+    "idea": "Mínimos cuadrados elige la recta que minimiza la suma de los cuadrados de los residuos verticales entre los datos observados y el modelo.",
+    "simple": "Los residuos pequeños y sin patrón sugieren un buen ajuste; una curvatura sistemática revela un modelo inadecuado.",
+    "alternate": "En leyes exponenciales se aplica logaritmo natural para linealizar.",
+    "why": "Es el procedimiento estándar para calibrar sensores y extraer constantes físicas de tablas.",
+    "formula": "S=\\sum_{i=1}^{n}(y_i-mx_i-b)^2\\;\\text{mínimo}",
+    "conditions": "Exige errores aleatorios predominantes en la variable dependiente; no extrapoles lejos del rango medido.",
+    "example": "Una recta \\(y=2x+1\\) se compara con el dato \\((3,8)\\). Halla el residuo.",
+    "exampleSteps": [
+      [
+        "Valor del modelo",
+        "\\hat y=2(3)+1=7"
+      ],
+      [
+        "Residuo",
+        "y-\\hat y=8-7=1"
+      ],
+      [
+        "Aporte cuadrático",
+        "1^2=1"
+      ]
+    ],
+    "tag": "FÍSICA EXPERIMENTAL · AJUSTE",
+    "duration": 8,
+    "program": "Mínimos cuadrados",
+    "mistake": "Interpretar una correlación alta como prueba automática de causalidad física.",
+    "careerApplications": [
+      "Ambiental: curvas de calibración fotométrica.",
+      "Industrial: ajuste de parámetros empíricos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "El modelo predice \\(12\\) y la medición es \\(15\\). Calcula el residuo al cuadrado.",
+        "formula": "(15-12)^2",
+        "answer": "9",
+        "hint": "Resta y eleva al cuadrado.",
+        "explain": "\\(3^2=9\\).",
+        "id": "leastsquares-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Para linealizar la ley \\(y=Ae^{kx}\\), ¿qué transformación conviene graficar?",
+        "formula": "\\ln y = kx + \\ln A",
+        "options": [
+          "\\(\\ln(y)\\) contra \\(x\\).",
+          "\\(y^2\\) contra \\(x\\).",
+          "\\(1/y\\) contra \\(x^2\\)."
+        ],
+        "answer": "0",
+        "hint": "El logaritmo baja el exponente.",
+        "explain": "La pendiente resulta ser la constante exponencial.",
+        "id": "leastsquares-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si los residuos forman una parábola clara alrededor de cero, ¿qué te indica?",
+        "formula": "",
+        "options": [
+          "El modelo lineal omite una curvatura real.",
+          "El ajuste es perfecto.",
+          "Debes borrar esos puntos."
+        ],
+        "answer": "0",
+        "hint": "Un buen ajuste deja residuos aleatorios.",
+        "explain": "Un patrón sistemático muestra que el modelo elegido no captura el fenómeno.",
+        "id": "leastsquares-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué las unidades de pendiente y ordenada al origen.",
+      "Revisé la gráfica de residuos buscando patrones sistemáticos.",
+      "Evité extrapolar fuera del intervalo medido."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "electricpot",
+    "title": "Potencial eléctrico y trabajo electrostático",
+    "subjectIds": [
+      "electricidad-magnetismo",
+      "fundamentos-tem",
+      "sistemas-tem"
+    ],
+    "unitId": "em-1",
+    "unitTitle": "Electrostática y circuitos",
+    "competency": "Relacionar campo eléctrico, diferencia de potencial y energía potencial de cargas.",
+    "intro": "El potencial es una altura eléctrica: las cargas positivas ruedan naturalmente hacia donde baja.",
+    "basic": "Trabajar con un número escalar (voltios) es mucho más cómodo que sumar flechas de campo eléctrico.",
+    "idea": "El potencial eléctrico mide energía por unidad de carga: \\(V=U/q\\). En un campo uniforme, la diferencia de potencial es \\(Ed\\). El campo apunta hacia donde disminuye el potencial con mayor rapidez.",
+    "simple": "Las superficies equipotenciales son siempre perpendiculares a las líneas de campo.",
+    "alternate": "En un conductor en equilibrio electrostático todo su volumen comparte el mismo potencial.",
+    "why": "Es el idioma directo de baterías, capacitores, transistores y bioseñales.",
+    "formula": "V=\\frac{U}{q},\\qquad \\Delta V=-\\int\\mathbf{E}\\cdot d\\mathbf{l}",
+    "conditions": "La diferencia de potencial es independiente del camino en campos electrostáticos conservativos.",
+    "example": "Un campo uniforme de \\(200\\,\\mathrm{V/m}\\) abarca \\(0.05\\,\\mathrm{m}\\). Halla la diferencia de potencial.",
+    "exampleSteps": [
+      [
+        "Fórmula uniforme",
+        "\\Delta V=Ed"
+      ],
+      [
+        "Sustituye",
+        "200\\cdot0.05=10"
+      ],
+      [
+        "Unidades",
+        "10\\,\\mathrm{V}"
+      ]
+    ],
+    "tag": "ELECTROMAGNETISMO · POTENCIAL",
+    "duration": 8,
+    "program": "Potencial eléctrico",
+    "mistake": "Confundir energía potencial (joules) con potencial eléctrico (volts).",
+    "careerApplications": [
+      "Eléctrica: análisis de tensiones en líneas y placas.",
+      "Sistemas biomédicos: potencial de membrana celular."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "¿Cuántos joules de trabajo requiere mover \\(2\\,\\mathrm{C}\\) a través de una diferencia de \\(12\\,\\mathrm{V}\\)?",
+        "formula": "W=q\\Delta V",
+        "answer": "24",
+        "hint": "Multiplica carga por voltaje.",
+        "explain": "\\(2\\cdot12=24\\,\\mathrm{J}\\).",
+        "id": "electricpot-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Dos placas paralelas separadas \\(0.02\\,\\mathrm{m}\\) tienen \\(100\\,\\mathrm{V}\\) entre ellas. Halla el campo uniforme en volts por metro.",
+        "formula": "E=\\Delta V/d",
+        "answer": "5000",
+        "hint": "Divide voltaje entre distancia en metros.",
+        "explain": "\\(100/0.02=5000\\,\\mathrm{V/m}\\).",
+        "id": "electricpot-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si mueves una carga sobre una misma superficie equipotencial, ¿cuánto trabajo realiza el campo?",
+        "formula": "",
+        "options": [
+          "Cero",
+          "Positivo máximo",
+          "Depende de la rapidez"
+        ],
+        "answer": "0",
+        "hint": "No existe cambio de potencial.",
+        "explain": "La fuerza eléctrica es perpendicular al desplazamiento sobre la equipotencial.",
+        "id": "electricpot-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Distinguí voltios de joules.",
+      "Convertí distancias a metros antes de calcular el campo.",
+      "Respeté el signo menos que enlaza campo con gradiente de potencial."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "kirchhoff",
+    "title": "Leyes de Kirchhoff: nodos, mallas y potencia",
+    "subjectIds": [
+      "electricidad-magnetismo",
+      "fundamentos-tem",
+      "sistemas-tem"
+    ],
+    "unitId": "em-1",
+    "unitTitle": "Electrostática y circuitos",
+    "competency": "Plantear balances de corriente en nodos y de tensión en mallas verificando potencia.",
+    "intro": "La carga no se acumula en un nodo y el voltaje alrededor de un lazo cerrado siempre vuelve al inicio.",
+    "basic": "En una esquina de tuberías entra lo mismo que sale; en un circuito cerrado las subidas de voltaje igualan a las bajadas.",
+    "idea": "La ley de corrientes expresa conservación de carga en cada nodo. La ley de tensiones expresa que la suma algebraica de voltajes en cualquier trayectoria cerrada es cero.",
+    "simple": "Elige una corriente de referencia por rama; si resulta negativa, simplemente circula en sentido opuesto.",
+    "alternate": "En paralelo se comparte el voltaje; en serie se comparte la corriente.",
+    "why": "Resuelve cualquier red resistiva lineal de múltiples fuentes.",
+    "formula": "\\sum I_{\\text{entra}}=\\sum I_{\\text{sale}},\\qquad \\sum_{\\text{malla}}\\Delta V=0",
+    "conditions": "Aplica en régimen cuasiestacionario donde no haya acoplamiento magnético rápido externo.",
+    "example": "Una batería de \\(12\\,\\mathrm{V}\\) alimenta dos resistencias en serie de \\(2\\,\\Omega\\) y \\(4\\,\\Omega\\). Halla la corriente y la caída en \\(4\\,\\Omega\\).",
+    "exampleSteps": [
+      [
+        "Resistencia total",
+        "R_s=2+4=6\\,\\Omega"
+      ],
+      [
+        "Corriente",
+        "I=12/6=2\\,\\mathrm{A}"
+      ],
+      [
+        "Caída de voltaje",
+        "V=2\\cdot4=8\\,\\mathrm{V}"
+      ]
+    ],
+    "tag": "ELECTROMAGNETISMO · CIRCUITOS",
+    "duration": 8,
+    "program": "Leyes de Kirchhoff",
+    "mistake": "Invertir el signo de la caída resistiva al recorrer una malla contra la corriente supuesta.",
+    "careerApplications": [
+      "Eléctrica: análisis nodal y por mallas en potencia.",
+      "Computación: diseño de tarjetas y divisores lógicos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Dos resistencias de \\(6\\,\\Omega\\) y \\(3\\,\\Omega\\) están en paralelo. Calcula su resistencia equivalente.",
+        "formula": "R_{\\text{eq}}=\\frac{6\\cdot3}{6+3}",
+        "answer": "2",
+        "hint": "Divide el producto entre la suma.",
+        "explain": "\\(18/9=2\\,\\Omega\\).",
+        "id": "kirchhoff-1"
+      },
+      {
+        "type": "number",
+        "prompt": "En un nodo entran \\(5\\,\\mathrm{A}\\) y salen \\(2\\,\\mathrm{A}\\) por una rama. ¿Cuántos amperios salen por la otra?",
+        "formula": "5=2+I",
+        "answer": "3",
+        "hint": "Conserva la corriente total.",
+        "explain": "\\(5-2=3\\,\\mathrm{A}\\).",
+        "id": "kirchhoff-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Una resistencia de \\(4\\,\\Omega\\) conduce \\(3\\,\\mathrm{A}\\). Calcula la potencia disipada en watts.",
+        "formula": "P=I^2R",
+        "answer": "36",
+        "hint": "Eleva la corriente al cuadrado y multiplica por la resistencia.",
+        "explain": "\\(9\\cdot4=36\\,\\mathrm{W}\\).",
+        "id": "kirchhoff-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Etiqueté claramente la polaridad de cada caída resistiva.",
+      "Comprobé el balance de potencia entregada y disipada.",
+      "Verifiqué la ecuación de cada nodo independiente."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "rccircuits",
+    "title": "Circuitos RC: carga, descarga y constante de tiempo",
+    "subjectIds": [
+      "electricidad-magnetismo",
+      "ecuaciones-diferenciales"
+    ],
+    "unitId": "em-1",
+    "unitTitle": "Electrostática y circuitos",
+    "competency": "Determinar la constante de tiempo y la evolución exponencial de un capacitor.",
+    "intro": "Un capacitor se carga rápido al principio y cada vez más despacio al acercarse al voltaje de la fuente.",
+    "basic": "La constante de tiempo mide qué tan rápido se llena o vacía un capacitor a través de una resistencia.",
+    "idea": "Un circuito RC satisface una ecuación diferencial lineal de primer orden con constante \\(\\tau=RC\\). Al descargar, el voltaje decae como \\(V_0 e^{-t/\\tau}\\); tras una constante de tiempo queda aproximadamente el \\(37\\%\\).",
+    "simple": "Aumentar la resistencia o la capacitancia hace más lento el transitorio.",
+    "alternate": "En cinco constantes de tiempo el transitorio ha completado más del noventa y nueve por ciento.",
+    "why": "Sustenta temporizadores, filtros pasa bajas y modelado de membranas celulares.",
+    "formula": "\\tau=RC,\\qquad V_C(t)=V_0 e^{-t/\\tau}\\quad(\\text{descarga})",
+    "conditions": "Exige resistencia equivalente de Thévenin vista desde las terminales del capacitor.",
+    "example": "Una resistencia de \\(10\\,\\mathrm{k\\Omega}\\) y un capacitor de \\(50\\,\\mu\\mathrm{F}\\) forman un RC. Halla \\(\\tau\\).",
+    "exampleSteps": [
+      [
+        "Convierte a SI",
+        "R=10^4\\,\\Omega,\\quad C=5\\times10^{-5}\\,\\mathrm{F}"
+      ],
+      [
+        "Multiplica",
+        "\\tau=10^4\\cdot5\\times10^{-5}"
+      ],
+      [
+        "Resultado",
+        "0.5\\,\\mathrm{s}"
+      ]
+    ],
+    "tag": "ELECTROMAGNETISMO · RC",
+    "duration": 8,
+    "program": "Circuitos RC",
+    "mistake": "Multiplicar kiloohms por microfaradios sin convertir a unidades básicas.",
+    "careerApplications": [
+      "Sistemas biomédicos: constante de tiempo de la membrana neuronal.",
+      "Eléctrica: diseño de filtros analógicos y retardos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula \\(\\tau\\) en segundos para \\(R=2\\,\\mathrm{k\\Omega}\\) y \\(C=500\\,\\mu\\mathrm{F}\\).",
+        "formula": "2000\\cdot0.0005",
+        "answer": "1",
+        "hint": "Convierte ambos a ohms y farads.",
+        "explain": "\\(2000\\cdot5\\times10^{-4}=1\\,\\mathrm{s}\\).",
+        "id": "rccircuits-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Durante la carga de un capacitor desde cero, ¿qué valor alcanza tras cinco constantes de tiempo?",
+        "formula": "",
+        "options": [
+          "Más del noventa y nueve por ciento del voltaje final.",
+          "Apenas el cincuenta por ciento.",
+          "El cero por ciento."
+        ],
+        "answer": "0",
+        "hint": "Evalúa la exponencial de menos cinco.",
+        "explain": "\\(1-e^{-5}\\approx0.993\\).",
+        "id": "rccircuits-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Un capacitor de \\(10\\,\\mu\\mathrm{F}\\) se carga a \\(20\\,\\mathrm{V}\\). Calcula la energía almacenada en milijoules.",
+        "formula": "U=\\frac12 CV^2",
+        "answer": "2",
+        "hint": "Convierte joules a milijoules multiplicando por mil.",
+        "explain": "\\(\\frac12(10^{-5})(400)=0.002\\,\\mathrm{J}=2\\,\\mathrm{mJ}\\).",
+        "id": "rccircuits-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Convertí kiloohms y microfaradios a unidades SI.",
+      "Distinguí entre carga y descarga exponencial.",
+      "Identifiqué el estado inicial y el estacionario."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "amperelaw",
+    "title": "Ley de Ampère y campos magnéticos de conductores",
+    "subjectIds": [
+      "electricidad-magnetismo",
+      "fundamentos-tem",
+      "sistemas-tem"
+    ],
+    "unitId": "em-2",
+    "unitTitle": "Magnetostática e inducción",
+    "competency": "Calcular campos magnéticos con simetría usando la ley de Ampère.",
+    "intro": "Toda corriente eléctrica envuelve al espacio con líneas cerradas de campo magnético.",
+    "basic": "Alrededor de un cable recto el campo magnético forma círculos cuya intensidad decrece al alejarte.",
+    "idea": "La ley de Ampère establece que la circulación del campo magnético alrededor de un lazo cerrado iguala \\(\\mu_0 I_{\\text{enc}}\\). En un alambre largo vale \\(\\mu_0 I/(2\\pi r)\\); dentro de un solenoide ideal vale \\(\\mu_0 n I\\).",
+    "simple": "Usa la regla de la mano derecha para orientar el campo con el sentido de la corriente.",
+    "alternate": "Solo las corrientes que cruzan la superficie encerrada por el lazo aportan al resultado.",
+    "why": "Permite diseñar bobinas, transformadores, electroimanes y sensores de corriente.",
+    "formula": "\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{\\text{enc}},\\qquad B_{\\text{alambre}}=\\frac{\\mu_0 I}{2\\pi r}",
+    "conditions": "La forma elemental exige régimen estacionario sin corrientes de desplazamiento relevantes y alta simetría.",
+    "example": "Si duplicas la corriente y duplicas la distancia a un alambre largo, ¿cómo cambia \\(B\\)?",
+    "exampleSteps": [
+      [
+        "Relación proporcional",
+        "B\\propto I/r"
+      ],
+      [
+        "Sustituye factores",
+        "2/2=1"
+      ],
+      [
+        "Conclusión",
+        "\\text{Permanece igual}"
+      ]
+    ],
+    "tag": "ELECTROMAGNETISMO · AMPÈRE",
+    "duration": 8,
+    "program": "Ley de Ampère",
+    "mistake": "Contar corrientes que pasan fuera del lazo amperiano elegido.",
+    "careerApplications": [
+      "Eléctrica: diseño de solenoides y máquinas eléctricas.",
+      "Mecatrónica: actuadores electromagnéticos."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si te alejas al doble de distancia de un alambre recto muy largo con corriente constante, ¿cómo cambia el campo magnético?",
+        "formula": "B\\propto 1/r",
+        "options": [
+          "Se reduce a la mitad.",
+          "Se reduce a la cuarta parte.",
+          "No cambia."
+        ],
+        "answer": "0",
+        "hint": "La caída es inversamente proporcional a la primera potencia del radio.",
+        "explain": "La longitud del círculo amperiano se duplica.",
+        "id": "amperelaw-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Dentro de un solenoide largo ideal lejos de los bordes, ¿cómo es el campo magnético?",
+        "formula": "B=\\mu_0 n I",
+        "options": [
+          "Aproximadamente uniforme y axial.",
+          "Cero en todo el interior.",
+          "Decrece como inverso del cuadrado."
+        ],
+        "answer": "0",
+        "hint": "La fórmula solo depende del número de vueltas por metro y la corriente.",
+        "explain": "Las espiras superpuestas generan un campo casi constante a lo largo del eje.",
+        "id": "amperelaw-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Un lazo amperiano encierra \\(6\\,\\mathrm{A}\\) en un sentido y \\(2\\,\\mathrm{A}\\) en sentido opuesto. ¿Cuál es la magnitud de la corriente neta encerrada?",
+        "formula": "|6-2|",
+        "answer": "4",
+        "hint": "Resta las corrientes opuestas.",
+        "explain": "\\(6-2=4\\,\\mathrm{A}\\).",
+        "id": "amperelaw-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué qué corrientes realmente atraviesan el lazo.",
+      "Asignó signos coherentes según la regla de la mano derecha.",
+      "Apliqué la fórmula solo cuando la simetría lo permitía."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "rlcresonance",
+    "title": "Circuitos RLC y frecuencia de resonancia",
+    "subjectIds": [
+      "electricidad-magnetismo",
+      "ecuaciones-diferenciales"
+    ],
+    "unitId": "em-2",
+    "unitTitle": "Magnetostática e inducción",
+    "competency": "Calcular la frecuencia de resonancia e interpretar la cancelación de reactancias.",
+    "intro": "En resonancia, la bobina y el capacitor intercambian energía al compás exacto de la fuente.",
+    "basic": "Sintonizar una estación de radio consiste en ajustar la resonancia del circuito para dejar pasar solo esa frecuencia.",
+    "idea": "En un circuito RLC serie, la impedancia es mínima cuando la reactancia inductiva \\(\\omega L\\) iguala la reactancia capacitiva \\(1/(\\omega C)\\), lo que ocurre en \\(\\omega_0=1/\\sqrt{LC}\\).",
+    "simple": "En resonancia el circuito se comporta como una resistencia pura y la corriente alcanza su máximo.",
+    "alternate": "Es análogo al sistema mecánico masa-resorte-amortiguador.",
+    "why": "Es fundamental en telecomunicaciones, filtros, inversores y sintonización de antenas.",
+    "formula": "\\omega_0=\\frac{1}{\\sqrt{LC}},\\qquad X_L=\\omega L,\\quad X_C=\\frac{1}{\\omega C}",
+    "conditions": "Exige inductancia y capacitancia positivas en régimen senoidal estacionario.",
+    "example": "Un circuito tiene \\(L=1\\,\\mathrm{mH}\\) y \\(C=1\\,\\mathrm{mF}\\). Halla \\(\\omega_0\\).",
+    "exampleSteps": [
+      [
+        "Producto LC",
+        "10^{-3}\\cdot10^{-3}=10^{-6}"
+      ],
+      [
+        "Raíz del producto",
+        "\\sqrt{10^{-6}}=10^{-3}"
+      ],
+      [
+        "Recíproco",
+        "\\omega_0=1000\\,\\mathrm{rad/s}"
+      ]
+    ],
+    "tag": "ELECTROMAGNETISMO · RLC",
+    "duration": 8,
+    "program": "Circuitos RLC",
+    "mistake": "Confundir la frecuencia angular en radianes por segundo con la frecuencia en hertz.",
+    "careerApplications": [
+      "Telecomunicaciones: filtros sintonizados y receptores.",
+      "Eléctrica: corrección de factor de potencia."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Para \\(L=0.25\\,\\mathrm{H}\\) y \\(C=0.04\\,\\mathrm{F}\\), calcula \\(\\omega_0\\) en radianes por segundo.",
+        "formula": "\\omega_0=\\frac{1}{\\sqrt{0.25\\cdot0.04}}",
+        "answer": "10",
+        "hint": "Multiplica cero punto veinticinco por cero punto cero cuatro.",
+        "explain": "\\(\\sqrt{0.01}=0.1\\), cuyo recíproco es \\(10\\,\\mathrm{rad/s}\\).",
+        "id": "rlcresonance-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "En la frecuencia de resonancia de un RLC serie, ¿cuánto vale la reactancia neta?",
+        "formula": "X_L-X_C",
+        "options": [
+          "Cero",
+          "El doble de la resistencia",
+          "Infinita"
+        ],
+        "answer": "0",
+        "hint": "Las reactancias inductiva y capacitiva se cancelan.",
+        "explain": "La impedancia se reduce únicamente a la parte resistiva.",
+        "id": "rlcresonance-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si cuadruplicas la capacitancia manteniendo la inductancia fija, ¿cómo cambia la frecuencia de resonancia?",
+        "formula": "\\omega_0\\propto 1/\\sqrt{C}",
+        "options": [
+          "Se reduce a la mitad.",
+          "Se duplica.",
+          "Se divide entre cuatro."
+        ],
+        "answer": "0",
+        "hint": "La capacitancia está dentro de una raíz en el denominador.",
+        "explain": "\\(1/\\sqrt{4}=1/2\\).",
+        "id": "rlcresonance-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Convertí millihenrys y microfaradios a unidades SI.",
+      "Distinguí radianes por segundo de hertz.",
+      "Combiné resistencia y reactancia neta en cuadratura."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "emwaves",
+    "title": "Ondas electromagnéticas y vector de Poynting",
+    "subjectIds": [
+      "electricidad-magnetismo",
+      "acustica-optica",
+      "electromagnetismo-optica"
+    ],
+    "unitId": "em-3",
+    "unitTitle": "Ondas electromagnéticas",
+    "competency": "Relacionar magnitudes de campos eléctricos, magnéticos e intensidad de energía radiada.",
+    "intro": "La luz es un baile acoplado de campos eléctricos y magnéticos que se sostiene solo en el vacío.",
+    "basic": "El campo eléctrico y el magnético viajan perpendiculares entre sí y ambos perpendiculares a la dirección de propagación.",
+    "idea": "En el vacío las ondas electromagnéticas viajan a la rapidez \\(c\\), cumpliendo \\(E=cB\\). El vector de Poynting \\(\\mathbf{S}=\\frac{1}{\\mu_0}\\mathbf{E}\\times\\mathbf{B}\\) indica la dirección y densidad de flujo de potencia.",
+    "simple": "La intensidad media es proporcional al cuadrado de la amplitud del campo eléctrico.",
+    "alternate": "En un medio material transparente la rapidez baja al dividir entre el índice de refracción.",
+    "why": "Es la base de radiofrecuencia, fibra óptica, antenas y energía solar.",
+    "formula": "E=cB,\\qquad c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}",
+    "conditions": "La relación directa de amplitudes vale para ondas planas en el vacío.",
+    "example": "Una onda plana en el vacío tiene \\(E=300\\,\\mathrm{V/m}\\). Halla \\(B\\) en microteslas.",
+    "exampleSteps": [
+      [
+        "Fórmula",
+        "B=E/c"
+      ],
+      [
+        "Sustituye",
+        "300/(3\\times10^8)=10^{-6}\\,\\mathrm{T}"
+      ],
+      [
+        "Convierte",
+        "1\\,\\mu\\mathrm{T}"
+      ]
+    ],
+    "tag": "ELECTROMAGNETISMO · ONDAS",
+    "duration": 8,
+    "program": "Ondas electromagnéticas",
+    "mistake": "Creer que los campos eléctrico y magnético oscilan paralelos entre sí.",
+    "careerApplications": [
+      "Telecomunicaciones: enlace satelital y potencia recibida.",
+      "Ambiental: balance de radiación solar."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Si una onda plana en el vacío tiene \\(B=2\\,\\mu\\mathrm{T}\\) y \\(c=3\\times10^8\\,\\mathrm{m/s}\\), calcula \\(E\\) en volts por metro.",
+        "formula": "E=cB",
+        "answer": "600",
+        "hint": "Multiplica dos exponente menos seis por tres exponente ocho.",
+        "explain": "\\(600\\,\\mathrm{V/m}\\).",
+        "id": "emwaves-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si duplicas la amplitud del campo eléctrico de una onda, ¿por cuánto se multiplica la intensidad?",
+        "formula": "I\\propto E^2",
+        "options": [
+          "Por cuatro",
+          "Por dos",
+          "Por ocho"
+        ],
+        "answer": "0",
+        "hint": "La densidad de energía es cuadrática en el campo.",
+        "explain": "\\(2^2=4\\).",
+        "id": "emwaves-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué ángulo forman los campos eléctrico y magnético en una onda plana en el vacío?",
+        "formula": "",
+        "options": [
+          "Noventa grados",
+          "Cero grados",
+          "Ciento ochenta grados"
+        ],
+        "answer": "0",
+        "hint": "Son mutuamente perpendiculares.",
+        "explain": "Ambos son transversales a la propagación y ortogonales entre sí.",
+        "id": "emwaves-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué la dirección de propagación con el producto cruz.",
+      "Usé la relación de amplitudes en el vacío correctamente.",
+      "Mantuve consistencia entre prefijos micro, mega y potencias de diez."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "calorimetry",
+    "title": "Calorimetría, calor específico y cambio de fase",
+    "subjectIds": [
+      "termodinamica",
+      "fisica",
+      "quimica"
+    ],
+    "unitId": "ter-1",
+    "unitTitle": "Calor y procesos",
+    "competency": "Calcular balances térmicos combinando calor sensible y calor latente.",
+    "intro": "El calor puede subir la temperatura o romper enlaces para cambiar de fase, pero durante la transición la temperatura se detiene.",
+    "basic": "Mientras el hielo se derrite en un vaso, el termómetro permanece en cero grados aunque siga entrando calor.",
+    "idea": "El calor sensible cambia la temperatura como \\(Q=mc\\Delta T\\). El calor latente cambia la fase a temperatura constante como \\(Q=mL\\). En un sistema aislado la suma algebraica de calores vale cero.",
+    "simple": "Calcula primero en qué fase termina la mezcla antes de despejar la temperatura final.",
+    "alternate": "El agua tiene un calor específico alto, por lo que amortigua cambios bruscos de temperatura.",
+    "why": "Es indispensable en refrigeración, climatización y procesos metalúrgicos.",
+    "formula": "Q_{\\text{sensible}}=mc\\Delta T,\\qquad Q_{\\text{latente}}=mL",
+    "conditions": "Exige sistema adiabático ideal cuando se igualan calor cedido y calor absorbido.",
+    "example": "¿Cuánto calor se requiere para elevar \\(2\\,\\mathrm{kg}\\) de agua en \\(10\\,^\\circ\\mathrm{C}\\) (\\(c=4200\\,\\mathrm{J/(kg\\cdot K)}\\))?",
+    "exampleSteps": [
+      [
+        "Fórmula sensible",
+        "Q=mc\\Delta T"
+      ],
+      [
+        "Sustituye",
+        "2\\cdot4200\\cdot10=84000\\,\\mathrm{J}"
+      ],
+      [
+        "Expresa en kilojoules",
+        "84\\,\\mathrm{kJ}"
+      ]
+    ],
+    "tag": "TERMODINÁMICA · CALOR",
+    "duration": 7,
+    "program": "Calorimetría",
+    "mistake": "Aplicar calor sensible durante una ebullición o fusión a temperatura constante.",
+    "careerApplications": [
+      "Minas y Metalurgia: fusión y solidificación de aleaciones.",
+      "Ambiental: capacidad térmica en balances hídricos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "¿Cuántos kilojoules se necesitan para fundir \\(2\\,\\mathrm{kg}\\) de hielo a \\(0\\,^\\circ\\mathrm{C}\\) (\\(L_f=334\\,\\mathrm{kJ/kg}\\))?",
+        "formula": "Q=mL_f",
+        "answer": "668",
+        "hint": "Multiplica masa por calor latente de fusión.",
+        "explain": "\\(2\\cdot334=668\\,\\mathrm{kJ}\\).",
+        "id": "calorimetry-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Durante la ebullición de agua pura a presión constante, ¿qué ocurre con su temperatura?",
+        "formula": "",
+        "options": [
+          "Permanece constante mientras cambia de fase.",
+          "Sube linealmente con el calor.",
+          "Baja por evaporación."
+        ],
+        "answer": "0",
+        "hint": "El calor se destina a vencer fuerzas intermoleculares.",
+        "explain": "Toda la energía entra como calor latente.",
+        "id": "calorimetry-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Se mezclan masas iguales de agua a \\(20\\,^\\circ\\mathrm{C}\\) y \\(60\\,^\\circ\\mathrm{C}\\) en un termo ideal. Halla la temperatura de equilibrio.",
+        "formula": "T_f=\\frac{20+60}{2}",
+        "answer": "40",
+        "hint": "Con igual masa y calor específico, es el promedio simple.",
+        "explain": "\\(40\\,^\\circ\\mathrm{C}\\).",
+        "id": "calorimetry-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Separé las etapas de calor sensible y latente.",
+      "Comprobé el signo del calor absorbido y cedido.",
+      "Verifiqué que la temperatura final esté entre las iniciales."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "polytropic",
+    "title": "Procesos termodinámicos y trabajo en diagramas P-V",
+    "subjectIds": [
+      "termodinamica",
+      "fisico-quimica"
+    ],
+    "unitId": "ter-1",
+    "unitTitle": "Calor y procesos",
+    "competency": "Calcular trabajo de frontera en procesos isobáricos e identificar trayectorias en el plano P-V.",
+    "intro": "El trabajo mecánico de un gas es exactamente el área bajo su trayectoria en el diagrama presión contra volumen.",
+    "basic": "Empujar un pistón a presión constante multiplica esa presión por cuánto creció el volumen.",
+    "idea": "El trabajo de frontera se define como \\(W=\\int P\\,dV\\). Es positivo cuando el gas se expande y depende de la trayectoria seguida, no únicamente de los estados inicial y final.",
+    "simple": "En un proceso isocórico (volumen constante) el trabajo de frontera vale cero.",
+    "alternate": "En un ciclo cerrado el trabajo neto coincide con el área encerrada por el lazo.",
+    "why": "Es la herramienta visual para diseñar compresores, motores y turbinas.",
+    "formula": "W=\\int_{V_1}^{V_2}P\\,dV,\\qquad W_{\\text{isobárico}}=P(V_2-V_1)",
+    "conditions": "Válido para procesos cuasiestáticos de frontera móvil en sistemas cerrados.",
+    "example": "Un gas se expande de \\(1\\,\\mathrm{m^3}\\) a \\(3\\,\\mathrm{m^3}\\) a presión constante de \\(200\\,\\mathrm{kPa}\\). Halla el trabajo.",
+    "exampleSteps": [
+      [
+        "Cambio de volumen",
+        "\\Delta V=2\\,\\mathrm{m^3}"
+      ],
+      [
+        "Multiplica por presión",
+        "200\\cdot2=400"
+      ],
+      [
+        "Unidades",
+        "400\\,\\mathrm{kJ}"
+      ]
+    ],
+    "tag": "TERMODINÁMICA · PROCESOS",
+    "duration": 8,
+    "program": "Procesos P-V",
+    "mistake": "Tratar el trabajo como propiedad de estado independiente de la trayectoria.",
+    "careerApplications": [
+      "Mecánica: diagramas indicados de motores de combustión.",
+      "Petrolera: trabajo de compresión de gas natural."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula el trabajo en kilojoules de una expansión isobárica a \\(150\\,\\mathrm{kPa}\\) desde \\(2\\,\\mathrm{m^3}\\) hasta \\(6\\,\\mathrm{m^3}\\).",
+        "formula": "W=150(6-2)",
+        "answer": "600",
+        "hint": "Multiplica presión por diferencia de volumen.",
+        "explain": "\\(150\\cdot4=600\\,\\mathrm{kJ}\\).",
+        "id": "polytropic-1"
+      },
+      {
+        "type": "number",
+        "prompt": "¿Cuánto trabajo de frontera realiza un gas en un recipiente rígido a volumen constante?",
+        "formula": "dV=0",
+        "answer": "0",
+        "hint": "No existe desplazamiento de frontera.",
+        "explain": "La integral sobre un intervalo nulo es cero.",
+        "id": "polytropic-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "En un diagrama P-V, ¿qué indica una trayectoria cerrada recorrida en sentido horario?",
+        "formula": "",
+        "options": [
+          "Trabajo neto positivo entregado por el sistema.",
+          "Trabajo neto nulo.",
+          "Trabajo neto negativo siempre."
+        ],
+        "answer": "0",
+        "hint": "La expansión ocurre a mayor presión que la compresión.",
+        "explain": "Es la firma de un ciclo de potencia.",
+        "id": "polytropic-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué unidades de presión por volumen (kilopascales por metro cúbico dan kilojoules).",
+      "Identifiqué el signo del trabajo según expansión o compresión.",
+      "Confirmé si la trayectoria era isobárica, isocórica o general."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "ottocycle",
+    "title": "Ciclos de potencia Otto y eficiencia térmica",
+    "subjectIds": [
+      "termodinamica"
+    ],
+    "unitId": "ter-2",
+    "unitTitle": "Ciclos y transferencia",
+    "competency": "Evaluar eficiencia de ciclos ideales en función de la relación de compresión.",
+    "intro": "Aumentar la relación de compresión permite aprovechar una mayor fracción del calor suministrado.",
+    "basic": "Un motor comprime la mezcla antes de encenderla para que la expansión posterior entregue más trabajo útil.",
+    "idea": "En el ciclo Otto ideal de aire estándar, la eficiencia depende solo de la relación de compresión y la razón de calores específicos: \\(\\eta=1-r^{1-\\gamma}\\).",
+    "simple": "Toda eficiencia térmica de ciclo es estrictamente menor que uno.",
+    "alternate": "La eficiencia real siempre es menor que la ideal por fricción, fugas y pérdidas térmicas.",
+    "why": "Conecta la teoría de segunda ley con motores reales de combustión.",
+    "formula": "\\eta_{\\text{Otto}}=1-\\frac{1}{r^{\\gamma-1}},\\qquad \\eta=\\frac{W_{\\text{neto}}}{Q_{\\text{entrada}}}",
+    "conditions": "Supone aire ideal, procesos internamente reversibles y calores específicos constantes.",
+    "example": "Un motor recibe \\(500\\,\\mathrm{kJ}\\) y entrega \\(175\\,\\mathrm{kJ}\\) netos. Halla su eficiencia porcentual.",
+    "exampleSteps": [
+      [
+        "Cociente de eficiencia",
+        "\\eta=175/500=0.35"
+      ],
+      [
+        "Porcentaje",
+        "35\\%"
+      ],
+      [
+        "Calor rechazado",
+        "325\\,\\mathrm{kJ}"
+      ]
+    ],
+    "tag": "TERMODINÁMICA · CICLOS",
+    "duration": 8,
+    "program": "Ciclos térmicos",
+    "mistake": "Dividir el trabajo neto entre el calor rechazado en vez de entre el calor de entrada.",
+    "careerApplications": [
+      "Mecánica: motores automotrices y aeronáuticos.",
+      "Aeroespacial: ciclos de propulsión."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Un ciclo recibe \\(800\\,\\mathrm{kJ}\\) y rechaza \\(480\\,\\mathrm{kJ}\\). Calcula su eficiencia térmica porcentual.",
+        "formula": "\\eta=\\frac{800-480}{800}\\times100",
+        "answer": "40",
+        "hint": "Primero halla el trabajo neto restando el calor rechazado.",
+        "explain": "\\(\\frac{320}{800}\\cdot100=40\\%\\).",
+        "id": "ottocycle-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si aumentas la relación de compresión en un ciclo Otto ideal, ¿qué sucede con su eficiencia?",
+        "formula": "",
+        "options": [
+          "Aumenta",
+          "Disminuye",
+          "Permanece constante"
+        ],
+        "answer": "0",
+        "hint": "El término sustraído disminuye al crecer el denominador.",
+        "explain": "Mayor compresión eleva la eficiencia ideal del ciclo.",
+        "id": "ottocycle-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Calcula la eficiencia porcentual de un ciclo Otto ideal con \\(r=4\\) y \\(\\gamma=1.5\\).",
+        "formula": "1-4^{-0.5}",
+        "answer": "50",
+        "hint": "La raíz cuadrada de cuatro es dos.",
+        "explain": "\\(1-1/2=0.5=50\\%\\).",
+        "id": "ottocycle-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Calculé el trabajo neto como calor entrante menos calor rechazado.",
+      "Usé el calor entrante en el denominador.",
+      "Verifiqué que la eficiencia no supere el límite de Carnot."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "heattransfer",
+    "title": "Conducción térmica y ley de Fourier",
+    "subjectIds": [
+      "termodinamica",
+      "fisica"
+    ],
+    "unitId": "ter-2",
+    "unitTitle": "Ciclos y transferencia",
+    "competency": "Calcular tasa de conducción unidimensional a través de paredes planas.",
+    "intro": "El calor fluye siempre de lo caliente a lo frío, más rápido cuanto más delgada y conductora sea la pared.",
+    "basic": "Una taza de metal quema la mano porque conduce rápido; una de cerámica retiene el calor por su baja conductividad.",
+    "idea": "La ley de Fourier en estado estacionario establece una tasa de transferencia proporcional a la conductividad \\(k\\), al área transversal \\(A\\) y al gradiente de temperatura, e inversamente proporcional al espesor \\(L\\).",
+    "simple": "Las paredes en serie suman sus resistencias térmicas exactamente igual que las resistencias eléctricas.",
+    "alternate": "El signo negativo recuerda que el calor viaja en sentido opuesto al aumento de temperatura.",
+    "why": "Es esencial para aislamiento térmico, intercambiadores y disipadores electrónicos.",
+    "formula": "\\dot Q = \\frac{kA(T_1-T_2)}{L}",
+    "conditions": "Aplica en conducción estacionaria unidimensional con conductividad constante.",
+    "example": "Una ventana de área \\(2\\,\\mathrm{m^2}\\), espesor \\(0.01\\,\\mathrm{m}\\) y \\(k=0.8\\,\\mathrm{W/(m\\cdot K)}\\) separa \\(20\\,\\mathrm{K}\\). Halla \\(\\dot Q\\).",
+    "exampleSteps": [
+      [
+        "Multiplica numerador",
+        "0.8\\cdot2\\cdot20=32"
+      ],
+      [
+        "Divide entre espesor",
+        "32/0.01=3200"
+      ],
+      [
+        "Unidades",
+        "3200\\,\\mathrm{W}"
+      ]
+    ],
+    "tag": "TERMODINÁMICA · TRANSFERENCIA",
+    "duration": 8,
+    "program": "Conducción térmica",
+    "mistake": "Multiplicar por el espesor en lugar de dividir entre él.",
+    "careerApplications": [
+      "Civil: aislamiento energético de edificaciones.",
+      "Computación: diseño térmico de disipadores."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Una pared tiene \\(k=0.5\\,\\mathrm{W/(m\\cdot K)}\\), \\(A=4\\,\\mathrm{m^2}\\), \\(L=0.2\\,\\mathrm{m}\\) y \\(\\Delta T=10\\,\\mathrm{K}\\). Halla \\(\\dot Q\\) en watts.",
+        "formula": "\\frac{0.5\\cdot4\\cdot10}{0.2}",
+        "answer": "100",
+        "hint": "Evalúa el numerador y divide entre cero punto dos.",
+        "explain": "\\(20/0.2=100\\,\\mathrm{W}\\).",
+        "id": "heattransfer-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si duplicas el espesor de un aislante térmico, ¿cómo cambia la pérdida de calor por conducción?",
+        "formula": "",
+        "options": [
+          "Se reduce a la mitad.",
+          "Se duplica.",
+          "No cambia."
+        ],
+        "answer": "0",
+        "hint": "El espesor está en el denominador.",
+        "explain": "Mayor espesor duplica la resistencia térmica.",
+        "id": "heattransfer-2"
+      },
+      {
+        "type": "number",
+        "prompt": "La resistencia térmica de una capa es \\(L/(kA)\\). Para \\(L=0.1,\\;k=2,\\;A=1\\), halla \\(R_t\\).",
+        "formula": "0.1/2",
+        "answer": "0.05",
+        "hint": "Divide espesor entre producto de conductividad por área.",
+        "explain": "\\(0.05\\,\\mathrm{K/W}\\).",
+        "id": "heattransfer-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué que el espesor estuviera en metros.",
+      "Usé la analogía de resistencias térmicas en serie correctamente.",
+      "Comprobé el sentido físico del flujo desde mayor hacia menor temperatura."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "gibbsfree",
+    "title": "Energía libre de Gibbs y espontaneidad",
+    "subjectIds": [
+      "termodinamica",
+      "fisico-quimica",
+      "sistemas-quimicos"
+    ],
+    "unitId": "ter-2",
+    "unitTitle": "Ciclos y transferencia",
+    "competency": "Evaluar espontaneidad a temperatura y presión constantes con entalpía y entropía.",
+    "intro": "La naturaleza negocia entre liberar energía y ganar desorden; Gibbs reúne ambos en una sola cuenta.",
+    "basic": "Un proceso ocurre espontáneamente si reduce el potencial de Gibbs del sistema.",
+    "idea": "A temperatura y presión constantes, \\(\\Delta G=\\Delta H-T\\Delta S\\). Si es negativo el proceso es espontáneo; si es cero está en equilibrio; si es positivo requiere trabajo externo.",
+    "simple": "La temperatura debe ir obligatoriamente en kelvin.",
+    "alternate": "En procesos endotérmicos con entropía positiva, la espontaneidad aparece a altas temperaturas.",
+    "why": "Permite predecir reacciones químicas, cambios de fase y energía disponible en células.",
+    "formula": "\\Delta G=\\Delta H-T\\Delta S",
+    "conditions": "Aplica a temperatura y presión constantes, expresando entalpía y entropía en la misma escala de energía (joules o kilojoules).",
+    "example": "Si \\(\\Delta H=60\\,\\mathrm{kJ}\\), \\(\\Delta S=0.2\\,\\mathrm{kJ/K}\\) y \\(T=400\\,\\mathrm{K}\\), halla \\(\\Delta G\\).",
+    "exampleSteps": [
+      [
+        "Calcula término entrópico",
+        "400\\cdot0.2=80\\,\\mathrm{kJ}"
+      ],
+      [
+        "Resta energética",
+        "60-80=-20\\,\\mathrm{kJ}"
+      ],
+      [
+        "Interpreta",
+        "\\text{Espontáneo}"
+      ]
+    ],
+    "tag": "FISICOQUÍMICA · GIBBS",
+    "duration": 8,
+    "program": "Energía libre de Gibbs",
+    "mistake": "Mezclar entalpía en kilojoules con entropía en joules por kelvin sin convertir.",
+    "careerApplications": [
+      "Ambiental: factibilidad de reacciones de remediación.",
+      "Minas y Metalurgia: diagramas de reducción de óxidos."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Calcula \\(\\Delta G\\) en kilojoules si \\(\\Delta H=-100\\,\\mathrm{kJ}\\), \\(\\Delta S=-0.2\\,\\mathrm{kJ/K}\\) y \\(T=300\\,\\mathrm{K}\\).",
+        "formula": "-100-300(-0.2)",
+        "answer": "-40",
+        "hint": "Cuida el doble signo negativo.",
+        "explain": "\\(-100+60=-40\\,\\mathrm{kJ}\\), proceso espontáneo.",
+        "id": "gibbsfree-1"
+      },
+      {
+        "type": "number",
+        "prompt": "¿A qué temperatura en kelvin alcanza equilibrio una reacción con \\(\\Delta H=40\\,\\mathrm{kJ}\\) y \\(\\Delta S=0.1\\,\\mathrm{kJ/K}\\)?",
+        "formula": "T=\\Delta H/\\Delta S",
+        "answer": "400",
+        "hint": "Iguala el cambio de Gibbs a cero y despeja.",
+        "explain": "\\(40/0.1=400\\,\\mathrm{K}\\).",
+        "id": "gibbsfree-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si un proceso es exotérmico y aumenta la entropía, ¿cuándo es espontáneo?",
+        "formula": "",
+        "options": [
+          "A cualquier temperatura.",
+          "Nunca.",
+          "Solo a temperaturas bajas."
+        ],
+        "answer": "0",
+        "hint": "Ambos términos contribuyen con signo negativo.",
+        "explain": "La energía libre resulta negativa para toda temperatura positiva.",
+        "id": "gibbsfree-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Convertí la temperatura a kelvin.",
+      "Unifiqué kilojoules y joules antes de restar.",
+      "Interpreté correctamente el signo para espontaneidad o equilibrio."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "doppler",
+    "title": "Efecto Doppler y escala de decibeles",
+    "subjectIds": [
+      "acustica-optica",
+      "fisica"
+    ],
+    "unitId": "ao-1",
+    "unitTitle": "Acústica y ondas",
+    "competency": "Predecir cambios de frecuencia por movimiento relativo y evaluar niveles sonoros logarítmicos.",
+    "intro": "El oído percibe tanto el tono agudo de una ambulancia que se acerca como una escala logarítmica de volumen.",
+    "basic": "Cada diez decibeles adicionales multiplican por diez la intensidad física del sonido.",
+    "idea": "El nivel de intensidad sonora es \\(\\beta=10\\log_{10}(I/I_0)\\). En el efecto Doppler acústico, el acercamiento relativo aumenta la frecuencia percibida y el alejamiento la reduce.",
+    "simple": "Duplicar la intensidad acústica solo suma unos tres decibeles.",
+    "alternate": "En telecomunicaciones se usa la misma escala logarítmica para ganancia y atenuación.",
+    "why": "Es fundamental en radar, ultrasonido médico, control de ruido y enlaces.",
+    "formula": "\\beta=10\\log_{10}\\!\\left(\\frac{I}{I_0}\\right)",
+    "conditions": "La fórmula clásica de decibeles compara intensidades en la misma unidad respecto a la referencia umbral.",
+    "example": "Si la intensidad se multiplica por \\(1000\\), ¿cuántos decibeles aumenta?",
+    "exampleSteps": [
+      [
+        "Logaritmo base diez",
+        "\\log_{10}(1000)=3"
+      ],
+      [
+        "Multiplica por diez",
+        "10\\cdot3=30"
+      ],
+      [
+        "Incremento",
+        "+30\\,\\mathrm{dB}"
+      ]
+    ],
+    "tag": "ACÚSTICA · DECIBELES",
+    "duration": 7,
+    "program": "Doppler y decibeles",
+    "mistake": "Suponer que sesenta decibeles son solo el doble de intensidad que treinta decibeles.",
+    "careerApplications": [
+      "Sistemas biomédicos: ultrasonido Doppler de flujo sanguíneo.",
+      "Ambiental: evaluación de ruido urbano e industrial."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "¿Cuántos decibeles corresponden a una intensidad \\(100\\) veces el umbral de referencia?",
+        "formula": "10\\log_{10}(100)",
+        "answer": "20",
+        "hint": "El logaritmo base diez de cien es dos.",
+        "explain": "\\(10\\cdot2=20\\,\\mathrm{dB}\\).",
+        "id": "doppler-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Cuando una sirena se aleja de un observador en reposo, ¿qué ocurre con la frecuencia percibida?",
+        "formula": "",
+        "options": [
+          "Disminuye (se escucha más grave).",
+          "Aumenta.",
+          "Permanece idéntica."
+        ],
+        "answer": "0",
+        "hint": "Los frentes de onda se estiran.",
+        "explain": "La longitud de onda aparente crece y la frecuencia baja.",
+        "id": "doppler-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Una fuente aumenta su nivel de \\(50\\,\\mathrm{dB}\\) a \\(80\\,\\mathrm{dB}\\). ¿Por qué factor creció su intensidad?",
+        "formula": "10^{(80-50)/10}",
+        "answer": "1000",
+        "hint": "Treinta decibeles son tres potencias de diez.",
+        "explain": "\\(10^3=1000\\).",
+        "id": "doppler-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Usé logaritmo base diez y no logaritmo natural.",
+      "Verifiqué el signo de acercamiento o alejamiento.",
+      "Recordé que sumar decibeles equivale a multiplicar intensidades."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "diffraction",
+    "title": "Difracción en una rendija y rejilla óptica",
+    "subjectIds": [
+      "acustica-optica",
+      "fundamentos-optica"
+    ],
+    "unitId": "ao-2",
+    "unitTitle": "Óptica ondulatoria",
+    "competency": "Localizar mínimos de difracción y máximos de rejilla para medir longitudes de onda.",
+    "intro": "La luz rodea esquinas estrechas y se reparte en franjas cuyo ancho revela su longitud de onda.",
+    "basic": "Mientras más angosta es la rendija, más se abre el haz luminoso después de cruzarla.",
+    "idea": "En una rendija de ancho \\(a\\), el primer mínimo aparece cuando \\(a\\sin\\theta=\\lambda\\). En una rejilla con separación \\(d\\), los máximos constructivos cumplen \\(d\\sin\\theta=m\\lambda\\).",
+    "simple": "Los colores largos como el rojo se desvían más que el azul.",
+    "alternate": "La difracción fija el límite físico de resolución en telescopios y microscopios.",
+    "why": "Sustenta espectrómetros, difracción de rayos X y comunicaciones ópticas.",
+    "formula": "a\\sin\\theta=m\\lambda\\quad(\\text{mínimos}),\\qquad d\\sin\\theta=m\\lambda\\quad(\\text{rejilla})",
+    "conditions": "Exige luz coherente monocromática y observación en campo lejano (Fraunhofer).",
+    "example": "Una rendija con \\(a=2\\lambda\\) produce su primer mínimo. Halla \\(\\sin\\theta\\).",
+    "exampleSteps": [
+      [
+        "Condición primer mínimo",
+        "a\\sin\\theta=\\lambda"
+      ],
+      [
+        "Sustituye",
+        "2\\lambda\\sin\\theta=\\lambda"
+      ],
+      [
+        "Resultado",
+        "\\sin\\theta=0.5\\Rightarrow\\theta=30^\\circ"
+      ]
+    ],
+    "tag": "ÓPTICA · DIFRACCIÓN",
+    "duration": 8,
+    "program": "Difracción",
+    "mistake": "Confundir la condición de mínimos de una rendija con la de máximos de doble rendija.",
+    "careerApplications": [
+      "Telecomunicaciones: rejillas de Bragg en fibra óptica.",
+      "Geológica: difracción de rayos X para identificar minerales."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Una rendija de ancho \\(a=2\\,\\mu\\mathrm{m}\\) recibe luz de \\(\\lambda=0.5\\,\\mu\\mathrm{m}\\). Calcula \\(\\sin\\theta\\) del primer mínimo.",
+        "formula": "\\sin\\theta=\\lambda/a",
+        "answer": "0.25",
+        "hint": "Divide la longitud de onda entre el ancho.",
+        "explain": "\\(0.5/2=0.25\\).",
+        "id": "diffraction-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si haces más estrecha la rendija, ¿qué ocurre con el ancho de la franja central?",
+        "formula": "",
+        "options": [
+          "Se ensancha.",
+          "Se estrecha.",
+          "No cambia."
+        ],
+        "answer": "0",
+        "hint": "El ángulo es inversamente proporcional al ancho.",
+        "explain": "Menor apertura produce mayor dispersión por difracción.",
+        "id": "diffraction-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué color se desvía con mayor ángulo en una rejilla de difracción?",
+        "formula": "",
+        "options": [
+          "Rojo (mayor longitud de onda).",
+          "Violeta (menor longitud de onda).",
+          "Todos exactamente igual."
+        ],
+        "answer": "0",
+        "hint": "El seno del ángulo es proporcional a la longitud de onda.",
+        "explain": "Las ondas más largas sufren mayor ángulo de difracción.",
+        "id": "diffraction-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Unifiqué micrómetros y nanómetros antes de dividir.",
+      "Verifiqué que el seno no exceda uno.",
+      "Distinguí entre mínimo de rendija y máximo de rejilla."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "polarization",
+    "title": "Polarización y ley de Malus",
+    "subjectIds": [
+      "acustica-optica",
+      "fundamentos-optica",
+      "electromagnetismo-optica"
+    ],
+    "unitId": "ao-2",
+    "unitTitle": "Óptica ondulatoria",
+    "competency": "Calcular la intensidad transmitida por polarizadores cruzados usando la ley de Malus.",
+    "intro": "La polarización demuestra que la luz es una onda transversal capaz de filtrarse por su orientación.",
+    "basic": "Un polarizador ideal funciona como una reja que deja pasar solo la componente del campo alineada con su eje.",
+    "idea": "Luz no polarizada que cruza un primer polarizador ideal reduce su intensidad a la mitad. Después, un segundo polarizador a ángulo \\(\\theta\\) transmite \\(I=I_1\\cos^2\\theta\\).",
+    "simple": "Dos polarizadores a noventa grados bloquean completamente la luz ideal.",
+    "alternate": "Intercalar un tercer polarizador a cuarenta y cinco grados recupera luz transmitida.",
+    "why": "Se usa en pantallas LCD, antenas y análisis de esfuerzos por fotoelasticidad.",
+    "formula": "I=I_0\\cos^2\\theta",
+    "conditions": "La ley de Malus aplica a luz ya linealmente polarizada que incide sobre un analizador ideal.",
+    "example": "Luz polarizada de \\(100\\,\\mathrm{W/m^2}\\) cruza un analizador a \\(60^\\circ\\). Halla \\(I\\).",
+    "exampleSteps": [
+      [
+        "Coseno de sesenta",
+        "\\cos 60^\\circ=0.5"
+      ],
+      [
+        "Eleva al cuadrado",
+        "0.5^2=0.25"
+      ],
+      [
+        "Multiplica",
+        "25\\,\\mathrm{W/m^2}"
+      ]
+    ],
+    "tag": "ÓPTICA · POLARIZACIÓN",
+    "duration": 7,
+    "program": "Polarización",
+    "mistake": "Olvidar elevar al cuadrado el coseno en la ley de Malus.",
+    "careerApplications": [
+      "Civil/Mecánica: fotoelasticidad en piezas sometidas a esfuerzo.",
+      "Telecomunicaciones: aislamiento de canales por polarización."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Luz linealmente polarizada de \\(80\\,\\mathrm{W/m^2}\\) atraviesa un analizador a \\(60^\\circ\\). Calcula la intensidad transmitida.",
+        "formula": "80\\cos^2(60^\\circ)",
+        "answer": "20",
+        "hint": "El coseno cuadrado de sesenta grados es un cuarto.",
+        "explain": "\\(80\\cdot0.25=20\\,\\mathrm{W/m^2}\\).",
+        "id": "polarization-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Luz no polarizada de \\(100\\,\\mathrm{W/m^2}\\) pasa por un primer polarizador ideal. ¿Cuánta intensidad sale?",
+        "formula": "I_1=I_0/2",
+        "answer": "50",
+        "hint": "El promedio del coseno cuadrado es un medio.",
+        "explain": "Un primer polarizador reduce a la mitad la intensidad no polarizada.",
+        "id": "polarization-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Dos polarizadores ideales forman \\(90^\\circ\\) entre sí. ¿Qué intensidad porcentual cruza el segundo?",
+        "formula": "\\cos^2(90^\\circ)",
+        "answer": "0",
+        "hint": "El coseno de noventa grados es cero.",
+        "explain": "Los ejes perpendiculares bloquean la transmisión.",
+        "id": "polarization-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Separé el factor inicial de un medio para luz no polarizada.",
+      "Elevé el coseno al cuadrado.",
+      "Verifiqué que la intensidad final no supere la incidente."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "debroglie",
+    "title": "Longitud de onda de De Broglie y dualidad onda-partícula",
+    "subjectIds": [
+      "fisica-cuantica",
+      "fisica-moderna"
+    ],
+    "unitId": "cu-1",
+    "unitTitle": "Fundamentos cuánticos",
+    "competency": "Relacionar momento lineal de una partícula con su longitud de onda asociada.",
+    "intro": "No solo la luz se comporta como partícula: los electrones también interfieren como ondas.",
+    "basic": "Mientras mayor es el momento lineal de un objeto, más corta y difícil de notar es su longitud de onda.",
+    "idea": "De Broglie propuso \\(\\lambda=h/p\\), donde \\(h\\) es la constante de Planck y \\(p=mv\\) en el régimen no relativista. Por eso un electrón ligero exhibe difracción cristalina mientras una pelota no.",
+    "simple": "A igual rapidez, una partícula más ligera tiene longitud de onda más larga.",
+    "alternate": "En microscopía electrónica esto permite resolver detalles mucho menores que la luz visible.",
+    "why": "Es el punto de partida de la mecánica ondulatoria y la ecuación de Schrödinger.",
+    "formula": "\\lambda=\\frac{h}{p}=\\frac{h}{mv}",
+    "conditions": "Exige unidades coherentes del Sistema Internacional y momento no relativista para sustituir masa por rapidez.",
+    "example": "Si duplicas la rapidez no relativista de un electrón, ¿cómo cambia su longitud de onda?",
+    "exampleSteps": [
+      [
+        "Inversa del momento",
+        "\\lambda\\propto 1/v"
+      ],
+      [
+        "Sustituye el factor",
+        "1/2"
+      ],
+      [
+        "Conclusión",
+        "\\text{Se reduce a la mitad}"
+      ]
+    ],
+    "tag": "CUÁNTICA · DUALIDAD",
+    "duration": 7,
+    "program": "De Broglie",
+    "mistake": "Creer que al aumentar la energía o rapidez aumenta también la longitud de onda.",
+    "careerApplications": [
+      "Electrónica: difracción de electrones y litografía.",
+      "Geológica: microscopía electrónica de materiales."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Si una partícula duplica su momento lineal, ¿cómo cambia su longitud de onda de De Broglie?",
+        "formula": "\\lambda=h/p",
+        "options": [
+          "Se reduce a la mitad.",
+          "Se duplica.",
+          "No cambia."
+        ],
+        "answer": "0",
+        "hint": "Momento y longitud de onda son inversamente proporcionales.",
+        "explain": "A mayor momento, menor longitud de onda.",
+        "id": "debroglie-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Por qué no observamos difracción en una pelota lanzada con la mano?",
+        "formula": "",
+        "options": [
+          "Su longitud de onda es absurdamente menor que un átomo.",
+          "La pelota no tiene masa.",
+          "Planck solo aplica al vacío."
+        ],
+        "answer": "0",
+        "hint": "Su momento lineal es enorme comparado con la constante de Planck.",
+        "explain": "La longitud de onda resulta indetectable a escala macroscópica.",
+        "id": "debroglie-2"
+      },
+      {
+        "type": "number",
+        "prompt": "Si un protón y un electrón tienen igual momento lineal, ¿cuál es la razón \\(\\lambda_p/\\lambda_e\\)?",
+        "formula": "\\frac{h/p}{h/p}",
+        "answer": "1",
+        "hint": "La fórmula solo depende del momento.",
+        "explain": "Con igual momento tienen exactamente la misma longitud de onda.",
+        "id": "debroglie-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Verifiqué la relación inversa entre momento y longitud de onda.",
+      "Distinguí longitud de onda de frecuencia.",
+      "Revisé si el caso requería fórmula relativista."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "particlebox",
+    "title": "Partícula en una caja y cuantización de energía",
+    "subjectIds": [
+      "fisica-cuantica",
+      "fisica-moderna"
+    ],
+    "unitId": "cu-1",
+    "unitTitle": "Fundamentos cuánticos",
+    "competency": "Calcular niveles discretos de energía en un pozo infinito unidimensional.",
+    "intro": "Encerrar una onda cuántica obliga a que quepan medias longitudes exactas, igual que una cuerda de guitarra.",
+    "basic": "Las paredes infinitas impiden que la onda se salga, así que solo se permiten ciertas frecuencias y energías.",
+    "idea": "En un pozo infinito de ancho \\(L\\), los niveles de energía son \\(E_n=n^2 E_1\\) con \\(n=1,2,3,\\dots\\). El estado base no es cero: existe una energía de punto cero.",
+    "simple": "Al hacer la caja más angosta, los niveles de energía suben cuadráticamente.",
+    "alternate": "Es la base intuitiva de los puntos cuánticos semiconductores.",
+    "why": "Explica por qué los sistemas confinados tienen espectros discretos.",
+    "formula": "E_n=n^2\\frac{h^2}{8mL^2}=n^2 E_1",
+    "conditions": "Exige paredes de potencial infinito y una sola partícula confinada sin interacciones.",
+    "example": "Si la energía base es \\(E_1=2\\,\\mathrm{eV}\\), halla la energía del tercer nivel.",
+    "exampleSteps": [
+      [
+        "Escala cuadrática",
+        "E_3=3^2 E_1"
+      ],
+      [
+        "Evalúa",
+        "9\\cdot2=18"
+      ],
+      [
+        "Unidades",
+        "18\\,\\mathrm{eV}"
+      ]
+    ],
+    "tag": "CUÁNTICA · CONFINAMIENTO",
+    "duration": 8,
+    "program": "Partícula en una caja",
+    "mistake": "Permitir el número cuántico cero en la partícula en una caja.",
+    "careerApplications": [
+      "Computación/Electrónica: pozos cuánticos en diodos láser.",
+      "Materiales: color de nanopartículas según tamaño."
+    ],
+    "questions": [
+      {
+        "type": "number",
+        "prompt": "Si el estado base vale \\(E_1=3\\,\\mathrm{eV}\\), calcula \\(E_2\\) en electronvolts.",
+        "formula": "2^2\\cdot3",
+        "answer": "12",
+        "hint": "Multiplica la energía base por dos al cuadrado.",
+        "explain": "\\(4\\cdot3=12\\,\\mathrm{eV}\\).",
+        "id": "particlebox-1"
+      },
+      {
+        "type": "number",
+        "prompt": "Con \\(E_1=2\\,\\mathrm{eV}\\), calcula la energía del fotón emitido al caer de \\(n=3\\) a \\(n=1\\).",
+        "formula": "E_3-E_1=18-2",
+        "answer": "16",
+        "hint": "Resta la energía inferior de la superior.",
+        "explain": "\\(9(2)-2=16\\,\\mathrm{eV}\\).",
+        "id": "particlebox-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "Si reduces a la mitad el ancho de la caja, ¿cómo cambia la energía del estado base?",
+        "formula": "E_1\\propto 1/L^2",
+        "options": [
+          "Se cuadruplica.",
+          "Se reduce a la mitad.",
+          "No cambia."
+        ],
+        "answer": "0",
+        "hint": "El ancho está al cuadrado en el denominador.",
+        "explain": "\\(1/(1/2)^2=4\\).",
+        "id": "particlebox-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Usé enteros positivos a partir de uno.",
+      "Elevé al cuadrado el número cuántico antes de multiplicar.",
+      "Calculé diferencias de energía para transiciones entre niveles."
+    ],
+    "icon": "book"
+  },
+  {
+    "id": "pnjunction",
+    "title": "Semiconductores, dopaje y unión p-n",
+    "subjectIds": [
+      "fisica-estado-solido",
+      "fisica-cuantica"
+    ],
+    "unitId": "es-1",
+    "unitTitle": "Estado sólido",
+    "competency": "Distinguir portadores mayoritarios en silicio tipo n y tipo p y el papel de la barrera de potencial.",
+    "intro": "Agregar unos cuantos átomos distintos por millón transforma un aislante en el corazón de la electrónica moderna.",
+    "basic": "Un diodo permite pasar corriente fácilmente en un sentido y la frena en el opuesto gracias a la zona de agotamiento.",
+    "idea": "El dopaje tipo n añade electrones libres (donadores); el tipo p crea huecos móviles (aceptores). Al unirlos se difunden portadores y surge una barrera de potencial interna que el voltaje directo reduce y el inverso refuerza.",
+    "simple": "En un diodo de silicio típico la caída directa cercana a conducción ronda cero punto siete volts.",
+    "alternate": "En una celda solar los fotones generan pares electrón-hueco que esa misma barrera separa.",
+    "why": "Es el fundamento de diodos, transistores, LEDs y paneles fotovoltaicos.",
+    "formula": "n\\cdot p=n_i^2\\quad(\\text{ley de acción de masas})",
+    "conditions": "La relación de equilibrio térmico vale para semiconductores no degenerados en equilibrio.",
+    "example": "Identifica qué tipo de dopaje crea huecos mayoritarios en el silicio.",
+    "exampleSteps": [
+      [
+        "Valencias",
+        "\\text{Silicio: 4, Aceptor (ej. boro): 3}"
+      ],
+      [
+        "Enlace faltante",
+        "\\text{Se genera un hueco móvil}"
+      ],
+      [
+        "Clasificación",
+        "\\text{Semiconductor tipo p}"
+      ]
+    ],
+    "tag": "ESTADO SÓLIDO · DIODOS",
+    "duration": 8,
+    "program": "Unión p-n",
+    "mistake": "Creer que un cristal tipo n tiene carga eléctrica neta negativa (en realidad sigue siendo neutro).",
+    "careerApplications": [
+      "Eléctrica: rectificadores y electrónica de potencia.",
+      "Computación: transistores CMOS."
+    ],
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "En un semiconductor tipo n en equilibrio, ¿qué portadores son mayoritarios?",
+        "formula": "",
+        "options": [
+          "Electrones libres",
+          "Huecos",
+          "Iones móviles"
+        ],
+        "answer": "0",
+        "hint": "Los átomos donadores aportan un electrón extra.",
+        "explain": "El silicio dopado con donadores tiene mayoría de electrones de conducción.",
+        "id": "pnjunction-1"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Cuál es la carga eléctrica neta total de una oblea de silicio dopado tipo p aislada?",
+        "formula": "",
+        "options": [
+          "Neutra (cero).",
+          "Positiva.",
+          "Negativa."
+        ],
+        "answer": "0",
+        "hint": "Los átomos añadidos eran inicialmente neutros.",
+        "explain": "La carga de los iones fijos compensa exactamente la de los portadores móviles.",
+        "id": "pnjunction-2"
+      },
+      {
+        "type": "choice",
+        "prompt": "¿Qué le ocurre a la zona de agotamiento de una unión p-n bajo polarización directa?",
+        "formula": "",
+        "options": [
+          "Se estrecha y baja la barrera.",
+          "Se ensancha al infinito.",
+          "Se destruye el cristal."
+        ],
+        "answer": "0",
+        "hint": "El campo externo se opone al campo interno.",
+        "explain": "Reducir la barrera facilita la difusión masiva de portadores.",
+        "id": "pnjunction-3"
+      }
+    ],
+    "selfCheckRubric": [
+      "Conservé la neutralidad eléctrica global del semiconductor.",
+      "Distinguí dopantes donadores de aceptores.",
+      "Relacioné polarización directa e inversa con el ancho de la barrera."
+    ],
+    "icon": "book"
+  }
+]

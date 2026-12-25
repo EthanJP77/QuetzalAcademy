@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.openai/*.local*
+*.log
+__pycache__/
+*.pyc
+
+server/data/
